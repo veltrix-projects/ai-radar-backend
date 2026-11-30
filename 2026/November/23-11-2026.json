@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T04:21:13.008Z",
+  "generatedAt": "2026-11-30T15:54:13.926Z",
   "date": "23-11-2026",
-  "count": 12,
+  "count": 10,
   "summary": null,
   "items": [
     {
@@ -67,55 +67,27 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2611.32238",
-      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-      "url": "https://huggingface.co/papers/2611.32238",
+      "id": "hf_paper_2611.32660",
+      "title": "Bathys: Advancing Deep Search Agents",
+      "url": "https://huggingface.co/papers/2611.32660",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-23T19:00:00.000Z",
-      "abstract": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the mome",
+      "abstract": "Deep search is a critical capability for agents tackling complex, open-ended tasks, where solving a problem requires iterative information gathering, query reformulation, and evidence-based verificati",
       "authors": [
-        "Kaipeng Fang",
-        "Yuhao Wang",
-        "Ji Zhang",
-        "Yunsong Zhou",
-        "Jingkuan Song"
+        "Zixuan Chen",
+        "Shengyou Yuan",
+        "Nang Yuan",
+        "Ming Ma",
+        "Zelin Xiao"
       ],
       "tags": [
         "agent"
       ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.32993",
-      "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
-      "url": "https://huggingface.co/papers/2611.32993",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-23T19:00:00.000Z",
-      "abstract": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models oft",
-      "authors": [
-        "Juntao Jiang",
-        "Wenqi Zhong",
-        "Guangyu Guo",
-        "Dexia Chen",
-        "Yilong Hu"
-      ],
-      "tags": [
-        "multimodal"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -245,36 +217,6 @@
       "downloads": 0,
       "likes": 0,
       "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "gh_1136590548",
-      "title": "affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, and research",
-      "url": "https://github.com/affaan-m/ECC",
-      "source": "GitHub",
-      "sourceIcon": "⭐",
-      "type": "tool",
-      "timestamp": "2026-11-23T04:55:48Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "developer-tools",
-        "llm",
-        "mcp",
-        "productivity",
-        "JavaScript"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 312997,
       "votes": 0,
       "points": 0
     }

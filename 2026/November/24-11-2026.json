@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T04:21:13.007Z",
+  "generatedAt": "2026-11-30T15:54:13.925Z",
   "date": "24-11-2026",
-  "count": 24,
+  "count": 20,
   "summary": null,
   "items": [
     {
@@ -45,20 +45,16 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2611.33885",
-      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-      "url": "https://huggingface.co/papers/2611.33885",
+      "id": "hf_paper_2611.35260",
+      "title": "Data Center Constructions in the United States: When and How does Local Resistance Succeed?",
+      "url": "https://huggingface.co/papers/2611.35260",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when",
+      "abstract": "Residents across the United States are organizing against data centers proposed by the world's largest companies. Local governments have adopted 603 moratoria and other restrictions in 445 different c",
       "authors": [
-        "Yankuan Chi",
-        "Xin Lin",
-        "Baihan Yang",
-        "Yuheng Liu",
-        "Jason Li"
+        "Jason Miklian"
       ],
       "tags": [],
       "score": 6,
@@ -71,20 +67,17 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2611.34782",
-      "title": "Generation as Reverse Encoding",
-      "url": "https://huggingface.co/papers/2611.34782",
+      "id": "hf_paper_2611.34627",
+      "title": "DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models",
+      "url": "https://huggingface.co/papers/2611.34627",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail. Yet the same abstraction makes the return to pixels far harder, shifting much of the",
+      "abstract": "Comparing ensembles, routers and cascades requires the output of every model on every item, and its cost. Stored collections built for routing keep no per-option probabilities. We provide a dataset on",
       "authors": [
-        "Cheng Shi",
-        "Sibei Yang",
-        "Hanzhong Guo",
-        "Yipeng Qin",
-        "Pietro Lio"
+        "Dean Ariel",
+        "Seffi Cohen"
       ],
       "tags": [],
       "score": 6,
@@ -97,23 +90,27 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2611.34719",
-      "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
-      "url": "https://huggingface.co/papers/2611.34719",
+      "id": "hf_paper_2611.35051",
+      "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
+      "url": "https://huggingface.co/papers/2611.35051",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "Generalization to unseen image generators has driven efforts to adapt pretrained visual representations for detection. Yet recent findings show that vision foundation models already encode transferabl",
+      "abstract": "Model-generated answers can expand multimodal training data but can also turn wrong answers into supervision. A gate is a complete rule for deciding which candidates enter an update; a checker is one",
       "authors": [
-        "Yuncheng Guo",
-        "Ying Dong",
-        "Xiaodong Gu"
+        "Mengzhe Geng",
+        "Guanqi Zhu",
+        "Yehui Tang",
+        "Xin Chen"
       ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
+      "tags": [
+        "multimodal",
+        "training"
+      ],
+      "score": 8,
+      "priority": "HIGH",
+      "sentiment": "positive",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -121,134 +118,25 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2611.34232",
-      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-      "url": "https://huggingface.co/papers/2611.34232",
+      "id": "hf_paper_2611.34920",
+      "title": "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+      "url": "https://huggingface.co/papers/2611.34920",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments,",
+      "abstract": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when partic",
       "authors": [
-        "Hui Shen",
-        "Yunta Hsieh",
-        "Jianing Ma",
-        "Zhuoran Yin",
-        "Zhuhan Bao"
+        "Qihao Lin",
+        "Guanxu Chen",
+        "Shuhang Zheng",
+        "Xiaoya Lu",
+        "Jingyi Yang"
       ],
       "tags": [
         "agent",
         "benchmark"
       ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.34852",
-      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-      "url": "https://huggingface.co/papers/2611.34852",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but l",
-      "authors": [
-        "Han Huang",
-        "Yuchen Yan",
-        "Xingyu Wu",
-        "Yijun Li",
-        "Chao Deng"
-      ],
-      "tags": [
-        "agent",
-        "benchmark"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.34290",
-      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-      "url": "https://huggingface.co/papers/2611.34290",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflow",
-      "authors": [
-        "Modi Jin",
-        "Xuying Zhang",
-        "Yijing Guo",
-        "Haoran Li",
-        "Yanwen Ma"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.34813",
-      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-      "url": "https://huggingface.co/papers/2611.34813",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? T",
-      "authors": [
-        "Dezhi Luo",
-        "Fengyuan Yu",
-        "Haotian Zhang",
-        "Zehong Zhao",
-        "Ran Ji"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.34693",
-      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-      "url": "https://huggingface.co/papers/2611.34693",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action u",
-      "authors": [
-        "Yiren Song",
-        "Guian Fang",
-        "Mike Zheng Shou"
-      ],
-      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
