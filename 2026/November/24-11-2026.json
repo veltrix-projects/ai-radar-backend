@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T15:54:13.925Z",
+  "generatedAt": "2026-12-01T06:17:55.419Z",
   "date": "24-11-2026",
-  "count": 20,
+  "count": 16,
   "summary": null,
   "items": [
     {
@@ -25,36 +25,20 @@
       "points": 0
     },
     {
-      "id": "the_verge_ai_https%3A%2F%2Fwww.theverge.com%2Ftech%2F",
-      "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
-      "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-      "source": "The Verge AI",
-      "sourceIcon": "🔺",
-      "type": "news",
-      "timestamp": "2026-11-24T20:02:03.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.35260",
-      "title": "Data Center Constructions in the United States: When and How does Local Resistance Succeed?",
-      "url": "https://huggingface.co/papers/2611.35260",
+      "id": "hf_paper_2611.34529",
+      "title": "AliceAI-Foundation-80B-A3B-Base",
+      "url": "https://huggingface.co/papers/2611.34529",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "Residents across the United States are organizing against data centers proposed by the world's largest companies. Local governments have adopted 603 moratoria and other restrictions in 445 different c",
+      "abstract": "We present AliceAI-Foundation-80B-A3B-Base, a mixture-of-experts language model with 80 billion total parameters and approximately 3 billion active parameters per token, trained from scratch at Yandex",
       "authors": [
-        "Jason Miklian"
+        "Nikolay Skachkov",
+        "Ekaterina Redina",
+        "Maksim Konoplev",
+        "Evgenii Uskov",
+        "Veronika Zykova"
       ],
       "tags": [],
       "score": 6,
@@ -67,76 +51,21 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2611.34627",
-      "title": "DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models",
-      "url": "https://huggingface.co/papers/2611.34627",
+      "id": "hf_paper_2611.34430",
+      "title": "One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples",
+      "url": "https://huggingface.co/papers/2611.34430",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "Comparing ensembles, routers and cascades requires the output of every model on every item, and its cost. Stored collections built for routing keep no per-option probabilities. We provide a dataset on",
+      "abstract": "Open-vocabulary change detection (OVCD) aims to localise user-specified changes without retraining for predefined categories. Existing approaches typically rely on textual descriptions and combine sep",
       "authors": [
-        "Dean Ariel",
-        "Seffi Cohen"
+        "Blaž Rolih",
+        "Matic Fučka",
+        "Filip Wolf",
+        "Luka Čehovin Zajc"
       ],
       "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.35051",
-      "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
-      "url": "https://huggingface.co/papers/2611.35051",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "Model-generated answers can expand multimodal training data but can also turn wrong answers into supervision. A gate is a complete rule for deciding which candidates enter an update; a checker is one",
-      "authors": [
-        "Mengzhe Geng",
-        "Guanqi Zhu",
-        "Yehui Tang",
-        "Xin Chen"
-      ],
-      "tags": [
-        "multimodal",
-        "training"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.34920",
-      "title": "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-      "url": "https://huggingface.co/papers/2611.34920",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when partic",
-      "authors": [
-        "Qihao Lin",
-        "Guanxu Chen",
-        "Shuhang Zheng",
-        "Xiaoya Lu",
-        "Jingyi Yang"
-      ],
-      "tags": [
-        "agent",
-        "benchmark"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -242,26 +171,6 @@
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "404_media_https%3A%2F%2Fwww.404media.co%2Fgoogles-",
-      "title": "Google's Customized AI TV Channel, Starring You",
-      "url": "https://www.404media.co/googles-customized-ai-tv-channel-starring-you/",
-      "source": "404 Media",
-      "sourceIcon": "📡",
-      "type": "news",
-      "timestamp": "2026-11-24T13:42:30.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -396,8 +305,8 @@
     },
     {
       "id": "openai_blog_https%3A%2F%2Fopenai.com%2Fbusiness%2Fcu",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "source": "OpenAI Blog",
       "sourceIcon": "🟢",
       "type": "news",
@@ -405,7 +314,7 @@
       "abstract": "",
       "authors": [],
       "tags": [
-        "agent"
+        "gpt"
       ],
       "score": 8,
       "priority": "HIGH",
@@ -418,8 +327,8 @@
     },
     {
       "id": "openai_blog_https%3A%2F%2Fopenai.com%2Fbusiness%2Fcu",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI Blog",
       "sourceIcon": "🟢",
       "type": "news",
@@ -427,7 +336,7 @@
       "abstract": "",
       "authors": [],
       "tags": [
-        "gpt"
+        "agent"
       ],
       "score": 8,
       "priority": "HIGH",

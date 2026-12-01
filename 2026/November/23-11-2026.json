@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:54:13.926Z",
+  "generatedAt": "2026-12-01T06:17:55.420Z",
   "date": "23-11-2026",
   "count": 10,
   "summary": null,
@@ -67,24 +67,43 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2611.32660",
-      "title": "Bathys: Advancing Deep Search Agents",
-      "url": "https://huggingface.co/papers/2611.32660",
+      "id": "hf_paper_2611.33474",
+      "title": "Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?",
+      "url": "https://huggingface.co/papers/2611.33474",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-23T19:00:00.000Z",
-      "abstract": "Deep search is a critical capability for agents tackling complex, open-ended tasks, where solving a problem requires iterative information gathering, query reformulation, and evidence-based verificati",
+      "abstract": "Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions. We investigate whether streaming",
       "authors": [
-        "Zixuan Chen",
-        "Shengyou Yuan",
-        "Nang Yuan",
-        "Ming Ma",
-        "Zelin Xiao"
+        "Zhi Yang",
+        "Junzhou Chen",
+        "Jindong Wang"
       ],
-      "tags": [
-        "agent"
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2611.33296",
+      "title": "CoSMo: A Compact Spectral Space of Body Motion in Video",
+      "url": "https://huggingface.co/papers/2611.33296",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-11-23T19:00:00.000Z",
+      "abstract": "We introduce CoSMo, a compact spectral space of body motion in video, in which each motion is a single code that can be compared and edited without training, transferred to a new subject, interpolated",
+      "authors": [
+        "Maham Tanveer",
+        "Hao Zhang"
       ],
+      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -184,26 +203,6 @@
       "id": "openai_blog_https%3A%2F%2Fopenai.com%2Fbusiness%2Fle",
       "title": "Connected intelligence for in-house legal",
       "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "source": "OpenAI Blog",
-      "sourceIcon": "🟢",
-      "type": "news",
-      "timestamp": "2026-11-23T08:00:00.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "openai_blog_https%3A%2F%2Fopenai.com%2Fbusiness%2Fcu",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
       "source": "OpenAI Blog",
       "sourceIcon": "🟢",
       "type": "news",
