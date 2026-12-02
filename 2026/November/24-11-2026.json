@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T06:17:55.419Z",
+  "generatedAt": "2026-12-02T03:13:21.827Z",
   "date": "24-11-2026",
-  "count": 16,
+  "count": 14,
   "summary": null,
   "items": [
     {
@@ -25,45 +25,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2611.34529",
-      "title": "AliceAI-Foundation-80B-A3B-Base",
-      "url": "https://huggingface.co/papers/2611.34529",
+      "id": "hf_paper_2611.34067",
+      "title": "When to Respond, Where to Ground: Streaming 3D Affordance Grounding",
+      "url": "https://huggingface.co/papers/2611.34067",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "We present AliceAI-Foundation-80B-A3B-Base, a mixture-of-experts language model with 80 billion total parameters and approximately 3 billion active parameters per token, trained from scratch at Yandex",
+      "abstract": "Given a continuous RGB-D stream and a language request, streaming 3D affordance grounding requires an agent to decide when to respond and where to locate the requested functional part using only obser",
       "authors": [
-        "Nikolay Skachkov",
-        "Ekaterina Redina",
-        "Maksim Konoplev",
-        "Evgenii Uskov",
-        "Veronika Zykova"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.34430",
-      "title": "One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples",
-      "url": "https://huggingface.co/papers/2611.34430",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-24T19:00:00.000Z",
-      "abstract": "Open-vocabulary change detection (OVCD) aims to localise user-specified changes without retraining for predefined categories. Existing approaches typically rely on textual descriptions and combine sep",
-      "authors": [
-        "Blaž Rolih",
-        "Matic Fučka",
-        "Filip Wolf",
-        "Luka Čehovin Zajc"
+        "Wenting Luan",
+        "Weilong Yan",
+        "Siqi Lu",
+        "Ming Li",
+        "Beibei Lin"
       ],
       "tags": [],
       "score": 6,
@@ -248,28 +223,6 @@
       "type": "tool",
       "timestamp": "2026-11-24T05:01:14.000Z",
       "abstract": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic's Enterprise Fr",
-      "authors": [],
-      "tags": [
-        "claude"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "Anthropic Launches Claude Ship for GitHub Pull Request Review and Fixes",
-      "url": "https://www.marktechpost.com/2026/11/23/anthropic-claude-ship-pull-request-agents/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
-      "type": "research",
-      "timestamp": "2026-11-24T00:02:39.000Z",
-      "abstract": "Anthropic's Claude Ship bundles Code Review, PR Steward and Claude Approvals to review, fix and approve GitHub pull requests. Code Review is GA; the other 2 agents are in public beta for Team and Ente",
       "authors": [],
       "tags": [
         "claude"

@@ -1,9 +1,94 @@
 {
-  "generatedAt": "2026-12-01T06:17:55.418Z",
+  "generatedAt": "2026-12-02T03:13:21.699Z",
   "date": "28-11-2026",
-  "count": 5,
+  "count": 7,
   "summary": null,
   "items": [
+    {
+      "id": "hf_paper_2611.39431",
+      "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
+      "url": "https://huggingface.co/papers/2611.39431",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-11-28T19:00:00.000Z",
+      "abstract": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities. This emerging paradigm, termed agentic roboti",
+      "authors": [
+        "Jingxiang Guo",
+        "Jiaqi Bai",
+        "Weize Li",
+        "Yujie Zang",
+        "Haoyuan Deng"
+      ],
+      "tags": [
+        "agent",
+        "robotics"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2611.39694",
+      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+      "url": "https://huggingface.co/papers/2611.39694",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-11-28T19:00:00.000Z",
+      "abstract": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the s",
+      "authors": [
+        "Dehong Zheng",
+        "Tong Zhu",
+        "Yunkai Chai",
+        "Xiaoyang Chen",
+        "Zefeng He"
+      ],
+      "tags": [
+        "transformer"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2611.39795",
+      "title": "RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2611.39795",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-11-28T19:00:00.000Z",
+      "abstract": "LLMs are increasingly deployed across open-ended tasks, where high-quality outputs must satisfy multiple, task-specific criteria. Rubric-based evaluation makes these criteria explicit and is used to a",
+      "authors": [
+        "Zhangyue Yin",
+        "Yufei Huang",
+        "Xiong Kuang",
+        "Zongwei Li",
+        "Hao Ma"
+      ],
+      "tags": [
+        "reinforcement learning"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
     {
       "id": "the_verge_ai_https%3A%2F%2Fwww.theverge.com%2Ftech%2F",
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
@@ -13,26 +98,6 @@
       "type": "news",
       "timestamp": "2026-11-28T18:54:58.000Z",
       "abstract": "",
-      "authors": [],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "siliconangle_ai_https%3A%2F%2Fsiliconangle.com%2F2026%2F",
-      "title": "Predictions 2027 and beyond: Amazon&#8217;s Werner Vogels on the human advantage in AI",
-      "url": "https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/",
-      "source": "SiliconANGLE AI",
-      "sourceIcon": "📐",
-      "type": "news",
-      "timestamp": "2026-11-28T17:51:12.000Z",
-      "abstract": "The next phase of artificial intelligence will be judged by how much useful capability it puts in the hands of people, and whether organizations can afford, secure and control that capability over tim",
       "authors": [],
       "tags": [],
       "score": 4,
@@ -110,7 +175,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 330699,
+      "stars": 331187,
       "votes": 0,
       "points": 0
     }

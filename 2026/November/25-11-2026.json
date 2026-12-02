@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T06:17:55.419Z",
+  "generatedAt": "2026-12-02T03:13:21.827Z",
   "date": "25-11-2026",
-  "count": 11,
+  "count": 8,
   "summary": null,
   "items": [
     {
@@ -25,105 +25,27 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2611.36394",
-      "title": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
-      "url": "https://huggingface.co/papers/2611.36394",
+      "id": "hf_paper_2611.36444",
+      "title": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
+      "url": "https://huggingface.co/papers/2611.36444",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-25T19:00:00.000Z",
-      "abstract": "Generating articulated 3D assets is essential for embodied agents, real-to-sim modeling, and AR/VR content creation. Humans guess how the parts of a closed object move and what is inside, and revise t",
+      "abstract": "Brain decoding typically aligns neural recordings with features from a pretrained vision model. To enrich this target, prior work aligns brain signals to multiple layers of a model, mirroring the visu",
       "authors": [
-        "Jim Yun-Jin Li",
-        "Benjamin Bogenberger",
-        "Niklas Schlüter",
-        "Angela P. Schoellig"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.36436",
-      "title": "Learning to Persist in Visual Search",
-      "url": "https://huggingface.co/papers/2611.36436",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-25T19:00:00.000Z",
-      "abstract": "When learning to search for target objects in cluttered environments, vision-language models trained with standard reinforcement learning often make progress on easy problems but plateau on harder one",
-      "authors": [
-        "Gabriel Sarch",
-        "Haoyang Wu",
-        "Yipeng Zhang",
-        "Linrong Cai",
-        "Katerina Fragkiadaki"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.36611",
-      "title": "Iris Content Guard: Conversation Review at Scale",
-      "url": "https://huggingface.co/papers/2611.36611",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-25T19:00:00.000Z",
-      "abstract": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over l",
-      "authors": [
-        "Anaelia Ovalle",
-        "Drew Proud",
-        "Mart Bakler",
-        "Christopher Grimm",
-        "Shomik Jain"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.35465",
-      "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
-      "url": "https://huggingface.co/papers/2611.35465",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-25T19:00:00.000Z",
-      "abstract": "Agentic long-video understanding requires an agent to locate sparse, temporally distributed evidence to answer complex questions. Despite advances, existing video agents commonly rely on text-centric,",
-      "authors": [
-        "Wei-Yao Wang",
-        "Kazuya Tateishi",
-        "Takashi Shibuya",
-        "Shusuke Takahashi",
-        "Yuki Mitsufuji"
+        "Dongyang Li",
+        "Peng Jiang",
+        "Jiayu Zuo",
+        "Chen Wei",
+        "Mei Wang"
       ],
       "tags": [
-        "multimodal",
-        "agent"
+        "alignment"
       ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -131,20 +53,25 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2611.36185",
-      "title": "Effects of Structural Reward Shaping on Biophysical Properties in RL-Trained Plasmid Generators",
-      "url": "https://huggingface.co/papers/2611.36185",
+      "id": "hf_paper_2611.36487",
+      "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
+      "url": "https://huggingface.co/papers/2611.36487",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-25T19:00:00.000Z",
-      "abstract": "We compare the efficacy and distributional effects of supervised fine-tuning (SFT) and reinforcement learning (RL) post-training for PlasmidGPT, a foundation model for whole-plasmid generation, using",
+      "abstract": "Research idea generation aims to produce research ideas that can be developed into publication-worthy research projects. However, as large language model (LLM)-based systems generate research ideas at",
       "authors": [
-        "McClain Thiel",
-        "Angus G. Cunningham",
-        "Chris P. Barnes"
+        "Amy Xin",
+        "Xinming Xu",
+        "Yunjia Qi",
+        "Bin Xu",
+        "Lei Hou"
       ],
-      "tags": [],
+      "tags": [
+        "benchmark",
+        "training"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
