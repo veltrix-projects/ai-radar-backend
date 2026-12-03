@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T03:13:21.827Z",
+  "generatedAt": "2026-12-03T02:47:38.999Z",
   "date": "25-11-2026",
-  "count": 8,
+  "count": 4,
   "summary": null,
   "items": [
     {
@@ -25,75 +25,24 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2611.36444",
-      "title": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
-      "url": "https://huggingface.co/papers/2611.36444",
+      "id": "hf_paper_2611.36206",
+      "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+      "url": "https://huggingface.co/papers/2611.36206",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-25T19:00:00.000Z",
-      "abstract": "Brain decoding typically aligns neural recordings with features from a pretrained vision model. To enrich this target, prior work aligns brain signals to multiple layers of a model, mirroring the visu",
+      "abstract": "Reliable 3D scenes provide a foundation for interactive experiences and embodied simulation. Coding agents offer a flexible way to build and edit these scenes through executable programs that describe",
       "authors": [
-        "Dongyang Li",
-        "Peng Jiang",
-        "Jiayu Zuo",
-        "Chen Wei",
-        "Mei Wang"
+        "Ruibing Wang",
+        "Congyue Zhou",
+        "Zhen Fang",
+        "Xinge Peng",
+        "Yongxuan Lv"
       ],
-      "tags": [
-        "alignment"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.36487",
-      "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
-      "url": "https://huggingface.co/papers/2611.36487",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-25T19:00:00.000Z",
-      "abstract": "Research idea generation aims to produce research ideas that can be developed into publication-worthy research projects. However, as large language model (LLM)-based systems generate research ideas at",
-      "authors": [
-        "Amy Xin",
-        "Xinming Xu",
-        "Yunjia Qi",
-        "Bin Xu",
-        "Lei Hou"
-      ],
-      "tags": [
-        "benchmark",
-        "training"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "404_media_https%3A%2F%2Fwww.404media.co%2Fthe-bird",
-      "title": "The Birds Are Listening: Scientists Used Seabirds to Track Hidden Ships",
-      "url": "https://www.404media.co/the-birds-are-listening-scientists-used-seabirds-to-track-hidden-ships/",
-      "source": "404 Media",
-      "sourceIcon": "📡",
-      "type": "news",
-      "timestamp": "2026-11-25T19:00:00.000Z",
-      "abstract": "",
-      "authors": [],
       "tags": [],
-      "score": 4,
-      "priority": "LOW",
+      "score": 6,
+      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
@@ -124,26 +73,6 @@
       "points": 0
     },
     {
-      "id": "404_media_https%3A%2F%2Fwww.404media.co%2Fpodcast-",
-      "title": "Podcast: The AI Tool Hacking the Planet",
-      "url": "https://www.404media.co/podcast-the-ai-tool-hacking-the-planet/",
-      "source": "404 Media",
-      "sourceIcon": "📡",
-      "type": "news",
-      "timestamp": "2026-11-25T15:14:33.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
       "id": "mit_tech_review_https%3A%2F%2Fwww.technologyreview.com%2",
       "title": "AI is straining America’s open records systems",
       "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
@@ -159,29 +88,6 @@
       "score": 4,
       "priority": "LOW",
       "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework",
-      "url": "https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
-      "type": "research",
-      "timestamp": "2026-11-25T05:42:05.000Z",
-      "abstract": "Laminar is an open-source asynchronous RL post-training framework from HKU and ByteDance Seed researchers. It decouples rollout, training and weight sync, and lifted Qwen3-Coder-30B-A3B to 52.2% on SW",
-      "authors": [],
-      "tags": [
-        "training",
-        "reinforcement learning"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
       "downloads": 0,
       "likes": 0,
       "stars": 0,

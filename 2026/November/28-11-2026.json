@@ -1,28 +1,27 @@
 {
-  "generatedAt": "2026-12-02T03:13:21.699Z",
+  "generatedAt": "2026-12-03T02:47:38.997Z",
   "date": "28-11-2026",
-  "count": 7,
+  "count": 5,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2611.39431",
-      "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
-      "url": "https://huggingface.co/papers/2611.39431",
+      "id": "hf_paper_2611.39488",
+      "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+      "url": "https://huggingface.co/papers/2611.39488",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-28T19:00:00.000Z",
-      "abstract": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities. This emerging paradigm, termed agentic roboti",
+      "abstract": "Instruction-guided image editors can perform requested edits while overlooking their physical consequences. In multi-turn editing, these consequences depend on states established by earlier edits, req",
       "authors": [
-        "Jingxiang Guo",
-        "Jiaqi Bai",
-        "Weize Li",
-        "Yujie Zang",
-        "Haoyuan Deng"
+        "Jeahun Sung",
+        "Seungho Choi",
+        "Taekyung Kim",
+        "Jihyong Oh"
       ],
       "tags": [
         "agent",
-        "robotics"
+        "benchmark"
       ],
       "score": 6,
       "priority": "MEDIUM",
@@ -34,74 +33,24 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2611.39694",
-      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
-      "url": "https://huggingface.co/papers/2611.39694",
+      "id": "hf_paper_2610.19520",
+      "title": "Spectral World Renderer: Unified 3D Hyperspectral Unmixing",
+      "url": "https://huggingface.co/papers/2610.19520",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-28T19:00:00.000Z",
-      "abstract": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the s",
+      "abstract": "Hyperspectral images (HSI) preserve material evidence lost in RGB, yet 3D material identification from multi-view HSI faces two obstacles. Spectral Gaussian splatting reconstructs spectra accurately b",
       "authors": [
-        "Dehong Zheng",
-        "Tong Zhu",
-        "Yunkai Chai",
-        "Xiaoyang Chen",
-        "Zefeng He"
+        "Chia-Ming Lee",
+        "Yu-Jou Hsiao",
+        "Ming-Ching Chang",
+        "Xin Li",
+        "Yu-Lun Liu"
       ],
-      "tags": [
-        "transformer"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.39795",
-      "title": "RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2611.39795",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-28T19:00:00.000Z",
-      "abstract": "LLMs are increasingly deployed across open-ended tasks, where high-quality outputs must satisfy multiple, task-specific criteria. Rubric-based evaluation makes these criteria explicit and is used to a",
-      "authors": [
-        "Zhangyue Yin",
-        "Yufei Huang",
-        "Xiong Kuang",
-        "Zongwei Li",
-        "Hao Ma"
-      ],
-      "tags": [
-        "reinforcement learning"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "the_verge_ai_https%3A%2F%2Fwww.theverge.com%2Ftech%2F",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source": "The Verge AI",
-      "sourceIcon": "🔺",
-      "type": "news",
-      "timestamp": "2026-11-28T18:54:58.000Z",
-      "abstract": "",
-      "authors": [],
       "tags": [],
-      "score": 4,
-      "priority": "LOW",
+      "score": 6,
+      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
@@ -175,7 +124,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 331187,
+      "stars": 330837,
       "votes": 0,
       "points": 0
     }
