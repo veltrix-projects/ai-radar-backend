@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T13:49:35.986Z",
+  "generatedAt": "2026-12-04T21:44:10.501Z",
   "date": "02-12-2026",
-  "count": 34,
+  "count": 28,
   "summary": null,
   "items": [
     {
@@ -67,27 +67,24 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.05233",
-      "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
-      "url": "https://huggingface.co/papers/2612.05233",
+      "id": "hf_paper_2612.05100",
+      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+      "url": "https://huggingface.co/papers/2612.05100",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without ori",
+      "abstract": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing a",
       "authors": [
-        "Marco Garosi",
-        "Niccolò Biondi",
-        "Tatiana Tommasi",
-        "Massimiliano Mancini",
-        "Elisa Ricci"
+        "Zhenning Shi",
+        "Ran Wei",
+        "Ning Song",
+        "Yongqi Li"
       ],
-      "tags": [
-        "multimodal"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -95,20 +92,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.05524",
-      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-      "url": "https://huggingface.co/papers/2612.05524",
+      "id": "hf_paper_2612.06318",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "url": "https://huggingface.co/papers/2612.06318",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation met",
+      "abstract": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro",
       "authors": [
-        "Yuchao Gu",
-        "Guian Fang",
-        "Yiren Song",
-        "Junyi Wu",
-        "Lan Chen"
+        "Mian-Heng Shan",
+        "Cheng-De Fan",
+        "Cheng-Yu Yang",
+        "Cheng-Kuan Lin",
+        "Yu-Chee Tseng"
       ],
       "tags": [
         "diffusion"
@@ -123,48 +120,16 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.06302",
-      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-      "url": "https://huggingface.co/papers/2612.06302",
+      "id": "hf_paper_2612.04759",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "url": "https://huggingface.co/papers/2612.04759",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training da",
+      "abstract": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models",
       "authors": [
-        "Maya Vishnevsky",
-        "Shelly Golan",
-        "Guy Ohayon",
-        "Daniel Cohen-Or",
-        "Or Patashnik"
-      ],
-      "tags": [
-        "diffusion"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.05210",
-      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
-      "url": "https://huggingface.co/papers/2612.05210",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decodin",
-      "authors": [
-        "Yuye Li",
-        "Liulei Li",
-        "Ruoyu Qi",
-        "Guanghui Ren",
-        "Wei-Shi Zheng"
+        "Guoxi Huang"
       ],
       "tags": [],
       "score": 6,
@@ -177,23 +142,23 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.06322",
-      "title": "Agentic Geometric Perception",
-      "url": "https://huggingface.co/papers/2612.06322",
+      "id": "hf_paper_2612.05810",
+      "title": "Probabilistic Transformers for Generative Models",
+      "url": "https://huggingface.co/papers/2612.05810",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore",
+      "abstract": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly repr",
       "authors": [
-        "Seokju Cho",
-        "Chan Hee Song",
-        "Abhishek Badki",
-        "Hang Su",
-        "Bowen Wen"
+        "Hyunsoo Lee",
+        "Jihwan Kim",
+        "Sanghyeok Chu",
+        "Jin Young Choi",
+        "Sungsu Hur"
       ],
       "tags": [
-        "agent"
+        "transformer"
       ],
       "score": 6,
       "priority": "MEDIUM",
@@ -205,48 +170,22 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.06293",
-      "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
-      "url": "https://huggingface.co/papers/2612.06293",
+      "id": "hf_paper_2612.06003",
+      "title": "Towards Training Your Language Flow Model from Scratch",
+      "url": "https://huggingface.co/papers/2612.06003",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happene",
+      "abstract": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable",
       "authors": [
-        "Saman Motamed",
-        "Minghao Chen",
-        "Luc Van Gool",
-        "Iro Laina"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.05163",
-      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "url": "https://huggingface.co/papers/2612.05163",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when t",
-      "authors": [
-        "Zhe Hu",
-        "Rui Jiang",
-        "Ying Chen",
-        "Zhifeng Gu",
-        "Chunyu Sun"
+        "Adnen Abdessaied",
+        "Ravichandra Addanki",
+        "Axel Sauer",
+        "Dustin Podell",
+        "Robin Rombach"
       ],
       "tags": [
-        "agent",
         "training"
       ],
       "score": 6,
@@ -259,23 +198,23 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.04814",
-      "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
-      "url": "https://huggingface.co/papers/2612.04814",
+      "id": "hf_paper_2611.40308",
+      "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2611.40308",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "Long-form generation is increasingly the dominant cost in high-throughput LLM serving and online reinforcement learning with verifiable rewards (RLVR). Speculative decoding increases token progress pe",
+      "abstract": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agreement among sampled answers. Yet responses with the same final answer can differ",
       "authors": [
-        "Nikhil Bhendawade",
-        "Chris Bartels",
-        "Lokesh Boominathan",
-        "Seyed Mohsen Moosavi Dezfooli",
-        "Moin Nabi"
+        "Zhen Zhang",
+        "Wenfang Sun",
+        "Cheng Li",
+        "Le Wu",
+        "Hefei Xu"
       ],
       "tags": [
-        "diffusion"
+        "reinforcement learning"
       ],
       "score": 6,
       "priority": "MEDIUM",
@@ -287,49 +226,17 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.06314",
-      "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
-      "url": "https://huggingface.co/papers/2612.06314",
+      "id": "hf_paper_2612.05462",
+      "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
+      "url": "https://huggingface.co/papers/2612.05462",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "Training generative vision models natively across multiple resolutions and aspect ratios is costly with standard patch-based tokenizers. The visual token count grows linearly with image area, while th",
+      "abstract": "Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid or post-quantum key exchange, but the scanners are rarely tested against servers w",
       "authors": [
-        "Yusuf Dalva",
-        "Arpit Bansal",
-        "Ashwini Pokle",
-        "Peyman Milanfar",
-        "Mauricio Delbracio"
-      ],
-      "tags": [
-        "transformer",
-        "diffusion"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.05439",
-      "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
-      "url": "https://huggingface.co/papers/2612.05439",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewp",
-      "authors": [
-        "Lan Luo",
-        "Haojia Wei",
-        "Jue Chen",
-        "Ziqi Ye",
-        "Xue Jiang"
+        "Georgios Feretzakis",
+        "Alexandros Papaspyridis"
       ],
       "tags": [],
       "score": 6,
@@ -342,22 +249,23 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.06312",
-      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "url": "https://huggingface.co/papers/2612.06312",
+      "id": "hf_paper_2612.05855",
+      "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+      "url": "https://huggingface.co/papers/2612.05855",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi",
+      "abstract": "Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) identify the audiovisual evidence supporting their predictions. We introduce PunctumOmni, a dataset constru",
       "authors": [
-        "Jerry Xiong",
-        "Ying Shen",
-        "Ismini Lourentzou"
+        "Abduljalil Radman",
+        "Iram Fatima Aulakh",
+        "Ines Riahi",
+        "Zixin Guo",
+        "Jorma Laaksonen"
       ],
       "tags": [
-        "diffusion",
-        "training"
+        "llm"
       ],
       "score": 6,
       "priority": "MEDIUM",
@@ -369,48 +277,18 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.04946",
-      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
-      "url": "https://huggingface.co/papers/2612.04946",
+      "id": "hf_paper_2612.06254",
+      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+      "url": "https://huggingface.co/papers/2612.06254",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however,",
+      "abstract": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, readi",
       "authors": [
-        "Qingyao Li",
-        "Xinyi Dai",
-        "Di Yin",
-        "Xing Sun",
-        "Weiwen Liu"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.03383",
-      "title": "D^2RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis",
-      "url": "https://huggingface.co/papers/2612.03383",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "End-to-end document layout analysis jointly performs element localization and reading-order prediction (ROP) within a single forward pass and has attracted attention for its simplicity and efficiency.",
-      "authors": [
-        "Jiyu Zhuang",
-        "Yongkun Du",
-        "Cheng Cui",
-        "Tingquan Gao",
-        "Changda Zhou"
+        "Michele Papucci",
+        "Felice Dell'Orletta",
+        "Giulia Venturi"
       ],
       "tags": [],
       "score": 6,
@@ -423,24 +301,22 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.05086",
-      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-      "url": "https://huggingface.co/papers/2612.05086",
+      "id": "hf_paper_2612.06090",
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "url": "https://huggingface.co/papers/2612.06090",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood",
+      "abstract": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vis",
       "authors": [
-        "Geon Yeong Park",
-        "Gayoung Lee",
-        "Jungho Lee",
-        "Minhyeok Heo",
-        "Minkyung Kwon"
+        "Haoxiang Ma",
+        "Jiahao Jiang",
+        "Liqun He",
+        "Xiaoxu Xu",
+        "Yuxiang Zhou"
       ],
-      "tags": [
-        "agent"
-      ],
+      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -656,26 +532,6 @@
       "points": 0
     },
     {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
-      "url": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
-      "type": "research",
-      "timestamp": "2026-12-02T08:38:21.000Z",
-      "abstract": "Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the Prior Labs API, with open weights planned for 2027.",
-      "authors": [],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
       "id": "openai_blog_https%3A%2F%2Fopenai.com%2Findex%2Fjoint",
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
@@ -684,26 +540,6 @@
       "type": "news",
       "timestamp": "2026-12-02T08:00:00.000Z",
       "abstract": "",
-      "authors": [],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
-      "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
-      "type": "research",
-      "timestamp": "2026-12-02T06:54:35.000Z",
-      "abstract": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-o",
       "authors": [],
       "tags": [],
       "score": 8,
