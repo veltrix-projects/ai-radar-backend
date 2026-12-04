@@ -1,25 +1,31 @@
 {
-  "generatedAt": "2026-12-03T02:47:38.996Z",
+  "generatedAt": "2026-12-04T03:43:55.097Z",
   "date": "29-11-2026",
   "count": 1,
   "summary": null,
   "items": [
     {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
-      "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
+      "id": "hf_paper_2612.00098",
+      "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
+      "url": "https://huggingface.co/papers/2612.00098",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
       "type": "research",
-      "timestamp": "2026-11-29T05:22:39.000Z",
-      "abstract": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms",
-      "authors": [],
-      "tags": [
-        "llama"
+      "timestamp": "2026-11-29T19:00:00.000Z",
+      "abstract": "Consistent long video generation requires preserving entity identity while tracking evolving states. Existing planning-based methods typically predefine entity-state trajectories and visual references",
+      "authors": [
+        "Yifei Jia",
+        "Pengjun Fang",
+        "Yazhou Xing",
+        "Jingyi Fa",
+        "Junhong Ruan"
       ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
+      "tags": [
+        "agent"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
