@@ -1,83 +1,24 @@
 {
-  "generatedAt": "2026-12-04T21:44:10.503Z",
+  "generatedAt": "2026-12-05T03:12:47.982Z",
   "date": "29-11-2026",
-  "count": 3,
+  "count": 1,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2611.41408",
-      "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
-      "url": "https://huggingface.co/papers/2611.41408",
+      "id": "hf_paper_2612.02295",
+      "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+      "url": "https://huggingface.co/papers/2612.02295",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-29T19:00:00.000Z",
-      "abstract": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at wri",
+      "abstract": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently. While parameter-efficien",
       "authors": [
-        "Xuanming Shang",
-        "Yuhang Han",
-        "Yan Shu",
-        "Dingning Liu",
-        "Li Ding"
-      ],
-      "tags": [
-        "multimodal"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.40816",
-      "title": "ZoomLynx: Learning to Zoom In on What Matters",
-      "url": "https://huggingface.co/papers/2611.40816",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-29T19:00:00.000Z",
-      "abstract": "Active reasoning matters. High-resolution visual tasks require models to seek local evidence and adapt their next move to what they observe. Yet base vision-language models may repeat uninformative zo",
-      "authors": [
-        "Wei Wei",
-        "Dongzi Shi",
-        "Qize Yu",
-        "Xini Ding",
-        "Hongming Chen"
+        "Rituraj Sharma",
+        "Noah Provenzano",
+        "Tu Vu"
       ],
       "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.40817",
-      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2611.40817",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-29T19:00:00.000Z",
-      "abstract": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing im",
-      "authors": [
-        "Qize Yu",
-        "Hanzhen Zhang",
-        "Yue Chen",
-        "Jiarui Lu",
-        "Tianxing Chen"
-      ],
-      "tags": [
-        "agent",
-        "reinforcement learning"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

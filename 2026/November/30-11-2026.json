@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:44:10.503Z",
+  "generatedAt": "2026-12-05T03:12:47.981Z",
   "date": "30-11-2026",
   "count": 8,
   "summary": null,
@@ -25,21 +25,23 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.02323",
-      "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
-      "url": "https://huggingface.co/papers/2612.02323",
+      "id": "hf_paper_2612.02599",
+      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+      "url": "https://huggingface.co/papers/2612.02599",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-30T19:00:00.000Z",
-      "abstract": "Zero-shot image classification approaches based on vision-language models (VLMs) typically follow the inductive inference paradigm, treating test samples independently. To compensate for the lack of l",
+      "abstract": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs su",
       "authors": [
-        "Matheus V. Todescato",
-        "Galadrielle Humblot-Renaux",
-        "Thomas B. Moeslund",
-        "Joel L. Carbonera"
+        "Nicolás Ugrinovic",
+        "Xiaoxuan Ma",
+        "Takaaki Shiratori",
+        "Kris Kitani"
       ],
-      "tags": [],
+      "tags": [
+        "agent"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -50,24 +52,21 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.02332",
-      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
-      "url": "https://huggingface.co/papers/2612.02332",
+      "id": "hf_paper_2612.02533",
+      "title": "A possible path towards intelligence",
+      "url": "https://huggingface.co/papers/2612.02533",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-30T19:00:00.000Z",
-      "abstract": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard a",
+      "abstract": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a cri",
       "authors": [
-        "Weihao Tan",
-        "Zhiyuan Hu",
-        "Bairen Yi",
-        "Longtao Zheng",
-        "Yuze Ma"
+        "Carlo A. Trugenberger",
+        "Tobias Hartung",
+        "M. Cristina Diamantini",
+        "Karl Jansen"
       ],
-      "tags": [
-        "agent"
-      ],
+      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
