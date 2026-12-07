@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T08:44:47.548Z",
+  "generatedAt": "2026-12-07T22:17:54.064Z",
   "date": "30-11-2026",
-  "count": 8,
+  "count": 9,
   "summary": null,
   "items": [
     {
@@ -25,19 +25,44 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.02599",
-      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
-      "url": "https://huggingface.co/papers/2612.02599",
+      "id": "hf_paper_2612.02063",
+      "title": "Synthetic Triangulation Matting for Translucent Color-Key Assets",
+      "url": "https://huggingface.co/papers/2612.02063",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-30T19:00:00.000Z",
-      "abstract": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs su",
+      "abstract": "Translucent structures such as veils, glassware, and thin fabrics cannot be uniquely separated from a single uniform screen because three RGB channels must specify both foreground color and alpha. Cla",
       "authors": [
-        "Nicolás Ugrinovic",
-        "Xiaoxuan Ma",
-        "Takaaki Shiratori",
-        "Kris Kitani"
+        "Muting Wang",
+        "Yicheng Xu",
+        "Jiayin Chen"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.02298",
+      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+      "url": "https://huggingface.co/papers/2612.02298",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-11-30T19:00:00.000Z",
+      "abstract": "Long-horizon browser tasks require agents to gather live evidence across websites, carry intermediate values across steps, and synthesize structured artifacts. However, agents may rely on parametric k",
+      "authors": [
+        "Chenting Xu",
+        "Chuang Peng",
+        "Zilin Guo",
+        "Qiang Lin",
+        "Yichen Liu"
       ],
       "tags": [
         "agent"
@@ -52,21 +77,24 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.02533",
-      "title": "A possible path towards intelligence",
-      "url": "https://huggingface.co/papers/2612.02533",
+      "id": "hf_paper_2612.01730",
+      "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+      "url": "https://huggingface.co/papers/2612.01730",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-30T19:00:00.000Z",
-      "abstract": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a cri",
+      "abstract": "Visual diversity is essential for learning robot policies from limited demonstrations, but language-controlled editing must preserve fine details and consistency across robot cameras. We present Xiaom",
       "authors": [
-        "Carlo A. Trugenberger",
-        "Tobias Hartung",
-        "M. Cristina Diamantini",
-        "Karl Jansen"
+        "Xinghang Li",
+        "Jiahang Cao",
+        "Jun Guo",
+        "Jingen Qu",
+        "Jiaxi Song"
       ],
-      "tags": [],
+      "tags": [
+        "robotics"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

@@ -1,39 +1,9 @@
 {
-  "generatedAt": "2026-12-07T08:44:47.547Z",
+  "generatedAt": "2026-12-07T22:17:54.064Z",
   "date": "01-12-2026",
-  "count": 13,
+  "count": 11,
   "summary": null,
   "items": [
-    {
-      "id": "gh_1136590548",
-      "title": "affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, and research",
-      "url": "https://github.com/affaan-m/ECC",
-      "source": "GitHub",
-      "sourceIcon": "⭐",
-      "type": "tool",
-      "timestamp": "2026-12-01T22:33:12Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "developer-tools",
-        "llm",
-        "mcp",
-        "productivity",
-        "JavaScript"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 317729,
-      "votes": 0,
-      "points": 0
-    },
     {
       "id": "nvidia_blog_https%3A%2F%2Fdeveloper.nvidia.com%2Fblo",
       "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
@@ -79,45 +49,25 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2603.26738",
-      "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
-      "url": "https://huggingface.co/papers/2603.26738",
+      "id": "hf_paper_2612.04464",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://huggingface.co/papers/2612.04464",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-01T19:00:00.000Z",
-      "abstract": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging systems have achieved accuracy approaching that of human experts, but the black-box nat",
+      "abstract": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate",
       "authors": [
-        "Guifeng Deng",
-        "Pan Wang",
-        "Mengfan Niu",
-        "Jiquan Wang",
-        "Shuying Rao"
+        "Yingpeng Ma",
+        "Yifei Leng",
+        "Yixin Huang",
+        "Yurun Chen",
+        "Chiyu Song"
       ],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.04123",
-      "title": "Variable-size Discovery and Representation of Atomic Propositions",
-      "url": "https://huggingface.co/papers/2612.04123",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-01T19:00:00.000Z",
-      "abstract": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing",
-      "authors": [
-        "Francesco Ortame",
-        "Roberto Navigli"
+      "tags": [
+        "agent",
+        "benchmark"
       ],
-      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -128,25 +78,27 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.03699",
-      "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
-      "url": "https://huggingface.co/papers/2612.03699",
+      "id": "hf_paper_2612.04093",
+      "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
+      "url": "https://huggingface.co/papers/2612.04093",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-01T19:00:00.000Z",
-      "abstract": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to change",
+      "abstract": "Domain-specific models often make repeated prediction errors on certain inputs -- mistakes that are hard to fix when data and technical support are limited. Can large language models (LLMs) repair the",
       "authors": [
-        "Tsun-Yi Yang",
-        "Ishan Khatri",
-        "Michael Arthur Leopold Pearce",
-        "Jarrod Lewis Williams",
-        "Thomas J. Cashman"
+        "Lang Gao",
+        "Shangxuan Chen",
+        "Jinghui Zhang",
+        "Chenxi Wang",
+        "Xiuying Chen"
       ],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
+      "tags": [
+        "llm"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -154,20 +106,24 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.04567",
-      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
-      "url": "https://huggingface.co/papers/2612.04567",
+      "id": "hf_paper_2612.03336",
+      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "url": "https://huggingface.co/papers/2612.03336",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-01T19:00:00.000Z",
-      "abstract": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information. Private vector search must hide not only the",
+      "abstract": "Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-project complexity, clear goals, runnable workspaces, and reliable evaluation remain sc",
       "authors": [
-        "Xuefeng Xu",
-        "Graham Cormode",
-        "Hakan Ferhatosmanoglu"
+        "Conghao Xiong",
+        "Chaofan Tao",
+        "Jierun Chen",
+        "Yuxin Jiang",
+        "Ruoyu Wang"
       ],
-      "tags": [],
+      "tags": [
+        "agent"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
