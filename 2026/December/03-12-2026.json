@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T07:46:56.156Z",
+  "generatedAt": "2026-12-08T19:53:42.496Z",
   "date": "03-12-2026",
-  "count": 25,
+  "count": 19,
   "summary": null,
   "items": [
     {
@@ -25,17 +25,19 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.07598",
-      "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
-      "url": "https://huggingface.co/papers/2612.07598",
+      "id": "hf_paper_2612.07980",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "url": "https://huggingface.co/papers/2612.07980",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "Models trained on millions of online chess games can predict which move a human player of a given rating will choose. Standard chess, however, rewards memorization of opening theory, making it unclear",
+      "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from",
       "authors": [
-        "Maria Rigaki",
-        "Sebastian Garcia"
+        "Jaden Park",
+        "Yiqun Mei",
+        "Yong Jae Lee",
+        "Shraman Pramanick"
       ],
       "tags": [],
       "score": 6,
@@ -48,46 +50,19 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.06945",
-      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
-      "url": "https://huggingface.co/papers/2612.06945",
+      "id": "hf_paper_2612.10944",
+      "title": "JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control",
+      "url": "https://huggingface.co/papers/2612.10944",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing",
+      "abstract": "World action models (WAMs) provide temporal supervision for robot control by predicting how observations evolve in demonstrations. Existing approaches, however, commonly predict targets in a fixed vis",
       "authors": [
-        "Jasper Burns",
-        "Batu El",
-        "Mete Erdogan",
-        "Fan Nie",
-        "Mykel J. Kochenderfer"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.07837",
-      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
-      "url": "https://huggingface.co/papers/2612.07837",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data",
-      "authors": [
-        "Alyx Liao",
-        "Vaclav Volhejn",
-        "Amelie Royer"
+        "Yanxu Meng",
+        "Yibin Yan",
+        "Ya Zhang",
+        "Weidi Xie"
       ],
       "tags": [],
       "score": 6,
@@ -100,149 +75,22 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.07857",
-      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
-      "url": "https://huggingface.co/papers/2612.07857",
+      "id": "hf_paper_2612.10935",
+      "title": "ManyUp: Multi-View Any Feature Upsampling",
+      "url": "https://huggingface.co/papers/2612.10935",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to t",
+      "abstract": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled chal",
       "authors": [
-        "Faouzi El Yagoubi",
-        "Alejandro Quintero",
-        "Ranwa Al Mallah"
-      ],
-      "tags": [
-        "llm",
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.07718",
-      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
-      "url": "https://huggingface.co/papers/2612.07718",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to",
-      "authors": [
-        "Alessio Miaschi",
-        "Cristiano Ciaccio",
-        "Felice Dell'Orletta",
-        "Giulia Venturi"
+        "Hyeonseo Yu",
+        "Hyunah Ko",
+        "Mungyeom Kim",
+        "Jaewoo Jung",
+        "Honggyu An"
       ],
       "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.07331",
-      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
-      "url": "https://huggingface.co/papers/2612.07331",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its p",
-      "authors": [
-        "Keuntae Kim",
-        "Yong Suk Choi"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.02509",
-      "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
-      "url": "https://huggingface.co/papers/2611.02509",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a preference for an animal carried by lists of numbers. Such subliminal learning can",
-      "authors": [
-        "Keuntae Kim",
-        "Yong Suk Choi"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.06851",
-      "title": "Asynchronous Agentic Poisoning",
-      "url": "https://huggingface.co/papers/2612.06851",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memor",
-      "authors": [
-        "Guangnian Wan",
-        "Shizun Wang",
-        "Qi Li",
-        "Xinchao Wang"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.07985",
-      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-      "url": "https://huggingface.co/papers/2612.07985",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a",
-      "authors": [
-        "Dingxi Zhang",
-        "Alexey Gavryushin",
-        "Bernt Schiele",
-        "Marc Pollefeys",
-        "Haofei Xu"
-      ],
-      "tags": [
-        "transformer"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -370,7 +218,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 173522,
+      "stars": 173584,
       "votes": 0,
       "points": 0
     },

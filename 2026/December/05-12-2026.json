@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T07:46:56.155Z",
+  "generatedAt": "2026-12-08T19:53:42.494Z",
   "date": "05-12-2026",
-  "count": 8,
+  "count": 9,
   "summary": null,
   "items": [
     {
@@ -38,6 +38,60 @@
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.10041",
+      "title": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
+      "url": "https://huggingface.co/papers/2612.10041",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-05T19:00:00.000Z",
+      "abstract": "We present Bielik 11B v3.2, a multilingual post-training iteration of the Bielik 11B v3 series. It delivers improvements in language understanding, reasoning, instruction following, tool use, and agen",
+      "authors": [
+        "Krzysztof Ociepa",
+        "Łukasz Flis",
+        "Krzysztof Wróbel",
+        "Adrian Gwoździej",
+        "Karol Jezierski"
+      ],
+      "tags": [
+        "training"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.10066",
+      "title": "MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation",
+      "url": "https://huggingface.co/papers/2612.10066",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-05T19:00:00.000Z",
+      "abstract": "Controllable video generation methods typically specify motion through references aligned to the output video, coupling articulation to the placement, scale and viewpoint of the reference. This compli",
+      "authors": [
+        "Agneet Chatterjee",
+        "Chitta Baral",
+        "Yezhou Yang",
+        "Radomír Měch",
+        "Kevin Blackburn-Matzen"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -143,37 +197,6 @@
       "downloads": 0,
       "likes": 0,
       "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "gh_132464395",
-      "title": "Snailclimb/JavaGuide — Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "url": "https://github.com/Snailclimb/JavaGuide",
-      "source": "GitHub",
-      "sourceIcon": "⭐",
-      "type": "tool",
-      "timestamp": "2026-12-05T07:39:30Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [
-        "agent",
-        "ai",
-        "context-engineering",
-        "deepseek",
-        "interview",
-        "java",
-        "mcp",
-        "mysql",
-        "redis",
-        "redisson"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 159813,
       "votes": 0,
       "points": 0
     }
