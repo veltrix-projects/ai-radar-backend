@@ -1,26 +1,28 @@
 {
-  "generatedAt": "2026-10-19T10:33:24.488Z",
+  "generatedAt": "2026-12-08T07:46:56.170Z",
   "date": "03-10-2026",
   "count": 1,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2610.05114",
-      "title": "Belief-Trajectory Energy: Measuring the Path to a Prediction",
-      "url": "https://huggingface.co/papers/2610.05114",
+      "id": "hf_paper_2611.33165",
+      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
+      "url": "https://huggingface.co/papers/2611.33165",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-10-03T20:00:00.000Z",
-      "abstract": "Large language models (LLMs) progressively revise their predictions across Transformer layers, yet we typically observe only the final output, discarding the trajectory through which it is formed. We",
+      "abstract": "AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires bu",
       "authors": [
-        "Jiahao Ying",
-        "Wei Tang",
-        "Boxian Ai",
-        "Yaoning Wang",
-        "Haotian Chen"
+        "Charles Arnal",
+        "Ahmad Rammal",
+        "Niket Patel",
+        "Fabian Gloeckle",
+        "Bartosz Piotrowski"
       ],
-      "tags": [],
+      "tags": [
+        "benchmark"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T22:17:54.064Z",
+  "generatedAt": "2026-12-08T07:46:56.159Z",
   "date": "01-12-2026",
-  "count": 11,
+  "count": 9,
   "summary": null,
   "items": [
     {
@@ -49,81 +49,21 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.04464",
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "url": "https://huggingface.co/papers/2612.04464",
+      "id": "hf_paper_2612.04585",
+      "title": "Probing Pretrained Image Generators for Universal Vision Tasks",
+      "url": "https://huggingface.co/papers/2612.04585",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-01T19:00:00.000Z",
-      "abstract": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate",
+      "abstract": "Modern image generators are trained to follow text instructions, yet text alone struggles on vision tasks that demand exact pixel layouts and output formats. We hypothesize that such large-scale pretr",
       "authors": [
-        "Yingpeng Ma",
-        "Yifei Leng",
-        "Yixin Huang",
-        "Yurun Chen",
-        "Chiyu Song"
+        "Tiange Xiang",
+        "Kristine Lu",
+        "Ehsan Adeli",
+        "Li Fei-Fei"
       ],
-      "tags": [
-        "agent",
-        "benchmark"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.04093",
-      "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
-      "url": "https://huggingface.co/papers/2612.04093",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-01T19:00:00.000Z",
-      "abstract": "Domain-specific models often make repeated prediction errors on certain inputs -- mistakes that are hard to fix when data and technical support are limited. Can large language models (LLMs) repair the",
-      "authors": [
-        "Lang Gao",
-        "Shangxuan Chen",
-        "Jinghui Zhang",
-        "Chenxi Wang",
-        "Xiuying Chen"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.03336",
-      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
-      "url": "https://huggingface.co/papers/2612.03336",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-01T19:00:00.000Z",
-      "abstract": "Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-project complexity, clear goals, runnable workspaces, and reliable evaluation remain sc",
-      "authors": [
-        "Conghao Xiong",
-        "Chaofan Tao",
-        "Jierun Chen",
-        "Yuxin Jiang",
-        "Ruoyu Wang"
-      ],
-      "tags": [
-        "agent"
-      ],
+      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

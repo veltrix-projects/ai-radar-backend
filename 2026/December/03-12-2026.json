@@ -1,49 +1,9 @@
 {
-  "generatedAt": "2026-12-07T22:17:54.063Z",
+  "generatedAt": "2026-12-08T07:46:56.156Z",
   "date": "03-12-2026",
-  "count": 23,
+  "count": 25,
   "summary": null,
   "items": [
-    {
-      "id": "the_verge_ai_https%3A%2F%2Fwww.theverge.com%2Fai-arti",
-      "title": "Silicon Valley, is this your king?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "source": "The Verge AI",
-      "sourceIcon": "🔺",
-      "type": "news",
-      "timestamp": "2026-12-03T23:15:00.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "the_verge_ai_https%3A%2F%2Fwww.theverge.com%2Fai-arti",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "source": "The Verge AI",
-      "sourceIcon": "🔺",
-      "type": "news",
-      "timestamp": "2026-12-03T22:59:14.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
     {
       "id": "404_media_https%3A%2F%2Fwww.404media.co%2Fpodcast-",
       "title": "Podcast: Government Malware Was on Apple’s App Store for Months",
@@ -65,20 +25,93 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.07080",
-      "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
-      "url": "https://huggingface.co/papers/2612.07080",
+      "id": "hf_paper_2612.07598",
+      "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
+      "url": "https://huggingface.co/papers/2612.07598",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "The strongest entries on robot manipulation benchmarks spend their compute at inference, calling a large model at every step. We spend it at development time instead: coding agents write the robot con",
+      "abstract": "Models trained on millions of online chess games can predict which move a human player of a given rating will choose. Standard chess, however, rewards memorization of opening theory, making it unclear",
       "authors": [
-        "Zheng Sun",
-        "Ge Wang",
-        "Mingkai Jia",
-        "Ziyue Zhu",
-        "Rui Zhang"
+        "Maria Rigaki",
+        "Sebastian Garcia"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.06945",
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "url": "https://huggingface.co/papers/2612.06945",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-03T19:00:00.000Z",
+      "abstract": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing",
+      "authors": [
+        "Jasper Burns",
+        "Batu El",
+        "Mete Erdogan",
+        "Fan Nie",
+        "Mykel J. Kochenderfer"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.07837",
+      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+      "url": "https://huggingface.co/papers/2612.07837",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-03T19:00:00.000Z",
+      "abstract": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data",
+      "authors": [
+        "Alyx Liao",
+        "Vaclav Volhejn",
+        "Amelie Royer"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.07857",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "url": "https://huggingface.co/papers/2612.07857",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-03T19:00:00.000Z",
+      "abstract": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to t",
+      "authors": [
+        "Faouzi El Yagoubi",
+        "Alejandro Quintero",
+        "Ranwa Al Mallah"
       ],
       "tags": [
         "llm",
@@ -94,20 +127,42 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.07941",
-      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-      "url": "https://huggingface.co/papers/2612.07941",
+      "id": "hf_paper_2612.07718",
+      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+      "url": "https://huggingface.co/papers/2612.07718",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce",
+      "abstract": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to",
       "authors": [
-        "Dongwon Kim",
-        "Yeho Gwon",
-        "Gawon Seo",
-        "Ying Wang",
-        "Gaoyue Zhou"
+        "Alessio Miaschi",
+        "Cristiano Ciaccio",
+        "Felice Dell'Orletta",
+        "Giulia Venturi"
+      ],
+      "tags": [],
+      "score": 8,
+      "priority": "HIGH",
+      "sentiment": "positive",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.07331",
+      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+      "url": "https://huggingface.co/papers/2612.07331",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-03T19:00:00.000Z",
+      "abstract": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its p",
+      "authors": [
+        "Keuntae Kim",
+        "Yong Suk Choi"
       ],
       "tags": [],
       "score": 6,
@@ -120,20 +175,17 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.07087",
-      "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
-      "url": "https://huggingface.co/papers/2612.07087",
+      "id": "hf_paper_2611.02509",
+      "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+      "url": "https://huggingface.co/papers/2611.02509",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "World-action models (WAMs) seek to improve robot policies by generating future observations, but visual generative modeling is computationally costly and targets flow velocities along denoising trajec",
+      "abstract": "Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a preference for an animal carried by lists of numbers. Such subliminal learning can",
       "authors": [
-        "Jiangyong Huang",
-        "Yubin Hu",
-        "Mengya Liu",
-        "Song-Chun Zhu",
-        "Baoxiong Jia"
+        "Keuntae Kim",
+        "Yong Suk Choi"
       ],
       "tags": [],
       "score": 6,
@@ -146,21 +198,50 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.07628",
-      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
-      "url": "https://huggingface.co/papers/2612.07628",
+      "id": "hf_paper_2612.06851",
+      "title": "Asynchronous Agentic Poisoning",
+      "url": "https://huggingface.co/papers/2612.06851",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play",
+      "abstract": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memor",
       "authors": [
-        "Minhyuk Hwang",
-        "Joonghyuk Shin",
-        "Jaesik Park"
+        "Guangnian Wan",
+        "Shizun Wang",
+        "Qi Li",
+        "Xinchao Wang"
       ],
       "tags": [
-        "training"
+        "agent"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.07985",
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "url": "https://huggingface.co/papers/2612.07985",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-03T19:00:00.000Z",
+      "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a",
+      "authors": [
+        "Dingxi Zhang",
+        "Alexey Gavryushin",
+        "Bernt Schiele",
+        "Marc Pollefeys",
+        "Haofei Xu"
+      ],
+      "tags": [
+        "transformer"
       ],
       "score": 6,
       "priority": "MEDIUM",
@@ -289,7 +370,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 173451,
+      "stars": 173522,
       "votes": 0,
       "points": 0
     },
@@ -327,28 +408,6 @@
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "404_media_https%3A%2F%2Fwww.404media.co%2Fgraphic-",
-      "title": "Graphic Designer for ISIS Sentenced to 15 Years in Prison",
-      "url": "https://www.404media.co/graphic-designer-for-isis-sentenced-to-15-years-in-prison/",
-      "source": "404 Media",
-      "sourceIcon": "📡",
-      "type": "news",
-      "timestamp": "2026-12-03T14:45:13.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [
-        "phi"
-      ],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
