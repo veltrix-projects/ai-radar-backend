@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T04:26:11.524Z",
+  "generatedAt": "2026-12-09T18:10:29.263Z",
   "date": "02-12-2026",
-  "count": 5,
+  "count": 4,
   "summary": null,
   "items": [
     {
@@ -47,47 +47,27 @@
       "points": 0
     },
     {
-      "id": "openai_blog_https%3A%2F%2Fopenai.com%2Fbusiness%2Fcu",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI Blog",
-      "sourceIcon": "🟢",
-      "type": "news",
-      "timestamp": "2026-12-02T20:00:00.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.04778",
-      "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
-      "url": "https://huggingface.co/papers/2612.04778",
+      "id": "hf_paper_2612.05657",
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "url": "https://huggingface.co/papers/2612.05657",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-02T19:00:00.000Z",
-      "abstract": "Textual chain-of-thought (CoT) helps language models solve complex problems through intermediate reasoning steps expressed in words, but visual details such as depth and object boundaries are difficul",
+      "abstract": "Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how produ",
       "authors": [
-        "Bomin Wei",
-        "Junwei Yu",
-        "Yiming Qin",
-        "Konstantinos Kallidromitis",
-        "Jiaxin Ge"
+        "Melissa Z. Pan",
+        "Shuo Yang",
+        "Negar Arabzadeh",
+        "Wei-Lin Chiang",
+        "Ion Stoica"
       ],
       "tags": [
-        "multimodal"
+        "agent"
       ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,

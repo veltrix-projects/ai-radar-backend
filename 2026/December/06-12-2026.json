@@ -1,22 +1,25 @@
 {
-  "generatedAt": "2026-12-09T04:26:11.521Z",
+  "generatedAt": "2026-12-09T18:10:29.260Z",
   "date": "06-12-2026",
-  "count": 12,
+  "count": 8,
   "summary": null,
   "items": [
     {
-      "id": "the_verge_ai_https%3A%2F%2Fwww.theverge.com%2Fai-arti",
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge AI",
-      "sourceIcon": "🔺",
-      "type": "news",
-      "timestamp": "2026-12-06T19:11:59.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [
-        "agent"
+      "id": "hf_paper_2612.11567",
+      "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+      "url": "https://huggingface.co/papers/2612.11567",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-06T19:00:00.000Z",
+      "abstract": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its o",
+      "authors": [
+        "Xingyu Yi",
+        "Chen Zhao",
+        "Yunshen Zhou",
+        "Xin Guo"
       ],
+      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -27,20 +30,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.11656",
-      "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
-      "url": "https://huggingface.co/papers/2612.11656",
+      "id": "hf_paper_2612.10316",
+      "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+      "url": "https://huggingface.co/papers/2612.10316",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-06T19:00:00.000Z",
-      "abstract": "World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation",
+      "abstract": "Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We eval",
       "authors": [
-        "Yikun Miao",
-        "Hongrui Yin",
-        "Zhiming Liu",
-        "Teng Xi",
-        "Xiaoyi Pang"
+        "Jia-Kai Dong",
+        "Zhao Xu",
+        "Tong Xie",
+        "Neiv Gupta",
+        "Cho-Jui Hsieh"
       ],
       "tags": [],
       "score": 8,
@@ -53,20 +56,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.11686",
-      "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
-      "url": "https://huggingface.co/papers/2612.11686",
+      "id": "hf_paper_2612.11880",
+      "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+      "url": "https://huggingface.co/papers/2612.11880",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-06T19:00:00.000Z",
-      "abstract": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a",
+      "abstract": "We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of d",
       "authors": [
-        "Jiahan Zhang",
-        "Shaoteng Liu",
-        "Tianyu Wang",
-        "Chongjian Ge",
-        "Soo Ye Kim"
+        "Zehuan Huang",
+        "Tian-Xing Xu",
+        "Chunli Peng",
+        "Cheng Zhang",
+        "Zeyi Zheng"
       ],
       "tags": [],
       "score": 6,
@@ -79,74 +82,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.10511",
-      "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
-      "url": "https://huggingface.co/papers/2612.10511",
+      "id": "hf_paper_2612.11717",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "url": "https://huggingface.co/papers/2612.11717",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-06T19:00:00.000Z",
-      "abstract": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that",
+      "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met",
       "authors": [
-        "Han Wu",
-        "Lu Zhang",
-        "Jihao Gu",
-        "Xiaoxu He",
-        "Yichen Wang"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.11484",
-      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-      "url": "https://huggingface.co/papers/2612.11484",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-06T19:00:00.000Z",
-      "abstract": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scali",
-      "authors": [
-        "MiniMax",
-        "Alan Shen",
-        "An Chen",
-        "Aonian Li",
-        "Baichuan Zhou"
-      ],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.10781",
-      "title": "The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies",
-      "url": "https://huggingface.co/papers/2612.10781",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-06T19:00:00.000Z",
-      "abstract": "Task success is the standard filter for keeping robot demonstrations. Yet successful demonstrations can still make strong visuomotor policies freeze in place or fail under new camera views. Our key in",
-      "authors": [
-        "Hanyun Cui",
-        "Lingwei Cao",
-        "Kangye Ji",
-        "Yuan Meng",
-        "Zhi Wang"
+        "Yujie Guo",
+        "Lingteng Qiu",
+        "Yihui Yang",
+        "Yudong Jin",
+        "Rui Peng"
       ],
       "tags": [],
       "score": 6,
@@ -159,28 +108,28 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.11421",
-      "title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training",
-      "url": "https://huggingface.co/papers/2612.11421",
+      "id": "hf_paper_2612.11333",
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "url": "https://huggingface.co/papers/2612.11333",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-06T19:00:00.000Z",
-      "abstract": "In large-scale LLM training, distributed synchronization and concurrent streams obscure what truly limits end-to-end performance: delays propagate across devices, while local speedups often fail to sh",
+      "abstract": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streami",
       "authors": [
-        "Yulong Ao",
-        "Qingliang Zhang",
-        "Weitao Li",
-        "Ke Yang",
-        "Yufeng Yang"
+        "Hongbo Liu",
+        "Peixian Chen",
+        "Kai Zou",
+        "Dian Zheng",
+        "Xiaozhe Li"
       ],
       "tags": [
         "llm",
-        "training"
+        "agent"
       ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
+      "score": 8,
+      "priority": "HIGH",
+      "sentiment": "positive",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -188,72 +137,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.11691",
-      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-      "url": "https://huggingface.co/papers/2612.11691",
+      "id": "hf_paper_2612.11712",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "url": "https://huggingface.co/papers/2612.11712",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-06T19:00:00.000Z",
-      "abstract": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace",
+      "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable com",
       "authors": [
-        "Liang Yue",
-        "Lekai Chen",
-        "Alvaro Velasquez",
-        "Eric A. Vance",
-        "Ashutosh Trivedi"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.11002",
-      "title": "Inspiration Sliders: Exploring Inspiration with Training-Free Image Editing",
-      "url": "https://huggingface.co/papers/2612.11002",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-06T19:00:00.000Z",
-      "abstract": "Inspiration is a catalyst for creativity, as novel ideas often originate from existing sources. However, translating influences into concrete visual creations is a challenging process. While image edi",
-      "authors": [
-        "Hila Manor",
-        "Matan Kleiner",
-        "Tomer Michaeli"
-      ],
-      "tags": [
-        "training"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.10857",
-      "title": "Proximal Actor-Critic",
-      "url": "https://huggingface.co/papers/2612.10857",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-06T19:00:00.000Z",
-      "abstract": "Credit assignment drives sample efficiency in reinforcement learning (RL), especially as large language model (LLM) RL shifts toward long-horizon, multi-turn tool use. Although actor-critic methods ad",
-      "authors": [
-        "Zikang Shan",
-        "Han Zhong",
-        "Xiaoyu Chen",
-        "Hangxing Wei",
-        "Li Zhao"
+        "Zehan Zheng",
+        "Wei Cao",
+        "Chenlong Wang",
+        "Xingrui Wang",
+        "Esther Xu Fei"
       ],
       "tags": [],
       "score": 6,

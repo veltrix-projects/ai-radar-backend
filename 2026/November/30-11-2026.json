@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T04:26:11.525Z",
+  "generatedAt": "2026-12-09T18:10:29.264Z",
   "date": "30-11-2026",
-  "count": 2,
+  "count": 4,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,60 @@
       "tags": [],
       "score": 4,
       "priority": "LOW",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.02194",
+      "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting",
+      "url": "https://huggingface.co/papers/2612.02194",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-11-30T19:00:00.000Z",
+      "abstract": "Dexterous retargeting requires robot hands to reproduce human manipulation despite differences in hand morphology and contact geometry. Kinematic mappings provide robot commands, but preserving the de",
+      "authors": [
+        "Jin-Chuan Shi",
+        "Yangjinhui Xu",
+        "Liyang Li",
+        "Muzhi Zhu",
+        "Jiadong Hong"
+      ],
+      "tags": [
+        "training"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.01887",
+      "title": "ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement",
+      "url": "https://huggingface.co/papers/2612.01887",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-11-30T19:00:00.000Z",
+      "abstract": "To adapt pretrained vision-language-action (VLA) policies to new environments, self-improvement methods train on rollouts collected by the policies themselves. Successful rollouts tend to come from ca",
+      "authors": [
+        "Xiaoya Lu",
+        "Zhichao Wu",
+        "Sukai Wang",
+        "Zeren Chen",
+        "Wenyuan Xie"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,

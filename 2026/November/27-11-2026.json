@@ -1,24 +1,27 @@
 {
-  "generatedAt": "2026-12-07T22:17:54.066Z",
+  "generatedAt": "2026-12-09T18:10:29.265Z",
   "date": "27-11-2026",
   "count": 1,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2611.38708",
-      "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
-      "url": "https://huggingface.co/papers/2611.38708",
+      "id": "hf_paper_2611.38753",
+      "title": "GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars",
+      "url": "https://huggingface.co/papers/2611.38753",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-27T19:00:00.000Z",
-      "abstract": "Despite their strong general capabilities, vision-language models (VLMs) struggle to accurately predict directional relations such as left of, right of, above, below, in front of, and behind. Steering",
+      "abstract": "One-shot animatable head avatar reconstruction aims to reconstruct a 3D head from a single image and animate it under novel motions. Although recent feed-forward methods have advanced the field with l",
       "authors": [
-        "Patricia Stöhr",
-        "Hannah Kniesel",
-        "Timo Ropinski"
+        "Shuling Zhao",
+        "Andrew Hung",
+        "Boyao Zhou",
+        "Dan Xu"
       ],
-      "tags": [],
+      "tags": [
+        "diffusion"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

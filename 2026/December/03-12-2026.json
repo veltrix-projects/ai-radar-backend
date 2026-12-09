@@ -1,22 +1,24 @@
 {
-  "generatedAt": "2026-12-09T04:26:11.523Z",
+  "generatedAt": "2026-12-09T18:10:29.263Z",
   "date": "03-12-2026",
   "count": 16,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2612.10752",
-      "title": "Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4",
-      "url": "https://huggingface.co/papers/2612.10752",
+      "id": "hf_paper_2612.05042",
+      "title": "Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion",
+      "url": "https://huggingface.co/papers/2612.05042",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "Since Minsky and Papert (1969), the exclusive-OR (XOR) parity task has stood as the canonical mathematical obstruction demonstrating that a single affine linear threshold unit achieves at most 3/4 (75",
+      "abstract": "Modern creative workflows are inherently layered: editors expect to isolate, replace, insert, or remove a single object while leaving the rest of the scene untouched. Yet generative models treat every",
       "authors": [
-        "Volkan Dagli",
-        "Zerrin Dagli",
-        "Daghan Dagli"
+        "Shivam Singh",
+        "Srujana Gattupalli",
+        "Samarth Gupta",
+        "Yezhou Yang",
+        "Vidya Narayanan"
       ],
       "tags": [],
       "score": 6,
@@ -29,49 +31,53 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.08354",
-      "title": "What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment",
-      "url": "https://huggingface.co/papers/2612.08354",
+      "id": "hf_paper_2612.08204",
+      "title": "Be Precise: Enriching Pretrained Generators with Structured Attribute Control",
+      "url": "https://huggingface.co/papers/2612.08204",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "The Platonic Representation Hypothesis holds that the representations of models trained on different modalities converge, as scale grows, toward a shared model of reality. The debate has focused on ho",
+      "abstract": "Modern generative models increasingly emphasize open-ended control through natural language. Yet, many real-world applications demand a different capability: the ability to precisely generate content",
       "authors": [
-        "Fatih Kutlu"
+        "Hao Phung",
+        "Fengbei Liu",
+        "Ilan Richter",
+        "Deborah Estrin",
+        "Mert R. Sabuncu"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.07018",
+      "title": "Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought",
+      "url": "https://huggingface.co/papers/2612.07018",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-03T19:00:00.000Z",
+      "abstract": "Accurate Oracle Bone Inscriptions (OBI) interpretation often involves progressive visual focusing and contextual reasoning, characteristics commonly observed in expert workflows. While recent Multimod",
+      "authors": [
+        "Zijian Chen",
+        "Wenjie Hua",
+        "Tingzhu Chen",
+        "Wenjun Zhang",
+        "Guangtao Zhai"
       ],
       "tags": [
-        "alignment"
+        "multimodal"
       ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.07385",
-      "title": "Scaling Enables Generalist Brain MRI Foundation Models",
-      "url": "https://huggingface.co/papers/2612.07385",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-03T19:00:00.000Z",
-      "abstract": "Foundation models have emerged as generalists in vision and language, yet brain MRI foundation models typically excel at either classification or segmentation, but not both. Here we show that scale ov",
-      "authors": [
-        "Asbjørn Munk",
-        "Stefano Cerri",
-        "Jakob Ambsdorf",
-        "Daniel Penchev",
-        "Pablo Rocamora García"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
+      "score": 8,
+      "priority": "HIGH",
+      "sentiment": "positive",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -156,7 +162,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 173685,
+      "stars": 173746,
       "votes": 0,
       "points": 0
     },
