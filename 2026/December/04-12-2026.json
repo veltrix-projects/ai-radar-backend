@@ -1,59 +1,9 @@
 {
-  "generatedAt": "2026-12-09T18:10:29.262Z",
+  "generatedAt": "2026-12-10T07:45:40.657Z",
   "date": "04-12-2026",
-  "count": 11,
+  "count": 9,
   "summary": null,
   "items": [
-    {
-      "id": "hf_paper_2612.08857",
-      "title": "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost",
-      "url": "https://huggingface.co/papers/2612.08857",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-04T19:00:00.000Z",
-      "abstract": "Majority voting, or self-consistency, samples N rollouts per question and returns the most frequent answer. The budget N is fixed in advance and paid in full on every question, including the many ques",
-      "authors": [
-        "Bar Alon",
-        "Din Alon",
-        "Lior Wolf"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.00568",
-      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-      "url": "https://huggingface.co/papers/2612.00568",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-04T19:00:00.000Z",
-      "abstract": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the qu",
-      "authors": [
-        "Tianyi Chen",
-        "Sihan Chen",
-        "Xiaoyi Qu",
-        "Dan Zhao",
-        "Ruomei Yan"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
     {
       "id": "nvidia_blog_https%3A%2F%2Fdeveloper.nvidia.com%2Fblo",
       "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
@@ -103,7 +53,7 @@
       "source": "Google Research",
       "sourceIcon": "🔍",
       "type": "research",
-      "timestamp": "2026-12-04T16:05:12.000Z",
+      "timestamp": "2026-12-04T16:05:00.000Z",
       "abstract": "General Science",
       "authors": [],
       "tags": [

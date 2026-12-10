@@ -1,28 +1,26 @@
 {
-  "generatedAt": "2026-12-09T18:10:29.262Z",
+  "generatedAt": "2026-12-10T07:45:40.656Z",
   "date": "05-12-2026",
   "count": 3,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2612.09708",
-      "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
-      "url": "https://huggingface.co/papers/2612.09708",
+      "id": "hf_paper_2612.09310",
+      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "url": "https://huggingface.co/papers/2612.09310",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-05T19:00:00.000Z",
-      "abstract": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully o",
+      "abstract": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probabil",
       "authors": [
-        "ZGCM Team",
-        "Haoxiang Guan",
-        "Jiyan He",
-        "Yifei Shen",
-        "Xiaoqing Zhang"
+        "Chengxiang Huang",
+        "Haopeng Zhang",
+        "Rui Dai",
+        "Kaikui Liu",
+        "Xiangxiang Chu"
       ],
-      "tags": [
-        "training"
-      ],
+      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
