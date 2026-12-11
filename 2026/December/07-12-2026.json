@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T07:45:40.655Z",
+  "generatedAt": "2026-12-11T00:52:40.183Z",
   "date": "07-12-2026",
-  "count": 14,
+  "count": 9,
   "summary": null,
   "items": [
     {
@@ -27,36 +27,6 @@
       "points": 0
     },
     {
-      "id": "gh_1136590548",
-      "title": "affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, and research",
-      "url": "https://github.com/affaan-m/ECC",
-      "source": "GitHub",
-      "sourceIcon": "⭐",
-      "type": "tool",
-      "timestamp": "2026-12-07T20:54:38Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "developer-tools",
-        "llm",
-        "mcp",
-        "productivity",
-        "JavaScript"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 320107,
-      "votes": 0,
-      "points": 0
-    },
-    {
       "id": "404_media_https%3A%2F%2Fwww.404media.co%2Fwar-thun",
       "title": "‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down",
       "url": "https://www.404media.co/war-thunder-shutting-down/",
@@ -77,72 +47,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.12957",
-      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
-      "url": "https://huggingface.co/papers/2612.12957",
+      "id": "hf_paper_2612.12549",
+      "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
+      "url": "https://huggingface.co/papers/2612.12549",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-07T19:00:00.000Z",
-      "abstract": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantizati",
+      "abstract": "Despite the impressive performance of diffusion models in image and video generation, their slow inference limits practical deployment. Recent works accelerate inference by distilling multi-step diffu",
       "authors": [
-        "Jeffrey T. H. Wong",
-        "Cheng Zhang",
-        "Wayne Luk",
-        "Yiren Zhao"
-      ],
-      "tags": [
-        "llm",
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.13358",
-      "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
-      "url": "https://huggingface.co/papers/2612.13358",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-07T19:00:00.000Z",
-      "abstract": "Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation wi",
-      "authors": [
-        "Zhonghao Dai",
-        "Yunfeng Wu",
-        "Songhua Liu"
-      ],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.13564",
-      "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
-      "url": "https://huggingface.co/papers/2612.13564",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-07T19:00:00.000Z",
-      "abstract": "Earth observation archives hold decades of imagery, yet finding where and when a described change occurred remains an open problem. We formulate open-vocabulary change localization: given a change que",
-      "authors": [
-        "Dionysis Christopoulos",
-        "Bill Psomas",
-        "Sotirios Spanos",
-        "Valerio Marsocci",
-        "Valsamis Ntouskos"
+        "Lei Wang",
+        "Dong Xiang",
+        "Senmao Li",
+        "Yunlong Xi",
+        "Yudong Zhu"
       ],
       "tags": [],
       "score": 6,
@@ -155,72 +73,22 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.13496",
-      "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
-      "url": "https://huggingface.co/papers/2612.13496",
+      "id": "hf_paper_2612.11116",
+      "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+      "url": "https://huggingface.co/papers/2612.11116",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-07T19:00:00.000Z",
-      "abstract": "Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-view renders often lack fine details that the nearby input views clearly capture.",
+      "abstract": "GUI agents complete tasks by grounding each instruction to a click. Each click sets up the screen for the next step, so one wrong click can derail the whole task. An agent must therefore know not only",
       "authors": [
-        "Aaron Olender",
-        "Roni Itkin",
-        "Ishay Be'ery",
-        "Ianir Ideses",
-        "Sagie Benaim"
+        "Yoonsik Park",
+        "Doohyuk Jang",
+        "Hyun Ryu",
+        "Eunho Yang",
+        "Joonhyung Park"
       ],
       "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.13444",
-      "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
-      "url": "https://huggingface.co/papers/2612.13444",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-07T19:00:00.000Z",
-      "abstract": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder wi",
-      "authors": [
-        "Tardelli Ronan Coelho Stekel"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.12298",
-      "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
-      "url": "https://huggingface.co/papers/2612.12298",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-07T19:00:00.000Z",
-      "abstract": "Embodied agents use gestures while speaking and listening, and thus require online motion generation conditioned only on the observed speech. However, existing methods often leak future information th",
-      "authors": [
-        "Md Mubtasim Ahasan",
-        "Pranjal Kumar Nandi",
-        "Aman Chadha",
-        "Amin Ahsan Ali",
-        "Md Mofijul Islam"
-      ],
-      "tags": [
-        "speech"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
