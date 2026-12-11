@@ -1,26 +1,52 @@
 {
-  "generatedAt": "2026-12-11T00:52:40.188Z",
+  "generatedAt": "2026-12-11T15:57:04.539Z",
   "date": "29-11-2026",
-  "count": 1,
+  "count": 2,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2611.41415",
-      "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
-      "url": "https://huggingface.co/papers/2611.41415",
+      "id": "hf_paper_2611.40627",
+      "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+      "url": "https://huggingface.co/papers/2611.40627",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-29T19:00:00.000Z",
-      "abstract": "Perceiving 3D motion in live video calls for point tracking that responds to each frame as it arrives, without waiting for future observations. Many existing methods rely on offline full-video process",
+      "abstract": "Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same",
       "authors": [
-        "Zhuoyuan Li",
-        "Jiahao Lu",
-        "Andrea Emir Sevincel",
-        "Yanzhe Liang",
-        "Chengfeng Zhao"
+        "Tianjun Gu",
+        "Shao Zeng",
+        "Ruixin Zhang",
+        "Chenghua Gong",
+        "Haoran Li"
       ],
-      "tags": [],
+      "tags": [
+        "agent"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2611.41556",
+      "title": "Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers",
+      "url": "https://huggingface.co/papers/2611.41556",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-11-29T19:00:00.000Z",
+      "abstract": "Open LLMs are heavily remixed, so their lineages are difficult to trace. Existing weight-based model lineage measurements are restricted to models of the same size or tokenizers or do not properly han",
+      "authors": [
+        "Matthew Ritch"
+      ],
+      "tags": [
+        "llm"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

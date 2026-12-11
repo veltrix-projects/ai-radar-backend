@@ -1,26 +1,50 @@
 {
-  "generatedAt": "2026-12-11T00:52:40.184Z",
+  "generatedAt": "2026-12-11T15:57:04.536Z",
   "date": "06-12-2026",
-  "count": 2,
+  "count": 3,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2612.11463",
-      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
-      "url": "https://huggingface.co/papers/2612.11463",
+      "id": "hf_paper_2612.11711",
+      "title": "Action Decision Models for Computer Use",
+      "url": "https://huggingface.co/papers/2612.11711",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-06T19:00:00.000Z",
-      "abstract": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hy",
+      "abstract": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a",
       "authors": [
-        "Muxi Diao",
-        "Lele Yang",
-        "Jiankang Chen",
-        "Bin Wen",
-        "Jiapeng Chen"
+        "Zixian Ma",
+        "Piotr Teterwak",
+        "David An",
+        "Jiayuan Yan",
+        "Qijia He"
       ],
       "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.11940",
+      "title": "Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?",
+      "url": "https://huggingface.co/papers/2612.11940",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-06T19:00:00.000Z",
+      "abstract": "Temporal video benchmarks are meant to reward models that watch the video. We show that, to a large degree, they reward two statistics of the annotations instead: how long the annotated moments last,",
+      "authors": [
+        "Monish Soundar Raj"
+      ],
+      "tags": [
+        "benchmark"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

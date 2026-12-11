@@ -1,26 +1,77 @@
 {
-  "generatedAt": "2026-12-07T22:17:54.066Z",
+  "generatedAt": "2026-12-11T15:57:04.540Z",
   "date": "26-11-2026",
-  "count": 1,
+  "count": 3,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2611.36923",
-      "title": "Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes",
-      "url": "https://huggingface.co/papers/2611.36923",
+      "id": "hf_paper_2611.37825",
+      "title": "Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators",
+      "url": "https://huggingface.co/papers/2611.37825",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-26T19:00:00.000Z",
-      "abstract": "Active exploration in cluttered environments is essential for reconstructing occluded 3D scenes, requiring both observation and physical interaction. Existing methods rely on belief maps that indicate",
+      "abstract": "Aesthetic portrait reshooting aims to improve portrait aesthetics through adjustments available during a photoshoot, including camera control, pose, expression, and lighting. Existing image editors ca",
       "authors": [
-        "Suyun Lee",
-        "Minsoo Choi",
-        "Jihwan Gong",
-        "Unghui Nam",
-        "Minji Bae"
+        "Shen Ou-Yang",
+        "Dong Chen",
+        "Xianhui Lin",
+        "Xiaoming Li"
       ],
       "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2611.37830",
+      "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+      "url": "https://huggingface.co/papers/2611.37830",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-11-26T19:00:00.000Z",
+      "abstract": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the righ",
+      "authors": [
+        "Weihang Li",
+        "Junwen Huang",
+        "Muayad Chalabi",
+        "Yuan Feng",
+        "Yuming Li"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2611.37241",
+      "title": "Scene-Graph Steering for Video Diffusion Models",
+      "url": "https://huggingface.co/papers/2611.37241",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-11-26T19:00:00.000Z",
+      "abstract": "Text-to-video diffusion models can generate remarkable videos, but still struggle when prompts involve multiple relations between objects, often missing or misplacing some of them. Existing approaches",
+      "authors": [
+        "Leonardo Stoppani",
+        "Donald Shenaj",
+        "Davide Bacciu"
+      ],
+      "tags": [
+        "diffusion"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
