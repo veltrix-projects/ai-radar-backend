@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T15:57:04.535Z",
+  "generatedAt": "2026-12-12T07:59:34.035Z",
   "date": "08-12-2026",
-  "count": 15,
+  "count": 13,
   "summary": null,
   "items": [
     {
@@ -25,20 +25,45 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.15016",
-      "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
-      "url": "https://huggingface.co/papers/2612.15016",
+      "id": "hf_paper_2609.38492",
+      "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+      "url": "https://huggingface.co/papers/2609.38492",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-08T19:00:00.000Z",
-      "abstract": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from",
+      "abstract": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.",
       "authors": [
-        "Nemo Lv",
-        "Rio Yang",
-        "Nolan Ho",
-        "Steven Chiang",
-        "Kieran Liu"
+        "Volkan Dagli",
+        "Zerrin Dagli",
+        "Daghan Dagli",
+        "Volkan Dağlı"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.15277",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "url": "https://huggingface.co/papers/2612.15277",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-08T19:00:00.000Z",
+      "abstract": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using t",
+      "authors": [
+        "Hanyang Yu",
+        "Haitao Lin",
+        "Qijin She",
+        "Wun Lam Yeung",
+        "Yu Liu"
       ],
       "tags": [
         "training"
@@ -53,99 +78,24 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.14961",
-      "title": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
-      "url": "https://huggingface.co/papers/2612.14961",
+      "id": "hf_paper_2612.15230",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.15230",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-08T19:00:00.000Z",
-      "abstract": "Industrial anomaly generation aims to alleviate the scarcity of defective training samples in visual inspection. However, existing methods often rely on defect-specific learning, textual conditioning,",
+      "abstract": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing metho",
       "authors": [
-        "Yuanzhi Wang",
-        "Ruiqi Li",
-        "Shangquan Sun",
-        "Xu He",
-        "Tianwei Zhang"
+        "Xikai Liu",
+        "Chunyang Li",
+        "Yingxin Li",
+        "Kaiyu Jiang",
+        "Bin Wen"
       ],
       "tags": [
-        "benchmark"
+        "agent"
       ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.14607",
-      "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-      "url": "https://huggingface.co/papers/2612.14607",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-08T19:00:00.000Z",
-      "abstract": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators loc",
-      "authors": [
-        "Xukun Qin",
-        "Pingrui Zhang",
-        "Haotian Wang",
-        "Xianqiang Gao",
-        "Zhongrui You"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.14592",
-      "title": "ReDefiNER: Rule-Defined Named Entity Recognition",
-      "url": "https://huggingface.co/papers/2612.14592",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-08T19:00:00.000Z",
-      "abstract": "In real-world entity extraction, the entity types, the span boundaries and the way overlapping types are resolved differ from one application to another, and they keep changing as the requirements cha",
-      "authors": [
-        "Cibe Hariharan Kumaresan",
-        "Sethuraman T A"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.15336",
-      "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
-      "url": "https://huggingface.co/papers/2612.15336",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-08T19:00:00.000Z",
-      "abstract": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared m",
-      "authors": [
-        "Hanyun Cui",
-        "Fansen Meng",
-        "Yuan Meng",
-        "Yufeng Yao",
-        "Kangye Ji"
-      ],
-      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

@@ -1,22 +1,31 @@
 {
-  "generatedAt": "2026-08-24T10:08:15.874Z",
+  "generatedAt": "2026-12-12T07:59:34.050Z",
   "date": "10-08-2026",
   "count": 1,
   "summary": null,
   "items": [
     {
-      "id": "mit_tech_review_https%3A%2F%2Fwww.technologyreview.com%2",
-      "title": "AI professors are negotiating the new realities of academic research",
-      "url": "https://www.technologyreview.com/2026/08/10/1141597/ai-professors-are-negotiating-the-new-realities-of-academic-research/",
-      "source": "MIT Tech Review",
-      "sourceIcon": "🏛️",
+      "id": "hf_paper_2612.13730",
+      "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+      "url": "https://huggingface.co/papers/2612.13730",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-08-10T20:00:00.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
+      "abstract": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and mem",
+      "authors": [
+        "Peilin Li",
+        "Xingxing Hao",
+        "Hongtao Chen",
+        "Weiyu Xie",
+        "Yaowei Zheng"
+      ],
+      "tags": [
+        "transformer",
+        "fine-tuning"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,

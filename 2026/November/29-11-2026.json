@@ -1,51 +1,28 @@
 {
-  "generatedAt": "2026-12-11T15:57:04.539Z",
+  "generatedAt": "2026-12-12T07:59:34.039Z",
   "date": "29-11-2026",
-  "count": 2,
+  "count": 1,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2611.40627",
-      "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
-      "url": "https://huggingface.co/papers/2611.40627",
+      "id": "hf_paper_2611.40844",
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "url": "https://huggingface.co/papers/2611.40844",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-29T19:00:00.000Z",
-      "abstract": "Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same",
+      "abstract": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipa",
       "authors": [
-        "Tianjun Gu",
-        "Shao Zeng",
-        "Ruixin Zhang",
-        "Chenghua Gong",
-        "Haoran Li"
+        "Weizhi Zhang",
+        "Wei-Chieh Huang",
+        "Yueqing Liang",
+        "Liwei Jiang",
+        "Zhengxiang Wang"
       ],
       "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.41556",
-      "title": "Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers",
-      "url": "https://huggingface.co/papers/2611.41556",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-29T19:00:00.000Z",
-      "abstract": "Open LLMs are heavily remixed, so their lineages are difficult to trace. Existing weight-based model lineage measurements are restricted to models of the same size or tokenizers or do not properly han",
-      "authors": [
-        "Matthew Ritch"
-      ],
-      "tags": [
-        "llm"
+        "agent",
+        "benchmark"
       ],
       "score": 6,
       "priority": "MEDIUM",
