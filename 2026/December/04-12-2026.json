@@ -1,86 +1,9 @@
 {
-  "generatedAt": "2026-12-14T17:45:52.558Z",
+  "generatedAt": "2026-12-15T13:34:08.213Z",
   "date": "04-12-2026",
-  "count": 5,
+  "count": 1,
   "summary": null,
   "items": [
-    {
-      "id": "hf_paper_2612.09231",
-      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-      "url": "https://huggingface.co/papers/2612.09231",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-04T19:00:00.000Z",
-      "abstract": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable un",
-      "authors": [
-        "Jason Toskov",
-        "Oriol Barbany",
-        "Rishubh Singh",
-        "Jinya Sakurai",
-        "Efe Tarhan"
-      ],
-      "tags": [
-        "multimodal"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.08451",
-      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-      "url": "https://huggingface.co/papers/2612.08451",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-04T19:00:00.000Z",
-      "abstract": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective mem",
-      "authors": [
-        "Hongjun Liu",
-        "Shuyu Chen",
-        "Kaiser Sun",
-        "Ruohao Li",
-        "Chen Zhao"
-      ],
-      "tags": [
-        "multimodal",
-        "agent"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "nvidia_blog_https%3A%2F%2Fdeveloper.nvidia.com%2Fblo",
-      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-      "source": "NVIDIA Blog",
-      "sourceIcon": "🟩",
-      "type": "tool",
-      "timestamp": "2026-12-04T17:49:23.000Z",
-      "abstract": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...]]>",
-      "authors": [],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
     {
       "id": "google_research_https%3A%2F%2Fresearch.google%2Fblog%2Fc",
       "title": "Commitment tuning: Training reasoning models without annotated rationales",
@@ -94,26 +17,6 @@
       "tags": [
         "training"
       ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "nvidia_blog_https%3A%2F%2Fdeveloper.nvidia.com%2Fblo",
-      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
-      "source": "NVIDIA Blog",
-      "sourceIcon": "🟩",
-      "type": "tool",
-      "timestamp": "2026-12-04T16:00:00.000Z",
-      "abstract": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...]]>",
-      "authors": [],
-      "tags": [],
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",

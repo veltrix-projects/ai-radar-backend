@@ -1,50 +1,23 @@
 {
-  "generatedAt": "2026-12-14T17:45:52.557Z",
+  "generatedAt": "2026-12-15T13:34:08.213Z",
   "date": "07-12-2026",
-  "count": 5,
+  "count": 4,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2612.12662",
-      "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
-      "url": "https://huggingface.co/papers/2612.12662",
+      "id": "hf_paper_2612.13924",
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "url": "https://huggingface.co/papers/2612.13924",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-07T19:00:00.000Z",
-      "abstract": "Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages. Existing evaluators focus lar",
+      "abstract": "When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This",
       "authors": [
-        "Haowen Gao",
-        "Haoran Chen",
-        "Yuexiang Xie",
-        "Can Wang",
-        "Shasha Guo"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.12533",
-      "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
-      "url": "https://huggingface.co/papers/2612.12533",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-07T19:00:00.000Z",
-      "abstract": "Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy's ability to generate successful tra",
-      "authors": [
-        "Haowen Gao",
-        "Shasha Guo",
-        "Liang Pang",
-        "Haoran Chen",
-        "Zhaoyang Liu"
+        "Liav Eitan",
+        "Amit Berger",
+        "Lilach Saban",
+        "Roy Hajaj"
       ],
       "tags": [
         "agent"
@@ -59,22 +32,25 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.13194",
-      "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
-      "url": "https://huggingface.co/papers/2612.13194",
+      "id": "hf_paper_2612.12443",
+      "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+      "url": "https://huggingface.co/papers/2612.12443",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-07T19:00:00.000Z",
-      "abstract": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer meth",
+      "abstract": "We present ProbTraj for benchmarking and post-training probabilistic forecasters. ProbTraj-Bench pairs precisely defined events with forecast cutoffs, frozen evidence, and resolved outcomes, evaluatin",
       "authors": [
-        "Wangze Xu",
-        "Yifan Zhan",
-        "Yifei Liu",
-        "Junfeng Lyu",
-        "Xingye Hu"
+        "Yichen Guo",
+        "Haowen Wang",
+        "Yixuan Zhang",
+        "Hengshen Chen",
+        "Lin William Cong"
       ],
-      "tags": [],
+      "tags": [
+        "benchmark",
+        "training"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

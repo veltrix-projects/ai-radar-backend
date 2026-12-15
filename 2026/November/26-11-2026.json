@@ -1,76 +1,25 @@
 {
-  "generatedAt": "2026-12-11T15:57:04.540Z",
+  "generatedAt": "2026-12-15T13:34:08.216Z",
   "date": "26-11-2026",
-  "count": 3,
+  "count": 1,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2611.37825",
-      "title": "Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators",
-      "url": "https://huggingface.co/papers/2611.37825",
+      "id": "hf_paper_2612.13763",
+      "title": "Can AI Agents Repair Patient World Models?",
+      "url": "https://huggingface.co/papers/2612.13763",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-11-26T19:00:00.000Z",
-      "abstract": "Aesthetic portrait reshooting aims to improve portrait aesthetics through adjustments available during a photoshoot, including camera control, pose, expression, and lighting. Existing image editors ca",
+      "abstract": "AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated inte",
       "authors": [
-        "Shen Ou-Yang",
-        "Dong Chen",
-        "Xianhui Lin",
-        "Xiaoming Li"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.37830",
-      "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
-      "url": "https://huggingface.co/papers/2611.37830",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-26T19:00:00.000Z",
-      "abstract": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the righ",
-      "authors": [
-        "Weihang Li",
-        "Junwen Huang",
-        "Muayad Chalabi",
-        "Yuan Feng",
-        "Yuming Li"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2611.37241",
-      "title": "Scene-Graph Steering for Video Diffusion Models",
-      "url": "https://huggingface.co/papers/2611.37241",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-11-26T19:00:00.000Z",
-      "abstract": "Text-to-video diffusion models can generate remarkable videos, but still struggle when prompts involve multiple relations between objects, often missing or misplacing some of them. Existing approaches",
-      "authors": [
-        "Leonardo Stoppani",
-        "Donald Shenaj",
-        "Davide Bacciu"
+        "Xinye Yang",
+        "Yuli Wang",
+        "Harrison Bai"
       ],
       "tags": [
-        "diffusion"
+        "agent"
       ],
       "score": 6,
       "priority": "MEDIUM",
