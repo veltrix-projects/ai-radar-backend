@@ -1,21 +1,28 @@
 {
-  "generatedAt": "2026-12-16T17:40:56.723Z",
+  "generatedAt": "2026-12-16T23:38:39.459Z",
   "date": "10-12-2026",
   "count": 5,
   "summary": null,
   "items": [
     {
-      "id": "aws_ml_blog_https%3A%2F%2Faws.amazon.com%2Fblogs%2Fm",
-      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
-      "source": "AWS ML Blog",
-      "sourceIcon": "☁️",
-      "type": "tool",
-      "timestamp": "2026-12-10T22:29:27.000Z",
-      "abstract": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it usin",
-      "authors": [],
+      "id": "hf_paper_2612.18018",
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "url": "https://huggingface.co/papers/2612.18018",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-10T19:00:00.000Z",
+      "abstract": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace wi",
+      "authors": [
+        "Ting Sun",
+        "Yixuan Qiu",
+        "Yanru Li",
+        "Quzhe Huang",
+        "Miaolei Zhang"
+      ],
       "tags": [
-        "agent"
+        "llm",
+        "inference"
       ],
       "score": 6,
       "priority": "MEDIUM",
