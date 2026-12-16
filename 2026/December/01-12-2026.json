@@ -1,55 +1,26 @@
 {
-  "generatedAt": "2026-12-15T13:34:08.215Z",
+  "generatedAt": "2026-12-16T06:51:03.746Z",
   "date": "01-12-2026",
-  "count": 4,
+  "count": 3,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2612.03212",
-      "title": "Not Where You Think: Which Steps Matter to Robot Policies",
-      "url": "https://huggingface.co/papers/2612.03212",
+      "id": "hf_paper_2612.04027",
+      "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+      "url": "https://huggingface.co/papers/2612.04027",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-01T19:00:00.000Z",
-      "abstract": "A common assumption in robot learning is that the steps that matter are the contact events, such as grasping an object and releasing it. We test it for closed-loop vision-language-action models and wo",
+      "abstract": "Audio models are increasingly asked for decisions rather than text: which of these labels fits the clip, is this the same speaker, how good is this recording. System One models such as Jev answer such",
       "authors": [
-        "Haoyun Yang",
-        "Ziheng Huang",
-        "Ruixi Zhou",
-        "Junhao Wu",
-        "Xueyang Zhou"
+        "Sergio Burdisso",
+        "Hasindri Watawana",
+        "Diego A. Moreno-Galván",
+        "Shashi Kumar",
+        "Yanis Labrak"
       ],
       "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.03355",
-      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
-      "url": "https://huggingface.co/papers/2612.03355",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-01T19:00:00.000Z",
-      "abstract": "While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text commun",
-      "authors": [
-        "Yicheng Tao",
-        "Yitian Wang",
-        "Haotian Liu",
-        "Hongteng Xu"
-      ],
-      "tags": [
-        "llm",
-        "agent",
-        "benchmark"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
