@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T03:56:16.631Z",
+  "generatedAt": "2026-12-17T10:43:22.631Z",
   "date": "14-12-2026",
-  "count": 26,
+  "count": 19,
   "summary": null,
   "items": [
     {
@@ -85,76 +85,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.24939",
-      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
-      "url": "https://huggingface.co/papers/2612.24939",
+      "id": "hf_paper_2612.21769",
+      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "url": "https://huggingface.co/papers/2612.21769",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-14T19:00:00.000Z",
-      "abstract": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent",
+      "abstract": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so",
       "authors": [
-        "Jixin Yan",
-        "Simon Sinong Zhan",
-        "Yiyan Peng",
-        "Feishi Wang",
-        "Changhe Chen"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.25016",
-      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
-      "url": "https://huggingface.co/papers/2612.25016",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-14T19:00:00.000Z",
-      "abstract": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and rewar",
-      "authors": [
-        "Yidong Huang",
-        "Subhojyoti Mukherjee",
-        "Krishna Kumar Singh",
-        "Trung Bui",
-        "Branislav Kveton"
-      ],
-      "tags": [
-        "training"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.25075",
-      "title": "Theta: A Foundation Model of Neural Networks",
-      "url": "https://huggingface.co/papers/2612.25075",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-14T19:00:00.000Z",
-      "abstract": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a",
-      "authors": [
-        "Boris Knyazev",
-        "Urban Lutz",
-        "Damian Falk",
-        "David Jin",
-        "Aron Asefaw"
+        "Joowon Kim",
+        "Jung Hyun Lee",
+        "Joonsuk Park",
+        "Eunho Yang",
+        "Jeonghoon Kim"
       ],
       "tags": [],
       "score": 6,
@@ -167,44 +111,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.25078",
-      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
-      "url": "https://huggingface.co/papers/2612.25078",
+      "id": "hf_paper_2612.23913",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "url": "https://huggingface.co/papers/2612.23913",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-14T19:00:00.000Z",
-      "abstract": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates chan",
+      "abstract": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our k",
       "authors": [
-        "Yasmin Moslem",
-        "John D. Kelleher"
-      ],
-      "tags": [
-        "llm",
-        "training"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.24482",
-      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
-      "url": "https://huggingface.co/papers/2612.24482",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-14T19:00:00.000Z",
-      "abstract": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching la",
-      "authors": [
-        "Filip Wolf",
-        "Blaž Rolih",
-        "Luka Čehovin Zajc"
+        "Ziyu Shan",
+        "Xiao Ma",
+        "Gaoyuan Wu",
+        "Dikai Liu",
+        "Yatian Pang"
       ],
       "tags": [],
       "score": 6,
@@ -217,133 +137,25 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.24280",
-      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
-      "url": "https://huggingface.co/papers/2612.24280",
+      "id": "hf_paper_2612.24998",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "url": "https://huggingface.co/papers/2612.24998",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-14T19:00:00.000Z",
-      "abstract": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse.",
+      "abstract": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned",
       "authors": [
-        "Enhao Huang",
-        "Nanjun Zhou",
-        "Yiming Li",
-        "Mengze Hong",
-        "Benying Tan"
-      ],
-      "tags": [
-        "llm",
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.24625",
-      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
-      "url": "https://huggingface.co/papers/2612.24625",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-14T19:00:00.000Z",
-      "abstract": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption t",
-      "authors": [
-        "Enhao Huang",
-        "Kaichun Hu",
-        "Yiming Li",
-        "Mengze Hong",
-        "Di Jiang"
-      ],
-      "tags": [
-        "llm",
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.24502",
-      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
-      "url": "https://huggingface.co/papers/2612.24502",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-14T19:00:00.000Z",
-      "abstract": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictabilit",
-      "authors": [
-        "Kaichen Zhang",
-        "Wei Liu",
-        "Wei Huang",
-        "Peixian Chen",
-        "Weibo Gu"
+        "Chaojian Shi",
+        "Xulan Qiu",
+        "Hangxu Liu",
+        "Kaipeng Fang",
+        "Xuekun Jiang"
       ],
       "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.24271",
-      "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
-      "url": "https://huggingface.co/papers/2612.24271",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-14T19:00:00.000Z",
-      "abstract": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the a",
-      "authors": [
-        "Zhihao Xie",
-        "Yuanhao Wang",
-        "Jingxin Wang",
-        "Yuxin Cheng",
-        "Ziyang Ye"
-      ],
-      "tags": [
-        "alignment"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
-      "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
-      "type": "research",
-      "timestamp": "2026-12-14T18:23:33.000Z",
-      "abstract": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices.\nTh",
-      "authors": [],
-      "tags": [
-        "deepseek"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -437,7 +249,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 214710,
+      "stars": 214885,
       "votes": 0,
       "points": 0
     },

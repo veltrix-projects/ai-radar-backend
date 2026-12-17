@@ -1,52 +1,24 @@
 {
-  "generatedAt": "2026-12-17T03:56:16.632Z",
+  "generatedAt": "2026-12-17T10:43:22.632Z",
   "date": "13-12-2026",
-  "count": 4,
+  "count": 3,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2612.22634",
-      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-      "url": "https://huggingface.co/papers/2612.22634",
+      "id": "hf_paper_2612.23105",
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+      "url": "https://huggingface.co/papers/2612.23105",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-13T19:00:00.000Z",
-      "abstract": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision",
+      "abstract": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: wha",
       "authors": [
-        "Zifei Shan",
-        "Yao Zhou",
-        "Haolin Yan",
-        "Dahai Peng",
-        "Lifan Zhao"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.21921",
-      "title": "Fish Audio Automatic Turn Detection Technical Report",
-      "url": "https://huggingface.co/papers/2612.21921",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-13T19:00:00.000Z",
-      "abstract": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce Fish Audio",
-      "authors": [
-        "Yifan Cheng",
-        "Shijia Liao",
-        "Jiahua Liu",
-        "Qingzheng Wang",
-        "Chang Zeng"
+        "Shuai Liu",
+        "Jiawei Gu",
+        "Li Siyao",
+        "Lingdong Kong",
+        "Jingkang Yang"
       ],
       "tags": [],
       "score": 6,
@@ -59,16 +31,24 @@
       "points": 0
     },
     {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
-      "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
+      "id": "hf_paper_2612.22300",
+      "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+      "url": "https://huggingface.co/papers/2612.22300",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
       "type": "research",
-      "timestamp": "2026-12-13T16:54:20.000Z",
-      "abstract": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stag",
-      "authors": [],
-      "tags": [],
+      "timestamp": "2026-12-13T19:00:00.000Z",
+      "abstract": "Multimodal novel-view synthesis aims to reconstruct a unified scene representation from images acquired by sensors with distinct image-formation characteristics. However, modality-dependent appearance",
+      "authors": [
+        "Tao Cheng",
+        "Xingxuan Li",
+        "Yuanhang Lei",
+        "Weiran Shi",
+        "Minghao Feng"
+      ],
+      "tags": [
+        "multimodal"
+      ],
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",
@@ -79,21 +59,28 @@
       "points": 0
     },
     {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
-      "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
+      "id": "hf_paper_2612.21936",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "url": "https://huggingface.co/papers/2612.21936",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
       "type": "research",
-      "timestamp": "2026-12-13T11:27:32.000Z",
-      "abstract": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, C",
-      "authors": [],
-      "tags": [
-        "llm"
+      "timestamp": "2026-12-13T19:00:00.000Z",
+      "abstract": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machin",
+      "authors": [
+        "Chaozhuo Li",
+        "Xin Yao",
+        "Yuhui Wang",
+        "Zihao Xiao",
+        "Zelong Yu"
       ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
+      "tags": [
+        "benchmark",
+        "safety"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
