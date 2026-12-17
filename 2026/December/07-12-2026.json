@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T23:38:39.460Z",
+  "generatedAt": "2026-12-17T03:56:16.636Z",
   "date": "07-12-2026",
-  "count": 3,
+  "count": 2,
   "summary": null,
   "items": [
     {
@@ -49,34 +49,6 @@
         "Baicheng Wu"
       ],
       "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.12933",
-      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
-      "url": "https://huggingface.co/papers/2612.12933",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-07T19:00:00.000Z",
-      "abstract": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert",
-      "authors": [
-        "Jiang Wu",
-        "Yutong Song",
-        "Hongbo Wang",
-        "Guanghe Cao",
-        "Jeff Lei Liang"
-      ],
-      "tags": [
-        "training"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

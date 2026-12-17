@@ -1,21 +1,24 @@
 {
-  "generatedAt": "2026-10-30T07:25:31.542Z",
+  "generatedAt": "2026-12-17T03:56:16.642Z",
   "date": "29-09-2026",
   "count": 1,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2610.30161",
-      "title": "TauIndianBankBench: Procedure-Aware, Action-Oriented Evaluation of Tool-Using Conversational Agents",
-      "url": "https://huggingface.co/papers/2610.30161",
+      "id": "hf_paper_2612.22969",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "url": "https://huggingface.co/papers/2612.22969",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-09-29T20:00:00.000Z",
-      "abstract": "Many Indian banks serve customers through FAQ pages and scripted chatbots. Assistants based on language models could respond faster and carry out requests such as blocking a card, but only if they giv",
+      "abstract": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be c",
       "authors": [
-        "Krishanu Adhikary",
-        "Prashant Devadiga"
+        "Anirudh Khatry",
+        "Calvin Smith",
+        "Greg Durrett",
+        "Isil Dillig",
+        "Graham Neubig"
       ],
       "tags": [
         "agent"
