@@ -1,9 +1,35 @@
 {
-  "generatedAt": "2026-12-17T10:43:22.632Z",
+  "generatedAt": "2026-12-17T16:59:57.112Z",
   "date": "13-12-2026",
-  "count": 3,
+  "count": 2,
   "summary": null,
   "items": [
+    {
+      "id": "hf_paper_2611.09218",
+      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+      "url": "https://huggingface.co/papers/2611.09218",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-13T19:00:00.000Z",
+      "abstract": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. Howeve",
+      "authors": [
+        "Yuhao Tan",
+        "Hanyun Jiang",
+        "Fangkai Yang",
+        "Yuan Yao",
+        "Taolue Chen"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
     {
       "id": "hf_paper_2612.23105",
       "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
@@ -21,63 +47,6 @@
         "Jingkang Yang"
       ],
       "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.22300",
-      "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
-      "url": "https://huggingface.co/papers/2612.22300",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-13T19:00:00.000Z",
-      "abstract": "Multimodal novel-view synthesis aims to reconstruct a unified scene representation from images acquired by sensors with distinct image-formation characteristics. However, modality-dependent appearance",
-      "authors": [
-        "Tao Cheng",
-        "Xingxuan Li",
-        "Yuanhang Lei",
-        "Weiran Shi",
-        "Minghao Feng"
-      ],
-      "tags": [
-        "multimodal"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.21936",
-      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-      "url": "https://huggingface.co/papers/2612.21936",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-13T19:00:00.000Z",
-      "abstract": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machin",
-      "authors": [
-        "Chaozhuo Li",
-        "Xin Yao",
-        "Yuhui Wang",
-        "Zihao Xiao",
-        "Zelong Yu"
-      ],
-      "tags": [
-        "benchmark",
-        "safety"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

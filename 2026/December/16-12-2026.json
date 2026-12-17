@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T10:43:22.628Z",
+  "generatedAt": "2026-12-17T16:59:57.109Z",
   "date": "16-12-2026",
-  "count": 61,
+  "count": 60,
   "summary": null,
   "items": [
     {
@@ -173,7 +173,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 161858,
+      "stars": 161984,
       "votes": 0,
       "points": 0
     },
@@ -320,29 +320,6 @@
       "points": 0
     },
     {
-      "id": "arxiv_2612.27220v1",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "url": "https://arxiv.org/abs/2612.27220v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-16T18:59:00Z",
-      "abstract": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems se",
-      "authors": [
-        "Or Tal",
-        "Yossi Adi"
-      ],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
       "id": "arxiv_2612.27214v1",
       "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
       "url": "https://arxiv.org/abs/2612.27214v1",
@@ -394,7 +371,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 339311,
+      "stars": 339506,
       "votes": 0,
       "points": 0
     },
@@ -1199,6 +1176,32 @@
       "points": 0
     },
     {
+      "id": "hf_paper_2612.26601",
+      "title": "Implicit Neural Tokenizers",
+      "url": "https://huggingface.co/papers/2612.26601",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-16T08:53:58.000Z",
+      "abstract": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architect",
+      "authors": [
+        "Benjamin Minixhofer",
+        "Clara Meister",
+        "Omer Goldman",
+        "Anna Korhonen",
+        "Edoardo M. Ponti"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
       "id": "gh_574523116",
       "title": "f/prompts.chat — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op",
       "url": "https://github.com/f/prompts.chat",
@@ -1225,37 +1228,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 180175,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "gh_1136590548",
-      "title": "affaan-m/ECC — The agent harness performance optimization system. Skills, instincts, memory, security, and research",
-      "url": "https://github.com/affaan-m/ECC",
-      "source": "GitHub",
-      "sourceIcon": "⭐",
-      "type": "tool",
-      "timestamp": "2026-12-16T02:51:03Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "developer-tools",
-        "llm",
-        "mcp",
-        "productivity",
-        "JavaScript"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 324029,
+      "stars": 180197,
       "votes": 0,
       "points": 0
     },
