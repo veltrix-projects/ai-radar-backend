@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T17:06:53.976Z",
+  "generatedAt": "2026-12-18T21:14:49.013Z",
   "date": "16-12-2026",
-  "count": 25,
+  "count": 22,
   "summary": null,
   "items": [
     {
@@ -92,6 +92,61 @@
       "points": 0
     },
     {
+      "id": "hf_paper_2612.29367",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "url": "https://huggingface.co/papers/2612.29367",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-16T19:00:00.000Z",
+      "abstract": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are the",
+      "authors": [
+        "Shuhong Zheng",
+        "Sushant Veer",
+        "Thomas Tian",
+        "Han Qi",
+        "Yulong Cao"
+      ],
+      "tags": [
+        "safety",
+        "autonomous"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.29445",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "url": "https://huggingface.co/papers/2612.29445",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-16T19:00:00.000Z",
+      "abstract": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events",
+      "authors": [
+        "Tahira Kazimi",
+        "Connor Dunlop",
+        "Shubhankar Borse",
+        "Munawar Hayat",
+        "Fatih Porikli"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
       "id": "the_verge_ai_https%3A%2F%2Fwww.theverge.com%2Fai-arti",
       "title": "You can talk to Muse on Meta’s AI smart glasses now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
@@ -167,28 +222,6 @@
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "aws_ml_blog_https%3A%2F%2Faws.amazon.com%2Fblogs%2Fm",
-      "title": "Trust in Depth at work: Let agents do more, on your terms",
-      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
-      "source": "AWS ML Blog",
-      "sourceIcon": "☁️",
-      "type": "tool",
-      "timestamp": "2026-12-16T16:43:51.000Z",
-      "abstract": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth,",
-      "authors": [],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -322,34 +355,6 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.27478",
-      "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
-      "url": "https://huggingface.co/papers/2612.27478",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-16T15:01:44.000Z",
-      "abstract": "Pixel diffusion models are strong text-to-image generators with high pixel-level fidelity. However, most of them have not sufficiently addressed efficient high-resolution generation, and this ineffici",
-      "authors": [
-        "Lehan Yang",
-        "Haitian Zheng",
-        "Zhifei Zhang",
-        "Daniel Lin",
-        "Yiwei Hu"
-      ],
-      "tags": [
-        "diffusion"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
       "id": "404_media_https%3A%2F%2Fwww.404media.co%2Fno-one-c",
       "title": "‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat",
       "url": "https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/",
@@ -422,82 +427,6 @@
       "tags": [],
       "score": 4,
       "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
-      "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
-      "type": "research",
-      "timestamp": "2026-12-16T11:04:07.000Z",
-      "abstract": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index.",
-      "authors": [],
-      "tags": [
-        "agent"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.27258",
-      "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
-      "url": "https://huggingface.co/papers/2612.27258",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-16T07:46:14.000Z",
-      "abstract": "We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the user's request and IP",
-      "authors": [
-        "Akio Hayakawa",
-        "Masato Ishii",
-        "Takashi Shibuya",
-        "Yuki Mitsufuji"
-      ],
-      "tags": [
-        "training",
-        "text-to-image"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.26210",
-      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
-      "url": "https://huggingface.co/papers/2612.26210",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-16T04:25:33.000Z",
-      "abstract": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a mode",
-      "authors": [
-        "Yiming Zhang",
-        "Yixiang Hu",
-        "Peijun Dong",
-        "Shaofeng Zhang",
-        "Yuan Liu"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
