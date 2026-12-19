@@ -1,9 +1,37 @@
 {
-  "generatedAt": "2026-12-19T00:45:13.408Z",
+  "generatedAt": "2026-12-19T05:50:14.407Z",
   "date": "14-12-2026",
-  "count": 6,
+  "count": 7,
   "summary": null,
   "items": [
+    {
+      "id": "hf_paper_2612.23707",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "url": "https://huggingface.co/papers/2612.23707",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-14T19:00:00.000Z",
+      "abstract": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior repl",
+      "authors": [
+        "Mickel Liu",
+        "Arman Zharmagambetov",
+        "Liwei Jiang",
+        "Jacqueline He",
+        "Luke Zettlemoyer"
+      ],
+      "tags": [
+        "safety"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
     {
       "id": "hf_paper_2612.25628",
       "title": "FEAL: The First Exam for Agentic Laboratories",
@@ -79,7 +107,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 215999,
+      "stars": 216048,
       "votes": 0,
       "points": 0
     },
