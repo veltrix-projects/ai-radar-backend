@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T14:24:22.776Z",
+  "generatedAt": "2026-12-21T22:09:54.075Z",
   "date": "16-12-2026",
-  "count": 16,
+  "count": 13,
   "summary": null,
   "items": [
     {
@@ -17,30 +17,6 @@
       "tags": [],
       "score": 4,
       "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.27739",
-      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
-      "url": "https://huggingface.co/papers/2612.27739",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-16T20:36:40.000Z",
-      "abstract": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge a",
-      "authors": [
-        "Davi Bastos Costa",
-        "James Evans",
-        "Chenhao Tan"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
@@ -93,6 +69,57 @@
       "points": 0
     },
     {
+      "id": "hf_paper_2612.29558",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "url": "https://huggingface.co/papers/2612.29558",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-16T19:00:00.000Z",
+      "abstract": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its s",
+      "authors": [
+        "Remy Sabathier",
+        "David Novotny",
+        "Niloy J. Mitra",
+        "Tom Monnier"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.28879",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "url": "https://huggingface.co/papers/2612.28879",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-16T19:00:00.000Z",
+      "abstract": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon ac",
+      "authors": [
+        "Zidong Wang",
+        "Bolun Wang",
+        "Zile Wang",
+        "Runjia Qian",
+        "Guanjie Chen"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
       "id": "hf_paper_2612.28220",
       "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
       "url": "https://huggingface.co/papers/2612.28220",
@@ -109,91 +136,6 @@
         "Ning Zheng"
       ],
       "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.29491",
-      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-      "url": "https://huggingface.co/papers/2612.29491",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-16T19:00:00.000Z",
-      "abstract": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline",
-      "authors": [
-        "Weize Liu",
-        "Yunhao Wang",
-        "Zongxia Li",
-        "Chen Qian",
-        "Chengcheng Xu"
-      ],
-      "tags": [
-        "agent",
-        "training"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.22483",
-      "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
-      "url": "https://huggingface.co/papers/2612.22483",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-16T19:00:00.000Z",
-      "abstract": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres,",
-      "authors": [
-        "Zhaolin Sun",
-        "Fengyu Yang",
-        "Sifan Zhou",
-        "Ziyao Zeng",
-        "Zhi Tao"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.28863",
-      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-      "url": "https://huggingface.co/papers/2612.28863",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-16T19:00:00.000Z",
-      "abstract": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hide",
-      "authors": [
-        "Hengjie Zhu",
-        "Yongxin Wang",
-        "Dayan Wu",
-        "Jingxuan Yu",
-        "Sijia Yao"
-      ],
-      "tags": [
-        "agent"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -341,26 +283,6 @@
       "score": 4,
       "priority": "LOW",
       "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "openai_blog_https%3A%2F%2Fopenai.com%2Fbusiness%2Fcu",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI Blog",
-      "sourceIcon": "🟢",
-      "type": "news",
-      "timestamp": "2026-12-16T00:00:00.000Z",
-      "abstract": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.]]>",
-      "authors": [],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
       "downloads": 0,
       "likes": 0,
       "stars": 0,

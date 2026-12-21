@@ -1,29 +1,25 @@
 {
-  "generatedAt": "2026-12-21T05:58:44.193Z",
+  "generatedAt": "2026-12-21T22:09:54.076Z",
   "date": "13-12-2026",
   "count": 1,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2612.23279",
-      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-      "url": "https://huggingface.co/papers/2612.23279",
+      "id": "hf_paper_2612.22925",
+      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+      "url": "https://huggingface.co/papers/2612.22925",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-13T19:00:00.000Z",
-      "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech",
+      "abstract": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for sca",
       "authors": [
-        "Kirill Borodin",
-        "Maxim Maslov",
-        "Vasilii Kudryavtsev",
-        "German Berezin",
-        "Ksenia Lysikova"
+        "Qi Wu",
+        "Tarasha Khurana",
+        "Deva Ramanan",
+        "Khiem Vuong"
       ],
-      "tags": [
-        "benchmark",
-        "speech"
-      ],
+      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
