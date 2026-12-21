@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T05:58:44.190Z",
+  "generatedAt": "2026-12-21T14:24:22.776Z",
   "date": "16-12-2026",
-  "count": 15,
+  "count": 16,
   "summary": null,
   "items": [
     {
@@ -93,24 +93,50 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.29367",
-      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
-      "url": "https://huggingface.co/papers/2612.29367",
+      "id": "hf_paper_2612.28220",
+      "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+      "url": "https://huggingface.co/papers/2612.28220",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-16T19:00:00.000Z",
-      "abstract": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are the",
+      "abstract": "Shorter reasoning traces can improve accuracy and reduce inference cost, but do these gains come from the same problems? We find that the problems driving accuracy gains are largely distinct from thos",
       "authors": [
-        "Shuhong Zheng",
-        "Sushant Veer",
-        "Thomas Tian",
-        "Han Qi",
-        "Yulong Cao"
+        "Ming Xu",
+        "Yiding Sun",
+        "Lingxiang Hu",
+        "Linfang Shang",
+        "Ning Zheng"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.29491",
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "url": "https://huggingface.co/papers/2612.29491",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-16T19:00:00.000Z",
+      "abstract": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline",
+      "authors": [
+        "Weize Liu",
+        "Yunhao Wang",
+        "Zongxia Li",
+        "Chen Qian",
+        "Chengcheng Xu"
       ],
       "tags": [
-        "safety",
-        "autonomous"
+        "agent",
+        "training"
       ],
       "score": 6,
       "priority": "MEDIUM",
@@ -122,22 +148,52 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.29445",
-      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-      "url": "https://huggingface.co/papers/2612.29445",
+      "id": "hf_paper_2612.22483",
+      "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.22483",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-16T19:00:00.000Z",
-      "abstract": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events",
+      "abstract": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres,",
       "authors": [
-        "Tahira Kazimi",
-        "Connor Dunlop",
-        "Shubhankar Borse",
-        "Munawar Hayat",
-        "Fatih Porikli"
+        "Zhaolin Sun",
+        "Fengyu Yang",
+        "Sifan Zhou",
+        "Ziyao Zeng",
+        "Zhi Tao"
       ],
-      "tags": [],
+      "tags": [
+        "agent"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.28863",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://huggingface.co/papers/2612.28863",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-16T19:00:00.000Z",
+      "abstract": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hide",
+      "authors": [
+        "Hengjie Zhu",
+        "Yongxin Wang",
+        "Dayan Wu",
+        "Jingxuan Yu",
+        "Sijia Yao"
+      ],
+      "tags": [
+        "agent"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -183,28 +239,6 @@
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.27545",
-      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
-      "url": "https://huggingface.co/papers/2612.27545",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-16T16:20:47.000Z",
-      "abstract": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing",
-      "authors": [
-        "Max Pagels"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,

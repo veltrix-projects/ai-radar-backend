@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-18T05:41:49.417Z",
+  "generatedAt": "2026-12-21T14:24:22.786Z",
   "date": "12-12-2026",
   "count": 1,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2612.21142",
-      "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
-      "url": "https://huggingface.co/papers/2612.21142",
+      "id": "hf_paper_2612.20556",
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "url": "https://huggingface.co/papers/2612.20556",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-12T19:00:00.000Z",
-      "abstract": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes do",
+      "abstract": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired too",
       "authors": [
-        "Chenyu Wang",
-        "Zishen Wan",
-        "Andrew Cheng",
-        "Minxing Chu",
-        "Steven Dillmann"
+        "Hengbin Zhang",
+        "Dong Du",
+        "Erhu Feng",
+        "Ming Fu",
+        "Yubin Xia"
       ],
       "tags": [
         "agent"

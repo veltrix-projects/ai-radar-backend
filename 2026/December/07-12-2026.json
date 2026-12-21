@@ -1,28 +1,26 @@
 {
-  "generatedAt": "2026-12-17T03:56:16.636Z",
+  "generatedAt": "2026-12-21T14:24:22.806Z",
   "date": "07-12-2026",
   "count": 2,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2612.12715",
-      "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
-      "url": "https://huggingface.co/papers/2612.12715",
+      "id": "hf_paper_2612.12272",
+      "title": "Demystifying Thinking With Images",
+      "url": "https://huggingface.co/papers/2612.12272",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-07T19:00:00.000Z",
-      "abstract": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal state, where states and actions are represented as video, images or text. Howeve",
+      "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. W",
       "authors": [
-        "Barry Menglong Yao",
-        "Zaishuo Xia",
-        "Dechen Gao",
-        "Gang Cheng",
-        "Lifu Huang"
+        "Bingyang Wang",
+        "Xinyan Velocity Yu",
+        "Yunjie Tian",
+        "Haozheng Luo",
+        "Di Fu"
       ],
-      "tags": [
-        "multimodal"
-      ],
+      "tags": [],
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",
@@ -33,22 +31,24 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.12963",
-      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
-      "url": "https://huggingface.co/papers/2612.12963",
+      "id": "hf_paper_2612.10994",
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "url": "https://huggingface.co/papers/2612.10994",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
-      "timestamp": "2026-12-07T19:00:00.000Z",
-      "abstract": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve through 3D space and time. Although it is poss",
+      "timestamp": "2026-12-07T07:52:03.000Z",
+      "abstract": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide w",
       "authors": [
-        "Weikai Huang",
-        "Jieyu Zhang",
-        "Sijun Li",
-        "Bowen Wen",
-        "Baicheng Wu"
+        "Derek Li",
+        "Shaopeng Guo",
+        "Chen Zhong",
+        "Zhenhang Weng",
+        "Siyu Qi"
       ],
-      "tags": [],
+      "tags": [
+        "agent"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
