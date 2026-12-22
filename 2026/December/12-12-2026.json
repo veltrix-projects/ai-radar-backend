@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-21T14:24:22.786Z",
+  "generatedAt": "2026-12-22T10:34:39.453Z",
   "date": "12-12-2026",
   "count": 1,
   "summary": null,
   "items": [
     {
-      "id": "hf_paper_2612.20556",
-      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
-      "url": "https://huggingface.co/papers/2612.20556",
+      "id": "hf_paper_2612.25624",
+      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+      "url": "https://huggingface.co/papers/2612.25624",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-12T19:00:00.000Z",
-      "abstract": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired too",
+      "abstract": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or t",
       "authors": [
-        "Hengbin Zhang",
-        "Dong Du",
-        "Erhu Feng",
-        "Ming Fu",
-        "Yubin Xia"
+        "Qiliang Liang",
+        "Jianyong Xia",
+        "Kewen Zhu",
+        "Zhihao Li",
+        "Zhong Liang"
       ],
       "tags": [
-        "agent"
+        "benchmark"
       ],
       "score": 6,
       "priority": "MEDIUM",

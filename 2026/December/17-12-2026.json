@@ -1,9 +1,37 @@
 {
-  "generatedAt": "2026-12-22T03:24:17.816Z",
+  "generatedAt": "2026-12-22T10:34:39.450Z",
   "date": "17-12-2026",
-  "count": 24,
+  "count": 22,
   "summary": null,
   "items": [
+    {
+      "id": "hf_paper_2612.30218",
+      "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+      "url": "https://huggingface.co/papers/2612.30218",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-17T19:00:00.000Z",
+      "abstract": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VL",
+      "authors": [
+        "Yuxuan Yan",
+        "Shiqi Jiang",
+        "Siru Chen",
+        "Ruichun Ma",
+        "Yifan Yang"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
     {
       "id": "hf_paper_2612.31221",
       "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
@@ -198,87 +226,6 @@
         "Shawheen Naderi",
         "Weyl Lu",
         "Yubei Chen"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.31059",
-      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
-      "url": "https://huggingface.co/papers/2612.31059",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-17T19:00:00.000Z",
-      "abstract": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, un",
-      "authors": [
-        "Zikai Wang",
-        "Zhilu Zhang",
-        "Zhixiong Ma",
-        "Hongzhi Zhang",
-        "Hui Li"
-      ],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.31262",
-      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-      "url": "https://huggingface.co/papers/2612.31262",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-17T19:00:00.000Z",
-      "abstract": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to",
-      "authors": [
-        "Shangxu Ren",
-        "Qiguang Chen",
-        "Yao Lai",
-        "Jinhao Liu",
-        "Liangbo Lei"
-      ],
-      "tags": [
-        "agent",
-        "autonomous"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.30758",
-      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
-      "url": "https://huggingface.co/papers/2612.30758",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-17T19:00:00.000Z",
-      "abstract": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global atten",
-      "authors": [
-        "Pengfei Wang",
-        "Zhenwei Wang",
-        "Yijia Guo",
-        "Yang Liu",
-        "Hao Yu"
       ],
       "tags": [],
       "score": 6,

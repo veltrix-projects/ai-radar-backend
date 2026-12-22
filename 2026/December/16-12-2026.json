@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T03:24:17.817Z",
+  "generatedAt": "2026-12-22T10:34:39.451Z",
   "date": "16-12-2026",
-  "count": 13,
+  "count": 12,
   "summary": null,
   "items": [
     {
@@ -84,57 +84,6 @@
       "tags": [
         "agent"
       ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.29558",
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-      "url": "https://huggingface.co/papers/2612.29558",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-16T19:00:00.000Z",
-      "abstract": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its s",
-      "authors": [
-        "Remy Sabathier",
-        "David Novotny",
-        "Niloy J. Mitra",
-        "Tom Monnier"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.28879",
-      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-      "url": "https://huggingface.co/papers/2612.28879",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-16T19:00:00.000Z",
-      "abstract": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon ac",
-      "authors": [
-        "Zidong Wang",
-        "Bolun Wang",
-        "Zile Wang",
-        "Runjia Qian",
-        "Guanjie Chen"
-      ],
-      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -281,6 +230,35 @@
       "tags": [],
       "score": 4,
       "priority": "LOW",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.26994",
+      "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.26994",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-16T12:18:49.000Z",
+      "abstract": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be",
+      "authors": [
+        "Zhenglin Wan",
+        "Jiayu Chen",
+        "Weijia Mao",
+        "Pengfei Zhou",
+        "Wangbo Zhao"
+      ],
+      "tags": [
+        "diffusion",
+        "reinforcement learning"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
