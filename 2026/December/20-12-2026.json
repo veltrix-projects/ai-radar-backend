@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T09:40:33.760Z",
+  "generatedAt": "2026-12-23T16:56:43.925Z",
   "date": "20-12-2026",
-  "count": 15,
+  "count": 6,
   "summary": null,
   "items": [
     {
@@ -31,79 +31,24 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 164061,
+      "stars": 164192,
       "votes": 0,
       "points": 0
     },
     {
-      "id": "hf_paper_2612.35523",
-      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
-      "url": "https://huggingface.co/papers/2612.35523",
+      "id": "hf_paper_2612.34425",
+      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+      "url": "https://huggingface.co/papers/2612.34425",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promi",
+      "abstract": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory up",
       "authors": [
-        "Tianxing Wu",
-        "Yuanzheng Ci",
-        "Kaixin Ding",
-        "Xin Tao",
-        "Pengfei Wan"
-      ],
-      "tags": [
-        "text-to-video"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.35623",
-      "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
-      "url": "https://huggingface.co/papers/2612.35623",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "Game objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games with RenderWeave, a neur",
-      "authors": [
-        "Ramin Nakhli",
-        "Antoine Mercier",
-        "Mahesh Reddy",
-        "Ruan Erasmus",
-        "Fatih Porikli"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.35593",
-      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "url": "https://huggingface.co/papers/2612.35593",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time",
-      "authors": [
-        "Chang Nie",
-        "Xiaoyu Liu",
-        "Yuhao Ji",
-        "Shaoqi Dong",
-        "Yuxuan Du"
+        "Yifan Song",
+        "Zhicheng Yang",
+        "Yihong Luo",
+        "Jing Tang"
       ],
       "tags": [
         "agent"
@@ -118,98 +63,21 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.35476",
-      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-      "url": "https://huggingface.co/papers/2612.35476",
+      "id": "hf_paper_2612.35410",
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "url": "https://huggingface.co/papers/2612.35410",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting acti",
+      "abstract": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts",
       "authors": [
-        "Baiyang Dai",
-        "Yuanda Xu"
+        "Xintian Li",
+        "Zhishuai Zhang",
+        "Lu Jie"
       ],
       "tags": [
         "llm",
-        "alignment"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.35514",
-      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-      "url": "https://huggingface.co/papers/2612.35514",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-",
-      "authors": [
-        "Runpei Dong",
-        "Xialin He",
-        "Saurabh Gupta",
-        "C. Karen Liu"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.35527",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "url": "https://huggingface.co/papers/2612.35527",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading",
-      "authors": [
-        "Bin Xiao",
-        "Yuanhao Guo",
-        "Li Yuan",
-        "Yonghong Tian",
-        "Weihao Yu"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.29884",
-      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
-      "url": "https://huggingface.co/papers/2612.29884",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms",
-      "authors": [
-        "Chaoyi Huang",
-        "Gangyi Luo"
-      ],
-      "tags": [
         "agent"
       ],
       "score": 6,
@@ -222,126 +90,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.34022",
-      "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
-      "url": "https://huggingface.co/papers/2612.34022",
+      "id": "hf_paper_2612.35385",
+      "title": "Exploiting Complementary Item Information for Generative Recommendation",
+      "url": "https://huggingface.co/papers/2612.35385",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks",
+      "abstract": "Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction",
       "authors": [
-        "Zitian Tang",
-        "Jerry Xia",
-        "Yinghua Zhou",
-        "Evan Luo",
-        "Maria Yan Ma"
+        "Zhongjin Zhang",
+        "Cong Fu",
+        "Jiazhi Xia"
       ],
       "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.34617",
-      "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
-      "url": "https://huggingface.co/papers/2612.34617",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatica",
-      "authors": [
-        "Ridlo Abelian"
-      ],
-      "tags": [
-        "benchmark"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.35519",
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "url": "https://huggingface.co/papers/2612.35519",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations)",
-      "authors": [
-        "Jingbo Zhou",
-        "Huan Ma",
-        "Xinjiang Lu",
-        "Yihao Lv",
-        "Zhenghai Chen"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.35428",
-      "title": "Intellect-4",
-      "url": "https://huggingface.co/papers/2612.35428",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTEL",
-      "authors": [
-        "Prime Intellect Team",
-        "Konstantin Ntounas",
-        "Mika Senghaas",
-        "Daniel Auras",
-        "Phi Nguyen"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.33998",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "url": "https://huggingface.co/papers/2612.33998",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model pre",
-      "authors": [
-        "Runyang Xia",
-        "Ziyi Zhang",
-        "Zihan Zhang",
-        "Linan Yue",
-        "Huirui Xu"
-      ],
-      "tags": [
-        "agent"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
