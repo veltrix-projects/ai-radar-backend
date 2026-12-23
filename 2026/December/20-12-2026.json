@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T16:56:43.925Z",
+  "generatedAt": "2026-12-23T21:47:14.429Z",
   "date": "20-12-2026",
-  "count": 6,
+  "count": 5,
   "summary": null,
   "items": [
     {
@@ -31,7 +31,32 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 164192,
+      "stars": 164297,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.34680",
+      "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
+      "url": "https://huggingface.co/papers/2612.34680",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-20T19:00:00.000Z",
+      "abstract": "Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the gener",
+      "authors": [
+        "Mohit Joshi",
+        "Soumyadeep Nag",
+        "Vasu Sharma",
+        "Amit Sheth"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
       "votes": 0,
       "points": 0
     },
@@ -53,57 +78,6 @@
       "tags": [
         "agent"
       ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.35410",
-      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-      "url": "https://huggingface.co/papers/2612.35410",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts",
-      "authors": [
-        "Xintian Li",
-        "Zhishuai Zhang",
-        "Lu Jie"
-      ],
-      "tags": [
-        "llm",
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.35385",
-      "title": "Exploiting Complementary Item Information for Generative Recommendation",
-      "url": "https://huggingface.co/papers/2612.35385",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction",
-      "authors": [
-        "Zhongjin Zhang",
-        "Cong Fu",
-        "Jiazhi Xia"
-      ],
-      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
