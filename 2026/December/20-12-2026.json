@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T22:38:18.181Z",
+  "generatedAt": "2026-12-23T02:59:42.448Z",
   "date": "20-12-2026",
-  "count": 15,
+  "count": 10,
   "summary": null,
   "items": [
     {
@@ -31,7 +31,31 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 163909,
+      "stars": 163993,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.34617",
+      "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
+      "url": "https://huggingface.co/papers/2612.34617",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-20T19:00:00.000Z",
+      "abstract": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatica",
+      "authors": [
+        "Ridlo Abelian"
+      ],
+      "tags": [
+        "benchmark"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
       "votes": 0,
       "points": 0
     },
@@ -198,138 +222,6 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.34622",
-      "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
-      "url": "https://huggingface.co/papers/2612.34622",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connect",
-      "authors": [
-        "HyWorld Team"
-      ],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.35267",
-      "title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
-      "url": "https://huggingface.co/papers/2612.35267",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), a",
-      "authors": [
-        "Zahra Dehghanighobadi",
-        "Kilian Rueß",
-        "Jarno Tuominen",
-        "Steffen Eger",
-        "Christoph Hertrich"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.34078",
-      "title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
-      "url": "https://huggingface.co/papers/2612.34078",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only ind",
-      "authors": [
-        "Guangzhao Li",
-        "Jiaming Wang",
-        "Huayu Zheng",
-        "Qingyan Wei",
-        "Xiufeng Song"
-      ],
-      "tags": [
-        "rag"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.35477",
-      "title": "SyncStream: Implicit Two-View Video Streaming",
-      "url": "https://huggingface.co/papers/2612.35477",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames",
-      "authors": [
-        "Edward Bartrum",
-        "Wonbong Jang",
-        "Iasonas Kokkinos",
-        "Jong Chul Ye"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.34082",
-      "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
-      "url": "https://huggingface.co/papers/2612.34082",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-20T19:00:00.000Z",
-      "abstract": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess w",
-      "authors": [
-        "Xuanhe Zhou",
-        "Tianjie Hu",
-        "Xusheng Xu",
-        "Xiaoxiao Hu",
-        "Yukai Wu"
-      ],
-      "tags": [
-        "agent",
-        "autonomous"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
       "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
       "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
       "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
@@ -342,26 +234,6 @@
       "tags": [
         "agent"
       ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "the_verge_ai_https%3A%2F%2Fwww.theverge.com%2Fai-arti",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge AI",
-      "sourceIcon": "🔺",
-      "type": "news",
-      "timestamp": "2026-12-20T11:59:15.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [],
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",
