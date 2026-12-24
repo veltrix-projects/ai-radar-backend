@@ -1,59 +1,9 @@
 {
-  "generatedAt": "2026-12-24T09:04:03.307Z",
+  "generatedAt": "2026-12-24T16:40:49.491Z",
   "date": "17-12-2026",
-  "count": 11,
+  "count": 8,
   "summary": null,
   "items": [
-    {
-      "id": "hf_paper_2612.30987",
-      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
-      "url": "https://huggingface.co/papers/2612.30987",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-17T19:00:00.000Z",
-      "abstract": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization with",
-      "authors": [
-        "Mengqi He",
-        "Xin Shen",
-        "Xinyu Tian",
-        "Shu Zou",
-        "Jinhong Ni"
-      ],
-      "tags": [
-        "multimodal"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.30107",
-      "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
-      "url": "https://huggingface.co/papers/2612.30107",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-17T19:00:00.000Z",
-      "abstract": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optima",
-      "authors": [
-        "Tenghan Zhong"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
     {
       "id": "nvidia_blog_https%3A%2F%2Fdeveloper.nvidia.com%2Fblo",
       "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
@@ -174,32 +124,6 @@
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.29375",
-      "title": "WAMology: What Matters in World Action Modeling",
-      "url": "https://huggingface.co/papers/2612.29375",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-17T13:47:30.000Z",
-      "abstract": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive t",
-      "authors": [
-        "Elie Aljalbout",
-        "Moritz Reuss",
-        "Alperen Degirmenci",
-        "Jenai Xuning Yang",
-        "Yashraj Narang"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,

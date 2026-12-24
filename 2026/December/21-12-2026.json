@@ -1,29 +1,9 @@
 {
-  "generatedAt": "2026-12-24T09:04:03.305Z",
+  "generatedAt": "2026-12-24T16:40:49.489Z",
   "date": "21-12-2026",
-  "count": 16,
+  "count": 11,
   "summary": null,
   "items": [
-    {
-      "id": "techcrunch_ai_https%3A%2F%2Ftechcrunch.com%2F2026%2F12",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "TechCrunch AI",
-      "sourceIcon": "💚",
-      "type": "news",
-      "timestamp": "2026-12-21T21:55:48.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
     {
       "id": "mit_tech_review_https%3A%2F%2Fwww.technologyreview.com%2",
       "title": "Why biologists sense an AI reckoning ahead",
@@ -45,20 +25,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.37124",
-      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
-      "url": "https://huggingface.co/papers/2612.37124",
+      "id": "hf_paper_2612.37079",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "url": "https://huggingface.co/papers/2612.37079",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-21T19:00:00.000Z",
-      "abstract": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computation",
+      "abstract": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrifici",
       "authors": [
-        "Dongxu Yang",
-        "Yuyu Luo",
-        "Youmin Chen",
-        "Ying Zhao",
-        "Xiaojian Liao"
+        "Kangye Ji",
+        "Yanze Zou",
+        "Hanyun Cui",
+        "Zhijian Fang",
+        "Yuzhi Huang"
       ],
       "tags": [],
       "score": 6,
@@ -71,20 +51,18 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.37697",
-      "title": "VoxWM: A Self-Evolving Voxel World Model",
-      "url": "https://huggingface.co/papers/2612.37697",
+      "id": "hf_paper_2612.36801",
+      "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+      "url": "https://huggingface.co/papers/2612.36801",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-21T19:00:00.000Z",
-      "abstract": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines enta",
+      "abstract": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datas",
       "authors": [
-        "Xingjian Tian",
-        "Zhehan Tan",
-        "Hongyi Chen",
-        "Guohuan Xie",
-        "Haoqin Zhang"
+        "Francesca Stefano",
+        "Francesco Zanichelli",
+        "Dietmar Jannach"
       ],
       "tags": [],
       "score": 6,
@@ -97,122 +75,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.25545",
-      "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
-      "url": "https://huggingface.co/papers/2612.25545",
+      "id": "hf_paper_2612.37769",
+      "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+      "url": "https://huggingface.co/papers/2612.37769",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-21T19:00:00.000Z",
-      "abstract": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for b",
+      "abstract": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that ta",
       "authors": [
-        "Peter D. Sharpe",
-        "Sanjay Choudhry"
+        "Andrei Shelopugin",
+        "Kirill Klem",
+        "Nikita Vasyukhin"
       ],
       "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.37522",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "url": "https://huggingface.co/papers/2612.37522",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-21T19:00:00.000Z",
-      "abstract": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For e",
-      "authors": [
-        "Douyu Wu",
-        "Yinghua Hong",
-        "Gengxiong Zhuang",
-        "Zhixu Yue",
-        "Zhiyuan Zhu"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.36623",
-      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-      "url": "https://huggingface.co/papers/2612.36623",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-21T19:00:00.000Z",
-      "abstract": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight",
-      "authors": [
-        "Jonathan Kuzmanko"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.37736",
-      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
-      "url": "https://huggingface.co/papers/2612.37736",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-21T19:00:00.000Z",
-      "abstract": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and contin",
-      "authors": [
-        "Robin Courant",
-        "Vicky Kalogeiton",
-        "Iasonas Kokkinos"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.37715",
-      "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
-      "url": "https://huggingface.co/papers/2612.37715",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-21T19:00:00.000Z",
-      "abstract": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, an",
-      "authors": [
-        "Gal Fiebelman",
-        "Ishay Be'ery",
-        "Ianir Ideses",
-        "Sagie Benaim"
-      ],
-      "tags": [
-        "training"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

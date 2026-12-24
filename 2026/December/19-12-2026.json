@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T09:04:03.306Z",
+  "generatedAt": "2026-12-24T16:40:49.490Z",
   "date": "19-12-2026",
-  "count": 7,
+  "count": 5,
   "summary": null,
   "items": [
     {
@@ -17,50 +17,6 @@
       "tags": [],
       "score": 4,
       "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.23584",
-      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
-      "url": "https://huggingface.co/papers/2612.23584",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-19T19:00:00.000Z",
-      "abstract": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of a",
-      "authors": [
-        "Brandon Hsu"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.32866",
-      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
-      "url": "https://huggingface.co/papers/2612.32866",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-19T19:00:00.000Z",
-      "abstract": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Trit",
-      "authors": [
-        "Lngel Kyo"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
