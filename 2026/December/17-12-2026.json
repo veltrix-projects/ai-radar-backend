@@ -1,9 +1,37 @@
 {
-  "generatedAt": "2026-12-24T02:04:00.810Z",
+  "generatedAt": "2026-12-24T09:04:03.307Z",
   "date": "17-12-2026",
   "count": 11,
   "summary": null,
   "items": [
+    {
+      "id": "hf_paper_2612.30987",
+      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+      "url": "https://huggingface.co/papers/2612.30987",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-17T19:00:00.000Z",
+      "abstract": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization with",
+      "authors": [
+        "Mengqi He",
+        "Xin Shen",
+        "Xinyu Tian",
+        "Shu Zou",
+        "Jinhong Ni"
+      ],
+      "tags": [
+        "multimodal"
+      ],
+      "score": 8,
+      "priority": "HIGH",
+      "sentiment": "positive",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
     {
       "id": "hf_paper_2612.30107",
       "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
@@ -20,35 +48,6 @@
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.30616",
-      "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
-      "url": "https://huggingface.co/papers/2612.30616",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-17T19:00:00.000Z",
-      "abstract": "We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive",
-      "authors": [
-        "Jin Nakamura",
-        "Naoki Takahashi",
-        "Yoshihide Sawada",
-        "Fumiya Uchiyama",
-        "Shota Takashiro"
-      ],
-      "tags": [
-        "llm",
-        "agent"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
