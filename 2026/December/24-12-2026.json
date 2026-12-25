@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T08:41:16.116Z",
+  "generatedAt": "2026-12-25T16:06:47.436Z",
   "date": "24-12-2026",
-  "count": 38,
+  "count": 37,
   "summary": null,
   "items": [
     {
@@ -115,27 +115,25 @@
       "points": 0
     },
     {
-      "id": "arxiv_2612.41450v1",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "url": "https://arxiv.org/abs/2612.41450v1",
+      "id": "arxiv_2612.41454v1",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454v1",
       "source": "ArXiv",
       "sourceIcon": "📄",
       "type": "research",
-      "timestamp": "2026-12-24T18:59:37Z",
-      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte",
+      "timestamp": "2026-12-24T18:59:52Z",
+      "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled",
       "authors": [
-        "Yuxuan Zhang",
-        "Haoxiang Cao",
-        "Weicheng Gu",
-        "Weichu Xie",
-        "Hao Zhang"
+        "Ying Wu",
+        "Boxuan Dong",
+        "Heshuai Li",
+        "Xuanchen Liu",
+        "Yuanhao Guo"
       ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
+      "tags": [],
+      "score": 8,
+      "priority": "HIGH",
+      "sentiment": "positive",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -244,35 +242,6 @@
       ],
       "score": 6,
       "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.41432v1",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "url": "https://arxiv.org/abs/2612.41432v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-24T18:56:31Z",
-      "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc",
-      "authors": [
-        "Abdelrahman Elsayed",
-        "Ahmed Heakl",
-        "Abdelrahman Shaker",
-        "Fahad Khan",
-        "Salman Khan"
-      ],
-      "tags": [
-        "llm",
-        "transformer"
-      ],
-      "score": 4,
-      "priority": "LOW",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
@@ -785,7 +754,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 181375,
+      "stars": 181488,
       "votes": 0,
       "points": 0
     },
@@ -859,7 +828,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 343456,
+      "stars": 343587,
       "votes": 0,
       "points": 0
     },

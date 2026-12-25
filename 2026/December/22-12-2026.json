@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T08:41:16.118Z",
+  "generatedAt": "2026-12-25T16:06:47.495Z",
   "date": "22-12-2026",
-  "count": 22,
+  "count": 19,
   "summary": null,
   "items": [
     {
@@ -175,20 +175,16 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.39353",
-      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "url": "https://huggingface.co/papers/2612.39353",
+      "id": "hf_paper_2612.38130",
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "url": "https://huggingface.co/papers/2612.38130",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and",
+      "abstract": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the opt",
       "authors": [
-        "Guanxu Chen",
-        "Qihao Lin",
-        "Jingyi Yang",
-        "Xiaoya Lu",
-        "Xuhao Hu"
+        "Maxim Divilkovskiy"
       ],
       "tags": [],
       "score": 6,
@@ -201,102 +197,24 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.38977",
-      "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
-      "url": "https://huggingface.co/papers/2612.38977",
+      "id": "hf_paper_2612.39025",
+      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+      "url": "https://huggingface.co/papers/2612.39025",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle whe",
+      "abstract": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting informa",
       "authors": [
-        "Yan Hong",
-        "Ziheng Peng",
-        "Yujie Zhou",
-        "Zhihao Chen",
-        "Jun Lan"
+        "Xilin Xia",
+        "Qianzhen Chen",
+        "Tianfu Wang",
+        "Zhezheng Hao",
+        "Ziyan Liu"
       ],
       "tags": [
-        "training"
+        "agent"
       ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.39846",
-      "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
-      "url": "https://huggingface.co/papers/2612.39846",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs t",
-      "authors": [
-        "Wanshui Gan",
-        "Jinghao Yan",
-        "Kaixu Chen",
-        "Xinyu Lian",
-        "Qiao Yu"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.39800",
-      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-      "url": "https://huggingface.co/papers/2612.39800",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-read",
-      "authors": [
-        "Xinyu Lian",
-        "Jian Mao",
-        "Wanshui Gan",
-        "Jinghao Yan",
-        "Kaixu Chen"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.38897",
-      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-      "url": "https://huggingface.co/papers/2612.38897",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rat",
-      "authors": [
-        "Yin Xie",
-        "Yunyao Yan",
-        "Weisong Liu",
-        "Feilong Tang",
-        "Zijun Li"
-      ],
-      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T08:41:16.121Z",
+  "generatedAt": "2026-12-25T16:06:47.515Z",
   "date": "18-12-2026",
-  "count": 8,
+  "count": 7,
   "summary": null,
   "items": [
     {
@@ -67,50 +67,22 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.32047",
-      "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
-      "url": "https://huggingface.co/papers/2612.32047",
+      "id": "hf_paper_2612.31909",
+      "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+      "url": "https://huggingface.co/papers/2612.31909",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-18T19:00:00.000Z",
-      "abstract": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in consider",
+      "abstract": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a seconda",
       "authors": [
-        "Xiaoyang Yi",
-        "Wei Zhang",
-        "Qi Guo",
-        "Xiang Zeng",
-        "Tong Niu"
+        "Xiaoyan Fan",
+        "Lin Gu",
+        "Youhui Yun",
+        "Chencheng Han",
+        "Xun Chen"
       ],
       "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.32186",
-      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-      "url": "https://huggingface.co/papers/2612.32186",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-18T19:00:00.000Z",
-      "abstract": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid rec",
-      "authors": [
-        "Mingfei Lu",
-        "Xixuan Hao",
-        "Zinuo Li",
-        "Xichong Zhang",
-        "Zhuo Cai"
-      ],
-      "tags": [
-        "llm"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
