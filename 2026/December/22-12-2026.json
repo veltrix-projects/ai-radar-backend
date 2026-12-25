@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T01:59:30.339Z",
+  "generatedAt": "2026-12-25T08:41:16.118Z",
   "date": "22-12-2026",
-  "count": 28,
+  "count": 22,
   "summary": null,
   "items": [
     {
@@ -175,20 +175,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.39594",
-      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
-      "url": "https://huggingface.co/papers/2612.39594",
+      "id": "hf_paper_2612.39353",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "url": "https://huggingface.co/papers/2612.39353",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work",
+      "abstract": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and",
       "authors": [
-        "Kazuki Fujii",
-        "Hayate Iso",
-        "Yueying Li",
-        "Pavani Majety",
-        "Pantea Zardoshti"
+        "Guanxu Chen",
+        "Qihao Lin",
+        "Jingyi Yang",
+        "Xiaoya Lu",
+        "Xuhao Hu"
       ],
       "tags": [],
       "score": 6,
@@ -201,227 +201,23 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.39608",
-      "title": "Polyphase Looped Language Models",
-      "url": "https://huggingface.co/papers/2612.39608",
+      "id": "hf_paper_2612.38977",
+      "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+      "url": "https://huggingface.co/papers/2612.38977",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for th",
+      "abstract": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle whe",
       "authors": [
-        "Zekun Wang",
-        "Shijie Geng",
-        "Huiyuan Chen",
-        "Chuanneng Sun",
-        "Zekai Wang"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.38888",
-      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-      "url": "https://huggingface.co/papers/2612.38888",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts",
-      "authors": [
-        "Thomas De Min",
-        "Dawid J. Kopiczko",
-        "Stéphane Lathuilière",
-        "Elisa Ricci",
-        "Massimiliano Mancini"
+        "Yan Hong",
+        "Ziheng Peng",
+        "Yujie Zhou",
+        "Zhihao Chen",
+        "Jun Lan"
       ],
       "tags": [
-        "llm",
         "training"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.39004",
-      "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
-      "url": "https://huggingface.co/papers/2612.39004",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundat",
-      "authors": [
-        "Hicham El Kaissi"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.39690",
-      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
-      "url": "https://huggingface.co/papers/2612.39690",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window ag",
-      "authors": [
-        "Leszek Sliwko"
-      ],
-      "tags": [
-        "autonomous"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.39766",
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "url": "https://huggingface.co/papers/2612.39766",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex",
-      "authors": [
-        "Yuxuan Zhang",
-        "Yiwen Xie",
-        "Haoxiang Cao",
-        "Shaoyong Li",
-        "Hao Zhang"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.39322",
-      "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
-      "url": "https://huggingface.co/papers/2612.39322",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested",
-      "authors": [
-        "Shuyang Xiang"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.38632",
-      "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
-      "url": "https://huggingface.co/papers/2612.38632",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera mo",
-      "authors": [
-        "Nikhil Keetha",
-        "Yuchen Zhang",
-        "Johannes Schönberger",
-        "Duncan Zauss",
-        "Manuel Lopez-Antequera"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.39604",
-      "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
-      "url": "https://huggingface.co/papers/2612.39604",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geom",
-      "authors": [
-        "Zhengxuan Wei",
-        "Hanzhuo Huang",
-        "Xinghui Li",
-        "Xu Guo",
-        "Xunzhi Xiang"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.39200",
-      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-      "url": "https://huggingface.co/papers/2612.39200",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent respon",
-      "authors": [
-        "Zhen Fang",
-        "Xinyu Liu",
-        "Zhiming Zhang",
-        "Yiran Zhu",
-        "Qisheng Su"
-      ],
-      "tags": [
-        "agent",
-        "benchmark"
       ],
       "score": 8,
       "priority": "HIGH",
@@ -433,24 +229,74 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.38446",
-      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
-      "url": "https://huggingface.co/papers/2612.38446",
+      "id": "hf_paper_2612.39846",
+      "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+      "url": "https://huggingface.co/papers/2612.39846",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reaso",
+      "abstract": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs t",
       "authors": [
-        "Tianshan Zhang",
-        "Arsh Chawla",
-        "Akira Zhao",
-        "Yue Yang",
-        "Hao Tang"
+        "Wanshui Gan",
+        "Jinghao Yan",
+        "Kaixu Chen",
+        "Xinyu Lian",
+        "Qiao Yu"
       ],
-      "tags": [
-        "agent"
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.39800",
+      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+      "url": "https://huggingface.co/papers/2612.39800",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-22T19:00:00.000Z",
+      "abstract": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-read",
+      "authors": [
+        "Xinyu Lian",
+        "Jian Mao",
+        "Wanshui Gan",
+        "Jinghao Yan",
+        "Kaixu Chen"
       ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.38897",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "url": "https://huggingface.co/papers/2612.38897",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-22T19:00:00.000Z",
+      "abstract": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rat",
+      "authors": [
+        "Yin Xie",
+        "Yunyao Yan",
+        "Weisong Liu",
+        "Feilong Tang",
+        "Zijun Li"
+      ],
+      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
