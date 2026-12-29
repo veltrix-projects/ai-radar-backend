@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:56:54.061Z",
+  "generatedAt": "2026-12-29T16:55:23.494Z",
   "date": "21-12-2026",
   "count": 9,
   "summary": null,
@@ -25,28 +25,25 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.37545",
-      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
-      "url": "https://huggingface.co/papers/2612.37545",
+      "id": "hf_paper_2612.37771",
+      "title": "Decision Assistants",
+      "url": "https://huggingface.co/papers/2612.37771",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-21T19:00:00.000Z",
-      "abstract": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,",
+      "abstract": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this visio",
       "authors": [
-        "Andrea Miele",
-        "Riccardo Tripodi",
-        "Robin Faro",
-        "Kimon Protopapas",
-        "Aurelien Lucchi"
+        "Shashwat Goel",
+        "Shashwat Chandra",
+        "Advay Pal",
+        "Albert Catalan-Tatjer",
+        "Nikhil Chandak"
       ],
-      "tags": [
-        "diffusion",
-        "training"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
+      "tags": [],
+      "score": 8,
+      "priority": "HIGH",
+      "sentiment": "positive",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -54,24 +51,22 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.37753",
-      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-      "url": "https://huggingface.co/papers/2612.37753",
+      "id": "hf_paper_2612.27445",
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "url": "https://huggingface.co/papers/2612.27445",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-21T19:00:00.000Z",
-      "abstract": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep p",
+      "abstract": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such",
       "authors": [
-        "Minghui Guo",
-        "Linghao Liu",
-        "Meng Luo",
-        "Bobo Li",
-        "Hao Fei"
+        "Dwip Dalal",
+        "Chahit Jain",
+        "Aditya Potnis",
+        "Paul Pamichev",
+        "Yanlin Chen"
       ],
-      "tags": [
-        "agent"
-      ],
+      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

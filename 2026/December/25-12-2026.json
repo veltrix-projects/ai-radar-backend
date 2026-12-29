@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T08:56:54.057Z",
+  "generatedAt": "2026-12-29T16:55:23.491Z",
   "date": "25-12-2026",
-  "count": 6,
+  "count": 8,
   "summary": null,
   "items": [
     {
@@ -50,7 +50,59 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 345132,
+      "stars": 345328,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.42665",
+      "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+      "url": "https://huggingface.co/papers/2612.42665",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-25T19:00:00.000Z",
+      "abstract": "Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval",
+      "authors": [
+        "Hoang-Nhat Nguyen",
+        "Nguyen Bao Anh",
+        "Chen Change Loy"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.42483",
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "url": "https://huggingface.co/papers/2612.42483",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-25T19:00:00.000Z",
+      "abstract": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or m",
+      "authors": [
+        "Jianxing Liu",
+        "Wan Huang",
+        "Siqi Meng",
+        "Yilin Xiao",
+        "Yu Liu"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
       "votes": 0,
       "points": 0
     },

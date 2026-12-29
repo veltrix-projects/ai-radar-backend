@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T08:56:54.058Z",
+  "generatedAt": "2026-12-29T16:55:23.491Z",
   "date": "24-12-2026",
-  "count": 16,
+  "count": 19,
   "summary": null,
   "items": [
     {
@@ -89,22 +89,78 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.42213",
-      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
-      "url": "https://huggingface.co/papers/2612.42213",
+      "id": "hf_paper_2612.41976",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "url": "https://huggingface.co/papers/2612.41976",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-24T19:00:00.000Z",
-      "abstract": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstruc",
+      "abstract": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller mod",
       "authors": [
-        "Yuning Gong",
-        "Chenjie Cao",
-        "Tengfei Wang",
-        "Yisu Zhang",
-        "Xuhui Zuo"
+        "Rongjie Huang",
+        "Ao Qu",
+        "Kaichen Zhou",
+        "Paul Pu Liang"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.42338",
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "url": "https://huggingface.co/papers/2612.42338",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-24T19:00:00.000Z",
+      "abstract": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence o",
+      "authors": [
+        "Wenrui Bao",
+        "Xinxin Liu",
+        "Bin Ren",
+        "Yunhao Ge",
+        "Yuzhang Shang"
       ],
       "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.41890",
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "url": "https://huggingface.co/papers/2612.41890",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-24T19:00:00.000Z",
+      "abstract": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous ge",
+      "authors": [
+        "Yangzhuo Li",
+        "Yifu Chen",
+        "Shengpeng Ji",
+        "Shangyue Jia",
+        "Hongchen Pan"
+      ],
+      "tags": [
+        "agent",
+        "training"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -228,6 +284,28 @@
       "score": 4,
       "priority": "LOW",
       "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
+      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+      "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+      "source": "MarkTechPost",
+      "sourceIcon": "📘",
+      "type": "research",
+      "timestamp": "2026-12-24T13:59:18.000Z",
+      "abstract": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single a",
+      "authors": [],
+      "tags": [
+        "agent"
+      ],
+      "score": 8,
+      "priority": "HIGH",
+      "sentiment": "positive",
       "downloads": 0,
       "likes": 0,
       "stars": 0,

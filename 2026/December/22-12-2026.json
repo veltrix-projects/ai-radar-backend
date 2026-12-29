@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T08:56:54.060Z",
+  "generatedAt": "2026-12-29T16:55:23.493Z",
   "date": "22-12-2026",
-  "count": 14,
+  "count": 12,
   "summary": null,
   "items": [
     {
@@ -69,79 +69,18 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.38166",
-      "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
-      "url": "https://huggingface.co/papers/2612.38166",
+      "id": "hf_paper_2612.38874",
+      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+      "url": "https://huggingface.co/papers/2612.38874",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decodi",
+      "abstract": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries",
       "authors": [
-        "Yang Liu",
-        "Yifeng Fan",
-        "Li Wan",
-        "Yiteng Huang",
-        "Florian Pinel"
+        "Prabal Gupta"
       ],
       "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.37610",
-      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-      "url": "https://huggingface.co/papers/2612.37610",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching",
-      "authors": [
-        "Geyi Fan",
-        "Yuji Wang",
-        "Yi Su",
-        "Tong Zhang",
-        "Shilin Ma"
-      ],
-      "tags": [
-        "agent",
-        "benchmark"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.39241",
-      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
-      "url": "https://huggingface.co/papers/2612.39241",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-22T19:00:00.000Z",
-      "abstract": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multi",
-      "authors": [
-        "Debangshu Banerjee",
-        "Hrishi Sunder",
-        "Changming Xu",
-        "Gagandeep Singh"
-      ],
-      "tags": [
-        "llm",
-        "agent"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

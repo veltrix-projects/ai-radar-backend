@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T08:56:54.057Z",
+  "generatedAt": "2026-12-29T16:55:23.490Z",
   "date": "26-12-2026",
-  "count": 19,
+  "count": 6,
   "summary": null,
   "items": [
     {
@@ -15,6 +15,32 @@
       "abstract": "",
       "authors": [],
       "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.44020",
+      "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+      "url": "https://huggingface.co/papers/2612.44020",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-26T19:00:00.000Z",
+      "abstract": "Measurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings. An autonomous agent must verify instrument identity, match load, range and time bas",
+      "authors": [
+        "Emmanuel A. Olowe",
+        "Danial Chitnis"
+      ],
+      "tags": [
+        "agent",
+        "autonomous"
+      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -85,382 +111,15 @@
       "points": 0
     },
     {
-      "id": "arxiv_2612.42515v1",
-      "title": "Shape-Morphing Mechanisms with Freeform Plates",
-      "url": "https://arxiv.org/abs/2612.42515v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
+      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+      "source": "MarkTechPost",
+      "sourceIcon": "📘",
       "type": "research",
-      "timestamp": "2026-12-26T03:48:57Z",
-      "abstract": "Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphing mechanisms generally model each link a",
-      "authors": [
-        "Siqi Li",
-        "Haoyu Tang",
-        "Kan Chen",
-        "Kenny Tsu Wei Choo",
-        "Peng Song"
-      ],
-      "tags": [
-        "phi"
-      ],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.42512v1",
-      "title": "LLMs and Formal Grammar",
-      "url": "https://arxiv.org/abs/2612.42512v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T03:42:25Z",
-      "abstract": "Do large language models (LLMs) genuinely understand language, or are they merely stochastic parrots? We take the position that this is a false dichotomy. Externally, the token-generation process of a",
-      "authors": [
-        "Daisuke Bekki"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2605.18721v4",
-      "title": "General Preference Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2605.18721v4",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T03:31:38Z",
-      "abstract": "Online reinforcement learning (RL) with verifiable rewards drives emergent reasoning on math and code, but open-ended tasks have no programmatic verifier. A learned scalar reward model can be applied",
-      "authors": [
-        "Muhammad Umer",
-        "Muhammad Ahmed Mohsin",
-        "Ahsan Bilal",
-        "Arslan Chaudhry",
-        "Andreas Haupt"
-      ],
-      "tags": [
-        "reinforcement learning"
-      ],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.42508v1",
-      "title": "RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation",
-      "url": "https://arxiv.org/abs/2612.42508v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T03:28:41Z",
-      "abstract": "Artisan-type manufacturing is flexible but depends on skilled operators, which limits its throughput and repeatability. Automating it with a robot raises two challenges: solving a complex inverse prob",
-      "authors": [
-        "Xiangyu Shi",
-        "Putong Kang",
-        "Danish Tiro Galebotswe",
-        "Zahra Sadeghi",
-        "Guanzhong Hu"
-      ],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.42503v1",
-      "title": "Dynamic Perception Model (DPM): A Hybrid Physics and Deep Learning Approach for Interpretable Car-Following Modeling",
-      "url": "https://arxiv.org/abs/2612.42503v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T03:20:57Z",
-      "abstract": "Car-following (CF) models are the core of microscopic traffic simulation, which is used to evaluate traffic management and automated driving before deployment. On multi-lane freeways, drivers adjust t",
-      "authors": [
-        "Yan Chen",
-        "Yunmei Liu"
-      ],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.42500v1",
-      "title": "Limits of peer review: Persistent misalignment with later scientific attention and methodological gaps",
-      "url": "https://arxiv.org/abs/2612.42500v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T03:16:03Z",
-      "abstract": "Peer review relies on a few experts judging a manuscript within weeks, yet how closely those early judgments align with later scientific attention and methodological scrutiny remains unclear. This stu",
-      "authors": [
-        "Jiacheng Yao",
-        "Xiaoqian Zhang",
-        "Jinquan Zheng",
-        "Chenyang Gu",
-        "Pujun Zheng"
-      ],
-      "tags": [
-        "alignment"
-      ],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2608.24167v4",
-      "title": "A $t$-Step Boundary Approximation and Policy-Evaluation Index for Partially Observable Restless Bandits",
-      "url": "https://arxiv.org/abs/2608.24167v4",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T03:14:08Z",
-      "abstract": "Whittle index policies offer a scalable method for restless multi-armed bandits, but under partial observability even determining the indifference subsidy at a single belief requires solving an infini",
-      "authors": [
-        "Keqin Liu",
-        "Qizhen Jia",
-        "José Niño-Mora"
-      ],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2608.06637v2",
-      "title": "Bypassing Krum: Selection-Aware Backdoor Attacks in Federated Learning",
-      "url": "https://arxiv.org/abs/2608.06637v2",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T03:11:02Z",
-      "abstract": "Robust aggregation methods are widely used in federated learning to mitigate the impact of adversarial client behavior. Distance-based aggregation rules, such as Krum and Multi-Krum, select updates th",
-      "authors": [
-        "Srinivasan Subramanian",
-        "Md. Abdullah Al Hafiz Khan",
-        "Kazi Aminul Islam"
-      ],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.42497v1",
-      "title": "Beyond Answer Correctness: Executable Derivation Faithfulness for Urban Spatial Reasoning",
-      "url": "https://arxiv.org/abs/2612.42497v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T03:09:21Z",
-      "abstract": "Urban spatial reasoning typically relies on external tools to acquire spatial evidence and on multi-step derivations to reach final decisions. However, answer correctness does not imply derivation fai",
-      "authors": [
-        "Yixuan Wang",
-        "Pengyang Wang"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.42494v1",
-      "title": "Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents",
-      "url": "https://arxiv.org/abs/2612.42494v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T03:00:07Z",
-      "abstract": "Deploying large foundation models in embodied federated edge networks faces a dual bottleneck: the uplink volume of parameter-efficient fine-tuning exceeds the capacity of bandwidth-constrained wirele",
-      "authors": [
-        "Lin Li",
-        "Lixin Li",
-        "Wensheng Lin",
-        "Yufeng Zheng",
-        "Zhu Han"
-      ],
-      "tags": [
-        "agent",
-        "fine-tuning"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.42491v1",
-      "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
-      "url": "https://arxiv.org/abs/2612.42491v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T02:52:30Z",
-      "abstract": "Personal LLM agents operate in dynamic multi-session workflows where user preferences and needs evolve and agents must proactively address unstated requirements. Existing personal-agent harnesses stac",
-      "authors": [
-        "Fangzhou Xie",
-        "Ziyang Zhou",
-        "Kun Wang",
-        "Moayad Aloqaily",
-        "Safa Otoum"
-      ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2609.32292v3",
-      "title": "Affordance-Conditioned Decision Making: Bridging the Semantic-Spatial Gap in Zero-Shot Cross-Floor Vision-and-Language Navigation",
-      "url": "https://arxiv.org/abs/2609.32292v3",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T02:50:17Z",
-      "abstract": "Vision-and-language navigation increasingly relies on general-purpose semantic planners, yet translating correct high-level intent into reliable physical execution remains difficult in spatially const",
-      "authors": [
-        "Xuekang Yang",
-        "Lu Chen",
-        "Shuang Luo",
-        "Jialing Zhu",
-        "Qi Zhang"
-      ],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.20284v2",
-      "title": "Second Opinion or Confidence Score? A Budget-Matched Test of Multi-Vendor LLM Panels for Auditing Medical Benchmark Labels",
-      "url": "https://arxiv.org/abs/2612.20284v2",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T02:47:53Z",
-      "abstract": "Objective: Panels of large language models (LLMs) from different vendors are used to choose benchmark labels for expert re-checking. We asked whether a second vendor finds more doubtful labels than si",
-      "authors": [
-        "Tae-Eun Song",
-        "Moon-Soo Lee"
-      ],
-      "tags": [
-        "llm",
-        "benchmark"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.42486v1",
-      "title": "How Much Review Is Left for the Teacher? Checkable Rules for Small Offline Models That Adapt Reading and Math Materials",
-      "url": "https://arxiv.org/abs/2612.42486v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T02:38:35Z",
-      "abstract": "Agentic AI tools could help K-12 teachers adapt reading passages and math word problems for learners with dyslexia and dyscalculia. In low-resource schools, such a tool may have to run offline on a sh",
-      "authors": [
-        "Jack Liu",
-        "Wen Huang",
-        "Jiaqi Liu"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2609.32269v2",
-      "title": "MemSafe: Risk-Controlled Selective Prediction with Localized Memory Evidence",
-      "url": "https://arxiv.org/abs/2609.32269v2",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-26T02:37:33Z",
-      "abstract": "Memory-augmented agents often drop required facts during retrieval or compression yet still generate fluent answers. We introduce MemSafe, which separates evidence-sufficiency estimation from risk-con",
-      "authors": [
-        "Joyanta Jyoti Mondal",
-        "Md. Shifatul Ahsan Apurba",
-        "Mridul Banik",
-        "Md Masud Al Mahmud",
-        "Anupam Sen Sagor"
-      ],
+      "timestamp": "2026-12-26T11:16:24.000Z",
+      "abstract": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks.\nThe post From Decision",
+      "authors": [],
       "tags": [],
       "score": 6,
       "priority": "MEDIUM",
