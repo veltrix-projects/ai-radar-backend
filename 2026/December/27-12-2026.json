@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T11:00:07.414Z",
+  "generatedAt": "2026-12-30T18:19:16.358Z",
   "date": "27-12-2026",
-  "count": 12,
+  "count": 8,
   "summary": null,
   "items": [
     {
@@ -120,86 +120,6 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.45443",
-      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
-      "url": "https://huggingface.co/papers/2612.45443",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative mul",
-      "authors": [
-        "Zimu Zhang",
-        "Chenghong Li",
-        "Ziming Quan",
-        "Lingwei Dang",
-        "Wei Min"
-      ],
-      "tags": [
-        "diffusion"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.45409",
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-      "url": "https://huggingface.co/papers/2612.45409",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have",
-      "authors": [
-        "Yanghao Wang",
-        "Hongrui Wang",
-        "Dong Liang",
-        "Yiling Kuang",
-        "Bowen Dong"
-      ],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.45348",
-      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-      "url": "https://huggingface.co/papers/2612.45348",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creatin",
-      "authors": [
-        "Yunqiao Yang",
-        "Yuhao Liu",
-        "Jiale Yuan",
-        "Rongjin Guo",
-        "Dong Liang"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
       "id": "google_deepmind_https%3A%2F%2Fdeepmind.google%2Fblog%2Fd",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -250,26 +170,6 @@
       "type": "research",
       "timestamp": "2026-12-27T06:28:19.000Z",
       "abstract": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.\nThe post Best AI Co",
-      "authors": [],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "Meet Orion: A New Superhuman Optimization Software",
-      "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
-      "type": "research",
-      "timestamp": "2026-12-27T05:43:54.000Z",
-      "abstract": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems",
       "authors": [],
       "tags": [],
       "score": 6,
