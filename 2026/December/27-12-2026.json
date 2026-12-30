@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T03:09:28.961Z",
+  "generatedAt": "2026-12-30T11:00:07.414Z",
   "date": "27-12-2026",
-  "count": 18,
+  "count": 12,
   "summary": null,
   "items": [
     {
@@ -67,71 +67,21 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.45073",
-      "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-      "url": "https://huggingface.co/papers/2612.45073",
+      "id": "hf_paper_2612.44936",
+      "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+      "url": "https://huggingface.co/papers/2612.44936",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I t",
+      "abstract": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-searc",
       "authors": [
-        "Travis Lelle"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.44197",
-      "title": "Contextual Person Search with Extended Identity",
-      "url": "https://huggingface.co/papers/2612.44197",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Person search localizes and identifies a query person in uncropped frames. Most methods represent the identity of a person by one pooled feature of its detection box, although evidence of identity als",
-      "authors": [
-        "Peng Zheng",
-        "Jie Qin",
-        "Yichao Yan",
-        "Xiaogang Cheng",
-        "Nicu Sebe"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.44518",
-      "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
-      "url": "https://huggingface.co/papers/2612.44518",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of",
-      "authors": [
-        "Jiaxin Bai",
-        "Jiaxuan Xiong",
-        "Weizhi Fei",
-        "Hao Shi",
-        "Hongjun Xu"
+        "Mahir Labib Dihan",
+        "Mohammed Eunus Ali",
+        "Md Rizwan Parvez"
       ],
       "tags": [
-        "training"
+        "agent"
       ],
       "score": 6,
       "priority": "MEDIUM",
@@ -143,76 +93,77 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.44265",
-      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
-      "url": "https://huggingface.co/papers/2612.44265",
+      "id": "hf_paper_2612.44245",
+      "title": "When Agents Can Rewrite Model Weights",
+      "url": "https://huggingface.co/papers/2612.44245",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse ta",
+      "abstract": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for m",
       "authors": [
-        "Jiakun Zheng",
-        "Zehao Yu",
-        "Feng Jian",
-        "Jiyuan Shi",
-        "Chenjia Bai"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.45296",
-      "title": "OMNIVIA Technical Report",
-      "url": "https://huggingface.co/papers/2612.45296",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with",
-      "authors": [
-        "Maxim Smolyakov",
-        "Maxim Metalnikov",
-        "Artemiy Tarazanov",
-        "Ilya Borovik",
-        "Ruslan Kalimullin"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.45136",
-      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-      "url": "https://huggingface.co/papers/2612.45136",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are c",
-      "authors": [
-        "Tianyi Xiong",
-        "Chenxi Liu",
-        "Chunyuan Deng",
-        "Jinfa Huang",
-        "Kaiyu Zhang"
+        "Yutao Sun",
+        "Yue Xu",
+        "Mingshuai Chen",
+        "Tiancheng Zhao"
       ],
       "tags": [
-        "multimodal"
+        "agent"
       ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.45443",
+      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "url": "https://huggingface.co/papers/2612.45443",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-27T19:00:00.000Z",
+      "abstract": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative mul",
+      "authors": [
+        "Zimu Zhang",
+        "Chenghong Li",
+        "Ziming Quan",
+        "Lingwei Dang",
+        "Wei Min"
+      ],
+      "tags": [
+        "diffusion"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.45409",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "url": "https://huggingface.co/papers/2612.45409",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-27T19:00:00.000Z",
+      "abstract": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have",
+      "authors": [
+        "Yanghao Wang",
+        "Hongrui Wang",
+        "Dong Liang",
+        "Yiling Kuang",
+        "Bowen Dong"
+      ],
+      "tags": [],
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",
@@ -223,128 +174,22 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.45090",
-      "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
-      "url": "https://huggingface.co/papers/2612.45090",
+      "id": "hf_paper_2612.45348",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "url": "https://huggingface.co/papers/2612.45348",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and ex",
+      "abstract": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creatin",
       "authors": [
-        "Xu Lin"
-      ],
-      "tags": [
-        "agent",
-        "training"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.44332",
-      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
-      "url": "https://huggingface.co/papers/2612.44332",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on",
-      "authors": [
-        "Xianpan Zhou",
-        "Yin Zhang",
-        "Tao Wu"
-      ],
-      "tags": [
-        "benchmark"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.45079",
-      "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
-      "url": "https://huggingface.co/papers/2612.45079",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a gro",
-      "authors": [
-        "Xiaolin Lin",
-        "Jingcun Wang",
-        "Kai-Chiang Wu",
-        "Bing Li",
-        "Grace Li Zhang"
+        "Yunqiao Yang",
+        "Yuhao Liu",
+        "Jiale Yuan",
+        "Rongjin Guo",
+        "Dong Liang"
       ],
       "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.44391",
-      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
-      "url": "https://huggingface.co/papers/2612.44391",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each cop",
-      "authors": [
-        "Zhuoxiao Yang",
-        "Yifan Fu",
-        "Yuen Zeng",
-        "Wenhao Fang",
-        "Peilin Li"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.44940",
-      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
-      "url": "https://huggingface.co/papers/2612.44940",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of",
-      "authors": [
-        "Maohua Li",
-        "Qirui Li",
-        "Peng Chen",
-        "Yiduo Li",
-        "Hanlin Tang"
-      ],
-      "tags": [
-        "agent",
-        "benchmark"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T03:09:28.966Z",
+  "generatedAt": "2026-12-30T11:00:07.418Z",
   "date": "21-12-2026",
-  "count": 8,
+  "count": 7,
   "summary": null,
   "items": [
     {
@@ -25,53 +25,28 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.37636",
-      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
-      "url": "https://huggingface.co/papers/2612.37636",
+      "id": "hf_paper_2612.37570",
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.37570",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-21T19:00:00.000Z",
-      "abstract": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that s",
+      "abstract": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions,",
       "authors": [
-        "Wenhao Zhang",
-        "Zhongliang Zhou",
-        "Yi Ping",
-        "Shiyuan Zhang",
-        "Pinqiao Wang"
+        "Shengda Fan",
+        "Zihao Tang",
+        "Shengze Huang",
+        "Murong Ma",
+        "Haizhen Huang"
       ],
       "tags": [
-        "agent"
+        "agent",
+        "reinforcement learning"
       ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.37771",
-      "title": "Decision Assistants",
-      "url": "https://huggingface.co/papers/2612.37771",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-21T19:00:00.000Z",
-      "abstract": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this visio",
-      "authors": [
-        "Shashwat Goel",
-        "Shashwat Chandra",
-        "Advay Pal",
-        "Albert Catalan-Tatjer",
-        "Nikhil Chandak"
-      ],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
