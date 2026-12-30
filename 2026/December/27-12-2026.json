@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T18:19:16.358Z",
+  "generatedAt": "2026-12-30T23:51:22.214Z",
   "date": "27-12-2026",
-  "count": 8,
+  "count": 6,
   "summary": null,
   "items": [
     {
@@ -45,21 +45,25 @@
       "points": 0
     },
     {
-      "id": "techcrunch_ai_https%3A%2F%2Ftechcrunch.com%2F2026%2F12",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch AI",
-      "sourceIcon": "💚",
-      "type": "news",
-      "timestamp": "2026-12-27T19:32:22.000Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [
-        "gemini"
+      "id": "hf_paper_2612.45362",
+      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+      "url": "https://huggingface.co/papers/2612.45362",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-27T19:00:00.000Z",
+      "abstract": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly fo",
+      "authors": [
+        "Arnesh Batra",
+        "Karthik Gaur",
+        "Paras Balani",
+        "Ashutosh Ojha",
+        "Mywish Anand"
       ],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
+      "tags": [],
+      "score": 8,
+      "priority": "HIGH",
+      "sentiment": "positive",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
@@ -67,49 +71,20 @@
       "points": 0
     },
     {
-      "id": "hf_paper_2612.44936",
-      "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
-      "url": "https://huggingface.co/papers/2612.44936",
+      "id": "hf_paper_2612.45578",
+      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+      "url": "https://huggingface.co/papers/2612.45578",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-searc",
+      "abstract": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches,",
       "authors": [
-        "Mahir Labib Dihan",
-        "Mohammed Eunus Ali",
-        "Md Rizwan Parvez"
+        "Muxin Zhou",
+        "Lechen Zhang",
+        "Dezhen Song"
       ],
-      "tags": [
-        "agent"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.44245",
-      "title": "When Agents Can Rewrite Model Weights",
-      "url": "https://huggingface.co/papers/2612.44245",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for m",
-      "authors": [
-        "Yutao Sun",
-        "Yue Xu",
-        "Mingshuai Chen",
-        "Tiancheng Zhao"
-      ],
-      "tags": [
-        "agent"
-      ],
+      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
@@ -155,26 +130,6 @@
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
-      "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
-      "type": "research",
-      "timestamp": "2026-12-27T06:28:19.000Z",
-      "abstract": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.\nThe post Best AI Co",
-      "authors": [],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
       "stars": 0,
