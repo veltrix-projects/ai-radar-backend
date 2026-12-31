@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T04:23:32.953Z",
+  "generatedAt": "2026-12-31T12:34:33.522Z",
   "date": "29-12-2026",
-  "count": 37,
+  "count": 33,
   "summary": null,
   "items": [
     {
@@ -65,28 +65,6 @@
       "points": 0
     },
     {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
-      "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
-      "type": "research",
-      "timestamp": "2026-12-29T22:26:25.000Z",
-      "abstract": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English.\nThe post Telegr",
-      "authors": [],
-      "tags": [
-        "speech"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
       "id": "ars_technica_https%3A%2F%2Farstechnica.com%2Fscience%",
       "title": "Politics overrules personal experience: partisanship and antidepressants",
       "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
@@ -127,25 +105,27 @@
       "points": 0
     },
     {
-      "id": "arxiv_2609.26796v2",
-      "title": "Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs",
-      "url": "https://arxiv.org/abs/2609.26796v2",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
+      "id": "hf_paper_2612.48479",
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
       "type": "research",
-      "timestamp": "2026-12-29T18:59:54Z",
-      "abstract": "Diffusion large language models (dLLMs) have emerged as a promising alternative to autoregressive LLMs by enabling non-autoregressive text generation. However, inefficient inference limits their pract",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth",
       "authors": [
-        "Quan Nguyen-Tri",
-        "Mukul Ranjan",
-        "Zhiqiang Shen"
+        "Hojung Jung",
+        "Youngrok Park",
+        "Sihyun Yu",
+        "Jaehyeong Jo",
+        "Sangwon Jang"
       ],
       "tags": [
-        "llm",
+        "transformer",
         "diffusion"
       ],
-      "score": 4,
-      "priority": "LOW",
+      "score": 6,
+      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
@@ -154,23 +134,26 @@
       "points": 0
     },
     {
-      "id": "arxiv_2612.47187v1",
-      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-      "url": "https://arxiv.org/abs/2612.47187v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
+      "id": "hf_paper_2612.48633",
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "url": "https://huggingface.co/papers/2612.48633",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
       "type": "research",
-      "timestamp": "2026-12-29T18:59:37Z",
-      "abstract": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models",
       "authors": [
-        "Yuxuan Wu",
-        "Gus Xia"
+        "Zhixiang Wei",
+        "Yongxiang Hua",
+        "Yunhang Shen",
+        "Zhangquan Chen",
+        "Mingkong Tang"
       ],
       "tags": [
-        "alignment"
+        "agent"
       ],
-      "score": 4,
-      "priority": "LOW",
+      "score": 6,
+      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
@@ -179,23 +162,24 @@
       "points": 0
     },
     {
-      "id": "arxiv_2612.47176v1",
-      "title": "Toner: Improving Muon and AdamW with Input Geometry",
-      "url": "https://arxiv.org/abs/2612.47176v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
+      "id": "hf_paper_2612.48898",
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "url": "https://huggingface.co/papers/2612.48898",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
       "type": "research",
-      "timestamp": "2026-12-29T18:55:38Z",
-      "abstract": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not e",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from eit",
       "authors": [
-        "Mohamad Amin Mohamadi",
-        "Kaiyue Wen",
-        "Tianhao Wang",
-        "Zhiyuan Li"
+        "Noé Y. Flandre",
+        "Ananthu Aniraj",
+        "Roberto Interdonato",
+        "Hugo Riffaud de Turckheim",
+        "Sara Beery"
       ],
       "tags": [],
-      "score": 4,
-      "priority": "LOW",
+      "score": 6,
+      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
@@ -204,24 +188,26 @@
       "points": 0
     },
     {
-      "id": "arxiv_2612.47173v1",
-      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
-      "url": "https://arxiv.org/abs/2612.47173v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
+      "id": "hf_paper_2612.48821",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
       "type": "research",
-      "timestamp": "2026-12-29T18:54:34Z",
-      "abstract": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of t",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that lea",
       "authors": [
-        "Khoi Tran",
-        "Minh-Khang Tran",
-        "Minh-Hieu Duong"
+        "Yuhan Guo",
+        "Pengfei Wang",
+        "Qiankun Shi",
+        "Feng Ji",
+        "Wang Qi"
       ],
       "tags": [
-        "training"
+        "agent"
       ],
-      "score": 4,
-      "priority": "LOW",
+      "score": 6,
+      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
@@ -230,21 +216,24 @@
       "points": 0
     },
     {
-      "id": "arxiv_2612.47170v1",
-      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-      "url": "https://arxiv.org/abs/2612.47170v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
+      "id": "hf_paper_2612.48799",
+      "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+      "url": "https://huggingface.co/papers/2612.48799",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
       "type": "research",
-      "timestamp": "2026-12-29T18:53:44Z",
-      "abstract": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the e",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data",
       "authors": [
-        "Dongda Li",
-        "Senem Velipasalar"
+        "Minghong Cai",
+        "Zhenhao Yang",
+        "Kaixin Ding",
+        "Xiao Fu",
+        "Peiwen Sun"
       ],
       "tags": [],
-      "score": 4,
-      "priority": "LOW",
+      "score": 6,
+      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
@@ -253,20 +242,153 @@
       "points": 0
     },
     {
-      "id": "arxiv_2612.47169v1",
-      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-      "url": "https://arxiv.org/abs/2612.47169v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
+      "id": "hf_paper_2612.47616",
+      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "url": "https://huggingface.co/papers/2612.47616",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
       "type": "research",
-      "timestamp": "2026-12-29T18:53:31Z",
-      "abstract": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrain",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications. S",
       "authors": [
-        "Egor Surkov",
-        "Andrey Savochkin",
-        "Grigorii Gulii",
-        "Konstantin Sozykin",
-        "Dmitry Osin"
+        "Yinhan Zhang",
+        "Xuyi Yang",
+        "Haoran Mo",
+        "Yue Ma",
+        "Zeyu Wang"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.48731",
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "url": "https://huggingface.co/papers/2612.48731",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former",
+      "authors": [
+        "Hongcheng Gao",
+        "Zelin Zheng",
+        "Alex Zhou",
+        "Jay Zhu",
+        "Shijia Ge"
+      ],
+      "tags": [],
+      "score": 8,
+      "priority": "HIGH",
+      "sentiment": "positive",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.48994",
+      "title": "Omni Agents' Last Exam",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visu",
+      "authors": [
+        "Jiahao Wang",
+        "Yize Zhang",
+        "Yukai Huang",
+        "Tong Wu",
+        "Qize Yang"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "score": 8,
+      "priority": "HIGH",
+      "sentiment": "positive",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.48085",
+      "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+      "url": "https://huggingface.co/papers/2612.48085",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head vers",
+      "authors": [
+        "Guanjie Chen",
+        "Runjia Qian",
+        "Zile Wang",
+        "Kai Zou",
+        "Jiaxing Li"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.48151",
+      "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+      "url": "https://huggingface.co/papers/2612.48151",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long h",
+      "authors": [
+        "Kishan Panaganti",
+        "Zixun Huang",
+        "Haitao Mi",
+        "Leowei Liang"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.47800",
+      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+      "url": "https://huggingface.co/papers/2612.47800",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horiz",
+      "authors": [
+        "Chak-Wing Mak",
+        "Zewen Yang",
+        "Xiaojie Zhang",
+        "Guanyu Zhu",
+        "Yuhan Rui"
       ],
       "tags": [
         "benchmark"
@@ -281,200 +403,20 @@
       "points": 0
     },
     {
-      "id": "arxiv_2612.47167v1",
-      "title": "Poisson Limits of Bernoulli Bandits",
-      "url": "https://arxiv.org/abs/2612.47167v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
+      "id": "hf_paper_2612.47620",
+      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "url": "https://huggingface.co/papers/2612.47620",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
       "type": "research",
-      "timestamp": "2026-12-29T18:52:23Z",
-      "abstract": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probabil",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental cha",
       "authors": [
-        "Wenjia Ba",
-        "Lin Fan",
-        "Peter W. Glynn",
-        "J. Michael Harrison"
-      ],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.47164v1",
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "url": "https://arxiv.org/abs/2612.47164v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-29T18:51:40Z",
-      "abstract": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Ast",
-      "authors": [
-        "Suhwan Choi",
-        "Jaeyoon Jung",
-        "Seonghu Jeon",
-        "Woojin Cheong",
-        "MinSeo Kim"
-      ],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2611.02521v2",
-      "title": "On the Convergence of Alternating Regret Matching Algorithms",
-      "url": "https://arxiv.org/abs/2611.02521v2",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-29T18:49:19Z",
-      "abstract": "Alternating updates, in which players are updated in turn, typically perform better in regret matching algorithms than simultaneous updates. Alternation within the regret matching family has long been",
-      "authors": [
-        "Anh Duc Nguyen",
-        "Ioannis Anagnostides",
-        "Brian Hu Zhang",
-        "Tuomas Sandholm"
-      ],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.47157v1",
-      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
-      "url": "https://arxiv.org/abs/2612.47157v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-29T18:48:09Z",
-      "abstract": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal lea",
-      "authors": [
-        "Deepti Gupta",
-        "Lulu Xie",
-        "Akshay Mhatre",
-        "Noujoud Nader",
-        "Lavanya Elluria"
-      ],
-      "tags": [
-        "multimodal"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.45268v2",
-      "title": "An $H$-space structure on $S^7$ in homotopy type theory",
-      "url": "https://arxiv.org/abs/2612.45268v2",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-29T18:47:55Z",
-      "abstract": "We describe a successful autoformalization of an untruncated $H$-space structure on $S^7$ in the setting of agda-unimath, a major library of formal proofs in homotopy type theory.",
-      "authors": [
-        "Perry Hart"
+        "The LYNIC Project Team"
       ],
       "tags": [],
       "score": 6,
       "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.47153v1",
-      "title": "Trojan Workers in Decentralized LLM Inference",
-      "url": "https://arxiv.org/abs/2612.47153v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-29T18:47:22Z",
-      "abstract": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the w",
-      "authors": [
-        "Niccolò Ronchetti"
-      ],
-      "tags": [
-        "llm",
-        "inference"
-      ],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.47148v1",
-      "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
-      "url": "https://arxiv.org/abs/2612.47148v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-29T18:44:15Z",
-      "abstract": "Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequence",
-      "authors": [
-        "Yi Han",
-        "Hai-Xiao Wang"
-      ],
-      "tags": [
-        "diffusion"
-      ],
-      "score": 4,
-      "priority": "LOW",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "arxiv_2612.47147v1",
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "url": "https://arxiv.org/abs/2612.47147v1",
-      "source": "ArXiv",
-      "sourceIcon": "📄",
-      "type": "research",
-      "timestamp": "2026-12-29T18:44:12Z",
-      "abstract": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but",
-      "authors": [
-        "Siyuan Ma",
-        "Ruotian Peng",
-        "Yuntian Wang",
-        "YuAn Wang",
-        "Yu Qi"
-      ],
-      "tags": [],
-      "score": 4,
-      "priority": "LOW",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
@@ -642,7 +584,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 179170,
+      "stars": 179228,
       "votes": 0,
       "points": 0
     },
@@ -799,29 +741,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 176687,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
-      "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
-      "type": "research",
-      "timestamp": "2026-12-29T03:48:13.000Z",
-      "abstract": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay",
-      "authors": [],
-      "tags": [
-        "gemini"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
+      "stars": 176942,
       "votes": 0,
       "points": 0
     },

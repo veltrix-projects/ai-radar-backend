@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T04:23:32.955Z",
+  "generatedAt": "2026-12-31T12:34:33.524Z",
   "date": "27-12-2026",
-  "count": 5,
+  "count": 3,
   "summary": null,
   "items": [
     {
@@ -25,64 +25,20 @@
       "points": 0
     },
     {
-      "id": "marktechpost_https%3A%2F%2Fwww.marktechpost.com%2F202",
-      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
-      "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
-      "source": "MarkTechPost",
-      "sourceIcon": "📘",
-      "type": "research",
-      "timestamp": "2026-12-27T21:30:22.000Z",
-      "abstract": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks.\nThe post From Full-Dup",
-      "authors": [],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.45362",
-      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
-      "url": "https://huggingface.co/papers/2612.45362",
+      "id": "hf_paper_2612.44926",
+      "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
+      "url": "https://huggingface.co/papers/2612.44926",
       "source": "HuggingFace Papers",
       "sourceIcon": "🤗",
       "type": "research",
       "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly fo",
+      "abstract": "World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial groun",
       "authors": [
-        "Arnesh Batra",
-        "Karthik Gaur",
-        "Paras Balani",
-        "Ashutosh Ojha",
-        "Mywish Anand"
-      ],
-      "tags": [],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.45578",
-      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
-      "url": "https://huggingface.co/papers/2612.45578",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-27T19:00:00.000Z",
-      "abstract": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches,",
-      "authors": [
-        "Muxin Zhou",
-        "Lechen Zhang",
-        "Dezhen Song"
+        "Weirong Chen",
+        "Duncan Frost",
+        "Henry Howard-Jenkins",
+        "Stefan Popov",
+        "Oscar Mañas"
       ],
       "tags": [],
       "score": 6,
