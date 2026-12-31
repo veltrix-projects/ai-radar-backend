@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T12:34:33.530Z",
+  "generatedAt": "2026-12-31T20:19:40.887Z",
   "date": "21-12-2026",
-  "count": 6,
+  "count": 7,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,30 @@
       "tags": [],
       "score": 4,
       "priority": "LOW",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.36549",
+      "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+      "url": "https://huggingface.co/papers/2612.36549",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-21T19:00:00.000Z",
+      "abstract": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a",
+      "authors": [
+        "Alexander Weers",
+        "Daniel Rueckert",
+        "Martin J. Menten"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
