@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T23:51:22.212Z",
+  "generatedAt": "2026-12-31T04:23:32.954Z",
   "date": "28-12-2026",
-  "count": 26,
+  "count": 24,
   "summary": null,
   "items": [
     {
@@ -139,6 +139,33 @@
       "tags": [],
       "score": 4,
       "priority": "LOW",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.46914",
+      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+      "url": "https://huggingface.co/papers/2612.46914",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-28T19:00:00.000Z",
+      "abstract": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real reco",
+      "authors": [
+        "Aditya Jain",
+        "Anmol Pandey",
+        "Liang Chen"
+      ],
+      "tags": [
+        "rag",
+        "agent"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
@@ -365,89 +392,6 @@
         "Wenbin He"
       ],
       "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.47147",
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "url": "https://huggingface.co/papers/2612.47147",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-28T19:00:00.000Z",
-      "abstract": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but",
-      "authors": [
-        "Siyuan Ma",
-        "Ruotian Peng",
-        "Yuntian Wang",
-        "YuAn Wang",
-        "Yu Qi"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.45943",
-      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-      "url": "https://huggingface.co/papers/2612.45943",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-28T19:00:00.000Z",
-      "abstract": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory arch",
-      "authors": [
-        "Kaining Liu",
-        "Wuqiang Zheng",
-        "Xiang Yu",
-        "Wenjie Wang",
-        "Sunhao Dai"
-      ],
-      "tags": [
-        "autonomous"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.46308",
-      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
-      "url": "https://huggingface.co/papers/2612.46308",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-28T19:00:00.000Z",
-      "abstract": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privil",
-      "authors": [
-        "Peiran Wu",
-        "Yunze Liu",
-        "Jing Wang",
-        "Haonan Ge",
-        "Yuchao Gu"
-      ],
-      "tags": [
-        "agent",
-        "training"
-      ],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",
