@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:47:11.675Z",
+  "generatedAt": "2027-01-01T16:59:56.379Z",
   "date": "28-12-2026",
   "count": 11,
   "summary": null,
@@ -65,6 +65,60 @@
       "points": 0
     },
     {
+      "id": "hf_paper_2612.47348",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "url": "https://huggingface.co/papers/2612.47348",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-28T19:00:00.000Z",
+      "abstract": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these source",
+      "authors": [
+        "Yuen Chen",
+        "Hari Sundaram",
+        "Han Zhao"
+      ],
+      "tags": [
+        "benchmark"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.44359",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-28T19:00:00.000Z",
+      "abstract": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an o",
+      "authors": [
+        "Xuanwang Zhang",
+        "Yuteng Han",
+        "Xinyu Liu",
+        "Junze Zhu",
+        "Kaiyuan Peng"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
       "id": "hf_paper_2612.45789",
       "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
       "url": "https://huggingface.co/papers/2612.45789",
@@ -109,54 +163,6 @@
       "tags": [
         "agent"
       ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.46094",
-      "title": "Weight-Space Programming as Compilation",
-      "url": "https://huggingface.co/papers/2612.46094",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-28T19:00:00.000Z",
-      "abstract": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating ove",
-      "authors": [
-        "Ahmed Bahloul"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.46057",
-      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
-      "url": "https://huggingface.co/papers/2612.46057",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-28T19:00:00.000Z",
-      "abstract": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-",
-      "authors": [
-        "Ningning Wang",
-        "Zhiyuan Han",
-        "Wenwen Tong",
-        "Hewei Guo",
-        "Haiwen Diao"
-      ],
-      "tags": [],
       "score": 6,
       "priority": "MEDIUM",
       "sentiment": "neutral",

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T08:47:11.673Z",
+  "generatedAt": "2027-01-01T16:59:56.378Z",
   "date": "29-12-2026",
-  "count": 29,
+  "count": 30,
   "summary": null,
   "items": [
     {
@@ -127,6 +127,86 @@
       "points": 0
     },
     {
+      "id": "hf_paper_2609.37656",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "url": "https://huggingface.co/papers/2609.37656",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribu",
+      "authors": [
+        "Bowen Yuan",
+        "Danny Wang",
+        "Ruihong Qiu",
+        "Zijian Wang",
+        "Zi Huang"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.47935",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costl",
+      "authors": [
+        "Weifeng Lin",
+        "Xuecheng Wu",
+        "Ruiqi Yan",
+        "Chaojun Ni",
+        "Haotian Hou"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "hf_paper_2612.49296",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "url": "https://huggingface.co/papers/2612.49296",
+      "source": "HuggingFace Papers",
+      "sourceIcon": "🤗",
+      "type": "research",
+      "timestamp": "2026-12-29T19:00:00.000Z",
+      "abstract": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent model",
+      "authors": [
+        "Zanwei Zhou",
+        "Yizhen Zhang",
+        "Xijun Wang",
+        "Xiaobo Shu",
+        "Ziheng Chen"
+      ],
+      "tags": [],
+      "score": 6,
+      "priority": "MEDIUM",
+      "sentiment": "neutral",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
       "id": "hf_paper_2612.48314",
       "title": "Compiling Omni-Modality via Unified Programmatic Representation",
       "url": "https://huggingface.co/papers/2612.48314",
@@ -241,62 +321,6 @@
         "Kam Woh Ng",
         "Zhong Ken Hew",
         "Chee Seng Chan"
-      ],
-      "tags": [],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.47699",
-      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-      "url": "https://huggingface.co/papers/2612.47699",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-29T19:00:00.000Z",
-      "abstract": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretr",
-      "authors": [
-        "Di Yin",
-        "Junru Lu",
-        "Xinyi Dai",
-        "Lingfeng Qiao",
-        "Yunjia Xi"
-      ],
-      "tags": [
-        "multimodal",
-        "training",
-        "speech"
-      ],
-      "score": 8,
-      "priority": "HIGH",
-      "sentiment": "positive",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "hf_paper_2612.47762",
-      "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
-      "url": "https://huggingface.co/papers/2612.47762",
-      "source": "HuggingFace Papers",
-      "sourceIcon": "🤗",
-      "type": "research",
-      "timestamp": "2026-12-29T19:00:00.000Z",
-      "abstract": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multim",
-      "authors": [
-        "Xulu Zhang",
-        "Yuanhang Li",
-        "Taiheng Zhang",
-        "Shujie Luo",
-        "Huaxin Zhang"
       ],
       "tags": [],
       "score": 6,
@@ -447,28 +471,6 @@
       "downloads": 0,
       "likes": 0,
       "stars": 0,
-      "votes": 0,
-      "points": 0
-    },
-    {
-      "id": "gh_1075372545",
-      "title": "msitarzewski/agency-agents — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whi",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "source": "GitHub",
-      "sourceIcon": "⭐",
-      "type": "tool",
-      "timestamp": "2026-12-29T14:52:43Z",
-      "abstract": "",
-      "authors": [],
-      "tags": [
-        "Shell"
-      ],
-      "score": 6,
-      "priority": "MEDIUM",
-      "sentiment": "neutral",
-      "downloads": 0,
-      "likes": 0,
-      "stars": 179315,
       "votes": 0,
       "points": 0
     },
@@ -625,7 +627,7 @@
       "sentiment": "neutral",
       "downloads": 0,
       "likes": 0,
-      "stars": 177410,
+      "stars": 177624,
       "votes": 0,
       "points": 0
     },
@@ -642,6 +644,26 @@
       "tags": [
         "gemini"
       ],
+      "score": 8,
+      "priority": "HIGH",
+      "sentiment": "positive",
+      "downloads": 0,
+      "likes": 0,
+      "stars": 0,
+      "votes": 0,
+      "points": 0
+    },
+    {
+      "id": "siliconangle_ai_https%3A%2F%2Fsiliconangle.com%2F2026%2F",
+      "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+      "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+      "source": "SiliconANGLE AI",
+      "sourceIcon": "📐",
+      "type": "news",
+      "timestamp": "2026-12-29T03:32:20.000Z",
+      "abstract": "Prospective investors in OpenAI Group PBC’s initial public offering are reportedly having second thoughts about the idea amid concerns that its revenue simply doesn’t justify its proposed valuation, a",
+      "authors": [],
+      "tags": [],
       "score": 8,
       "priority": "HIGH",
       "sentiment": "positive",
